@@ -1,0 +1,296 @@
+book_id: java-ile-nesneye-yonelik-programlama-lab
+current_stage: initialized
+pipeline:
+  schema_version: '1.0'
+  book_alias: java-ile-nesneye-yonelik-programlama-lab
+  current_version: v001
+  global_state: initialized
+  created_at: '2026-12-13T22:36:06+03:00'
+  updated_at: '2026-12-13T22:36:06+03:00'
+  active_chapter: onsoz_lab_nasil_kullanmali
+  next_action: Föyler ../javaNYP/lab kaynağından aktarıldı; önsöz yazılıp onaylanacak.
+production_context:
+  producer_model: manual
+  observer_model: manual
+  generation_mode: chapter_based
+  approval_required: true
+  profile: ''
+  default_input_policy:
+    use_book_manifest: true
+    use_chapter_manifest: true
+    use_chapter_prompt_if_exists: true
+    fallback_to_default_chapter_prompt: true
+  review_policy:
+    observer_review_required: true
+    fallback_to_default_review_prompt: true
+    minimum_quality_score_for_approval: 85
+quality_gates:
+  per_chapter:
+    manifest_exists: true
+    draft_required: true
+    review_required_before_final: true
+    final_required_for_export: true
+    unresolved_placeholders_allowed: false
+    code_meta_required_for_extractable_code: true
+    screenshot_marker_required: true
+  book_level:
+    chapter_order_from_book_manifest: true
+    chapter_alias_references_only: true
+    no_framework_files_inside_project: true
+    exports_stay_inside_project: true
+chapters:
+- alias: onsoz_lab_nasil_kullanmali
+  order: 1
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy01_java_giris
+  order: 2
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy02_tipler_kontrol
+  order: 3
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy03_metot_dizi_bellek
+  order: 4
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy04_sinif_nesne
+  order: 5
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy05_kapsulleme
+  order: 6
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy06_kalitim
+  order: 7
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy07_cok_bicimlilik
+  order: 8
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy08_soyut_arayuz
+  order: 9
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy09_istisna
+  order: 10
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy10_generics_koleksiyon
+  order: 11
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy11_lambda_fonksiyonel
+  order: 12
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy12_modern_java
+  order: 13
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy13_tasarim_ilkeleri
+  order: 14
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
+- alias: foy14_dosya_test
+  order: 15
+  status:
+    state: pending
+    draft_generated: false
+    review_completed: false
+    revision_required: false
+    final_approved: false
+    exported: false
+    issues: []
+    suggestions: []
+  automation:
+    code_extraction_done: false
+    code_tests_done: false
+    screenshots_done: false
+    qr_generation_done: false
+    github_links_patched: false
