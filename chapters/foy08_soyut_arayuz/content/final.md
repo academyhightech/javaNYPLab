@@ -53,7 +53,7 @@ public class OrtakPuanRaporu {
         Notlandirilabilir[] ogeler = {
             new YaziliSinav(82),
             new Odev(75, 4),
-            new ProjeEkibi(new String[] {"Ayşe", "Deniz"}, 91)
+            new ProjeEkibi(new String[] {"Hatice", "İdil"}, 91)
         };
         for (Notlandirilabilir oge : ogeler) {
             System.out.println(oge.puanHesapla() + " puan | " + oge.harfNotu());
@@ -231,7 +231,7 @@ final class KatalogDersi extends Ders {
 
 ### C. Rolü çıkarıp kişi başvurusunu gözleyin
 
-Programda Deniz'in öğrenci ve asistan rolleri vardır. Asistanlık çıkarıldıktan sonra programın hangi satırları yazacağını tahmin edin. `rolCikar` çağrısından önce `Kisi eskiReferans = deniz;` eklediğinizi ve son yazdırmada `eskiReferans.satir()` çağrıldığını düşünün. Aynı sonucu bekleyip beklemediğinizi gerekçelendirin.
+Programda İdil'in öğrenci ve asistan rolleri vardır. Asistanlık çıkarıldıktan sonra programın hangi satırları yazacağını tahmin edin. `rolCikar` çağrısından önce `Kisi eskiReferans = idil;` eklediğinizi ve son yazdırmada `eskiReferans.satir()` çağrıldığını düşünün. Aynı sonucu bekleyip beklemediğinizi gerekçelendirin.
 
 <!-- CODE_META
 code_id: ch08_soyut_arayuz_lab_code_003
@@ -242,17 +242,17 @@ language: java
 ```java
 public class KompozisyonlaKampusRolu {
     public static void main(String[] args) {
-        Kisi ayse = new Kisi("Ayşe");
-        Kisi deniz = new Kisi("Deniz");
+        Kisi hatice = new Kisi("Hatice");
+        Kisi idil = new Kisi("İdil");
         Rol asistanlik = new AsistanlikRolu();
 
-        ayse.rolEkle(new OgrenciRolu());
-        deniz.rolEkle(new OgrenciRolu());
-        deniz.rolEkle(asistanlik);
-        if (!deniz.rolCikar(asistanlik) || deniz.satir().contains("asistan")) {
+        hatice.rolEkle(new OgrenciRolu());
+        idil.rolEkle(new OgrenciRolu());
+        idil.rolEkle(asistanlik);
+        if (!idil.rolCikar(asistanlik) || idil.satir().contains("asistan")) {
             throw new IllegalStateException("Rol çıkarma başarısız");
         }
-        for (Kisi kisi : new Kisi[] {ayse, deniz}) {
+        for (Kisi kisi : new Kisi[] {hatice, idil}) {
             System.out.println(kisi.satir());
         }
     }
@@ -568,7 +568,7 @@ Son olarak kaynak dosyanızda `new LaboratuvarKarti(80)` satırını ve rapor d�
    İpucu: Üst türün soyutluğu ile somut türdeki gövde eksikliğini ayrı tanı satırlarında arayın.
 2. **Erişim ve üye sahipliğini sınayın.** Görev 1A'nın bir kopyasında `Odev.puanHesapla()` metodundan `public` kelimesini kaldırın. Geri ekledikten sonra `harfNotu()` ve `gecerliPuan(int)` çağrıları için kullanılan iki farklı alıcıyı işaretleyin.
    İpucu: Paket erişimi arayüzün sağladığı genel erişimden daha dardır.
-3. **Rolü kalıtımla karşılaştırın.** Bir `Ogrenci` ve onu genişleten `AsistanOgrenci` ile aynı Deniz satırını önce kalıtımla modelleyin. Görev 1C'deki rol çıkarma sonrasında elinizdeki eski başvurunun sınıfını ve gördüğü içeriği iki tasarımda karşılaştırın.
+3. **Rolü kalıtımla karşılaştırın.** Bir `Ogrenci` ve onu genişleten `AsistanOgrenci` ile aynı İdil satırını önce kalıtımla modelleyin. Görev 1C'deki rol çıkarma sonrasında elinizdeki eski başvurunun sınıfını ve gördüğü içeriği iki tasarımda karşılaştırın.
    İpucu: Geçici rolü çıkarabilen alanın hangi nesneye ait olduğunu çizin.
 4. **Kayıt sınırlarını birbirinden ayırın.** Bölüm 8'deki `SoyutDonemKaydi.java` dosyasında toplam 7 iken 3 ve 4 kredilik adayları ayrı çalıştırmalarda deneyin. Ardından kredi tavanını yükseltin, üç hücreyi doldurup dördüncü adayı gönderin.
    İpucu: Her koşuldan önceki doluluk ve kredi toplamını yazıp ret kararını veren satırı bulun.
@@ -602,12 +602,12 @@ BLM101 | Programlama
 BLM204 | Nesneye Yönelik Programlama
 ```
 
-**C.** Asistanlık örneği bulununca dizi içindeki bağlantı kaldırılır. Önceden alınan Deniz başvurusu aynı kişiyi görür. Yeni `AsistanlikRolu` nesnesi aynı etiketi verir ancak çıkarma metodu kimlik karşılaştırması yaptığından eski örnek yerinde kalır.
+**C.** Asistanlık örneği bulununca dizi içindeki bağlantı kaldırılır. Önceden alınan İdil başvurusu aynı kişiyi görür. Yeni `AsistanlikRolu` nesnesi aynı etiketi verir ancak çıkarma metodu kimlik karşılaştırması yaptığından eski örnek yerinde kalır.
 
 <!-- OUTPUT_FOR: ch08_soyut_arayuz_lab_code_003 -->
 ```text
-Ayşe: öğrenci
-Deniz: öğrenci
+Hatice: öğrenci
+İdil: öğrenci
 ```
 
 **D.** Sınıf gövdesi önce tahsilat metnini alır. Referansların türleri iki farklı arayüz olsa da aynı belge ve aynı gövde kullanılır. Liste sırası seçimi değiştirmez. Çıktı sırası, gövde içindeki iki çağrının sırası tersine çevrildiğinde değişir.

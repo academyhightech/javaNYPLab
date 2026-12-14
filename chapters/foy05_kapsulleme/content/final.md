@@ -205,11 +205,11 @@ language: java
 ```java
 public class SahiplikDeneyi {
     public static void main(String[] args) {
-        KarisikOgrenci ayse = new KarisikOgrenci("Ayşe", 2);
-        KarisikOgrenci mehmet = new KarisikOgrenci("Mehmet", 1);
+        KarisikOgrenci hatice = new KarisikOgrenci("Hatice", 2);
+        KarisikOgrenci ahmet = new KarisikOgrenci("Ahmet", 1);
 
-        System.out.println(ayse.getAd() + " — sınıf: " + ayse.getSinif() + ", no: " + ayse.getNumara());
-        System.out.println(mehmet.getAd() + " — sınıf: " + mehmet.getSinif() + ", no: " + mehmet.getNumara());
+        System.out.println(hatice.getAd() + " — sınıf: " + hatice.getSinif() + ", no: " + hatice.getNumara());
+        System.out.println(ahmet.getAd() + " — sınıf: " + ahmet.getSinif() + ", no: " + ahmet.getNumara());
     }
 }
 
@@ -239,7 +239,7 @@ class KarisikOgrenci {
 }
 ```
 
-Çıktıyı gördükten sonra hangi alanın örneğe, hangisinin sınıfa ait olması gerektiğini belirleyin ve iki belirleyiciyi düzeltin. Düzelttiğiniz programda Ayşe'nin sınıfı 2, Mehmet'in numarası 20240002 olmalıdır. Bu denemeyi tek bir öğrenciyle yapsaydınız hatalardan birini görebilir miydiniz? Yanıtınızı yazdıktan sonra programa üçüncü bir öğrenci ekleyin ve düzeltilmiş sürümde üç öğrencinin numaralarının ardışık, sınıf düzeylerinin ise birbirinden bağımsız kaldığını gözleyin.
+Çıktıyı gördükten sonra hangi alanın örneğe, hangisinin sınıfa ait olması gerektiğini belirleyin ve iki belirleyiciyi düzeltin. Düzelttiğiniz programda Hatice'nin sınıfı 2, Ahmet'in numarası 20240002 olmalıdır. Bu denemeyi tek bir öğrenciyle yapsaydınız hatalardan birini görebilir miydiniz? Yanıtınızı yazdıktan sonra programa üçüncü bir öğrenci ekleyin ve düzeltilmiş sürümde üç öğrencinin numaralarının ardışık, sınıf düzeylerinin ise birbirinden bağımsız kaldığını gözleyin.
 
 ### D. Reddedilen kurulum numara tüketir mi?
 
@@ -484,12 +484,12 @@ Geçersiz kod: Ders kodu üç harf ve üç rakam içermeli
 
 ### Adım 2 — Kayıt işlemini ekleyin
 
-`DersKaydi` sınıfına `boolean kaydet(String numara)` metodunu ekleyin. Metot önce numarayı doğrulasın. Boş ya da `null` numara bir argüman hatasıdır ve `IllegalArgumentException` ile reddedilir. Bunun için `numaraDogrula` adında `private static` bir yardımcı yazın. Ardından kontenjan dolu mu, numara zaten kayıtlı mı diye bakın. İkisinden biri doğruysa `false` döndürün. Numaranın dizideki yerini bulan `kayitIndisi` adında `private` bir yardımcı yazın. Bulamazsa `-1` döndürsün. Her iki koşul uygunsa numarayı ilk boş hücreye yazın ve `kayitSayisi` değerini artırın. `main` içinde sabah şubesine sırasıyla Ayşe (`20240001`), tekrar Ayşe, Mehmet (`20240002`) ve Bahar (`20240003`) için kayıt deneyin.
+`DersKaydi` sınıfına `boolean kaydet(String numara)` metodunu ekleyin. Metot önce numarayı doğrulasın. Boş ya da `null` numara bir argüman hatasıdır ve `IllegalArgumentException` ile reddedilir. Bunun için `numaraDogrula` adında `private static` bir yardımcı yazın. Ardından kontenjan dolu mu, numara zaten kayıtlı mı diye bakın. İkisinden biri doğruysa `false` döndürün. Numaranın dizideki yerini bulan `kayitIndisi` adında `private` bir yardımcı yazın. Bulamazsa `-1` döndürsün. Her iki koşul uygunsa numarayı ilk boş hücreye yazın ve `kayitSayisi` değerini artırın. `main` içinde sabah şubesine sırasıyla Hatice (`20240001`), tekrar Hatice, Ahmet (`20240002`) ve Bahar (`20240003`) için kayıt deneyin.
 
 **Kendini denetle**
 
-- Beklenen satırlar `Ayşe, sabah: true`, `Ayşe, tekrar: false`, `Mehmet, sabah: true` ve `Bahar, dolu şube: false` olur.
-- Ayşe'nin tekrar denemesinde kontenjan henüz dolmamıştır. Sonucu belirleyen kural numaranın zaten bulunmasıdır.
+- Beklenen satırlar `Hatice, sabah: true`, `Hatice, tekrar: false`, `Ahmet, sabah: true` ve `Bahar, dolu şube: false` olur.
+- Hatice'nin tekrar denemesinde kontenjan henüz dolmamıştır. Sonucu belirleyen kural numaranın zaten bulunmasıdır.
 - Akşam şubesinde hâlâ bir yer kalmalıdır: `Akşam şubesinde boş yer: 1`. Sabah kayıtları akşamı etkiliyorsa `numaralar` ya da `kayitSayisi` alanını yanlışlıkla `static` yapmış olabilirsiniz.
 
 ### Adım 3 — Listeyi kopya olarak verin
@@ -504,21 +504,21 @@ Geçersiz kod: Ders kodu üç harf ve üç rakam içermeli
 
 ### Adım 4 — Kaydı bırakmayı ekleyin
 
-`boolean kaydiBirak(String numara)` metodunu yazın. Metot numarayı doğrulasın ve `kayitIndisi` ile yerini bulsun. Numara yoksa diziyi değiştirmeden `false` döndürsün. Varsa sonraki hücreleri bir konum sola kaydırsın, `kayitSayisi` değerini azaltsın ve dolu bölümün son hücresini `null` yapsın. `main` içinde, Mehmet'in kaydını bırakmadan önce listeyi `oncekiListe` adlı bir değişkene alın. Sonra Mehmet'in kaydını bırakın ve Bahar'ı yeniden deneyin.
+`boolean kaydiBirak(String numara)` metodunu yazın. Metot numarayı doğrulasın ve `kayitIndisi` ile yerini bulsun. Numara yoksa diziyi değiştirmeden `false` döndürsün. Varsa sonraki hücreleri bir konum sola kaydırsın, `kayitSayisi` değerini azaltsın ve dolu bölümün son hücresini `null` yapsın. `main` içinde, Ahmet'in kaydını bırakmadan önce listeyi `oncekiListe` adlı bir değişkene alın. Sonra Ahmet'in kaydını bırakın ve Bahar'ı yeniden deneyin.
 
 **Kendini denetle**
 
-- Beklenen satırlar `Mehmet, kayıt bırakma: true` ve `Bahar, yeniden deneme: true` olur.
+- Beklenen satırlar `Ahmet, kayıt bırakma: true` ve `Bahar, yeniden deneme: true` olur.
 - `Önceki liste: [20240001, 20240002]` ile `Güncel liste: [20240001, 20240003]` birlikte görünmelidir. Önceki liste değiştiyse Adım 3'teki kopyayı yeniden denetleyin.
-- Son durumda `Kalan kontenjan: 0` olur. Mehmet son sırada olduğu için bu çalıştırmada kaydırma döngüsü hiç çalışmaz. Döngüyü sınamak için Adım 5'e geçin.
+- Son durumda `Kalan kontenjan: 0` olur. Ahmet son sırada olduğu için bu çalıştırmada kaydırma döngüsü hiç çalışmaz. Döngüyü sınamak için Adım 5'e geçin.
 
 ### Adım 5 — Silme sonrası değişmezi sınayın
 
-Şubedeki ilk öğrenciyi, yani Ayşe'yi çıkarın. Böylece kaydırma döngüsü gerçekten çalışır. Ardından kalan listeyi yazdırın, Ayşe'yi ikinci kez çıkarmayı deneyin ve son kontenjanı yazdırın. Çalıştırmadan önce dört satırı tahmin edin.
+Şubedeki ilk öğrenciyi, yani Hatice'yi çıkarın. Böylece kaydırma döngüsü gerçekten çalışır. Ardından kalan listeyi yazdırın, Hatice'yi ikinci kez çıkarmayı deneyin ve son kontenjanı yazdırın. Çalıştırmadan önce dört satırı tahmin edin.
 
 **Kendini denetle**
 
-- Beklenen satırlar `Ayşe, kayıt bırakma: true`, `Kaydırılmış liste: [20240003]`, `Ayşe, ikinci bırakma: false` ve `Son kontenjan: 1` olur.
+- Beklenen satırlar `Hatice, kayıt bırakma: true`, `Kaydırılmış liste: [20240003]`, `Hatice, ikinci bırakma: false` ve `Son kontenjan: 1` olur.
 - Kaydırılmış listede `null` ya da iki kez aynı numara görünüyorsa döngünün üst sınırına ve son hücrenin temizlenmesine bakın.
 - İkinci bırakma denemesi `false` döndürmeli ve kayıtları değiştirmemelidir. Bulunmayan numara bir argüman hatası değil, olağan bir ret kararıdır.
 
@@ -528,7 +528,7 @@ Programın son hâlini çalıştırdıktan sonra şube durumunu bir tabloya yaz�
 
 1. **Kodu paylaşma.** Aynı `DersKodu` nesnesi sabah ve akşam şubesine verilir. Şubeler kodu değiştiremez. Aynı kodun kullanılması, iki şubenin aynı kontenjanı paylaştığı anlamına gelir mi?
 2. **Kapasiteyi değiştiren işlemler.** Bahar'ın ilk denemesi hangi kural nedeniyle reddedilir? Aynı numara akşam şubesine gönderilseydi sonuç ne olurdu?
-3. **Kaydı bırakma.** Mehmet'in bırakmasında kaydırma döngüsü kaç kez çalışır? Ayşe'nin bırakmasında kaç kez çalışır?
+3. **Kaydı bırakma.** Ahmet'in bırakmasında kaydırma döngüsü kaç kez çalışır? Hatice'nin bırakmasında kaç kez çalışır?
 4. **Önceki ve güncel liste.** `oncekiListe` hangi anın verisini taşır? Aynı şube nesnesine bağlı çalışan bir kullanıcı iki ayrı anın listesini nasıl karşılaştırabilir?
 
 Tabloyu bitirdikten sonra şubenin değişmezini her satır için denetleyin. `kayitSayisi` sıfır ile kapasite arasında mı? Dolu bölümdeki her hücre bir numara, dolu bölümün dışındaki her hücre `null` mı? Bir satırda bu koşullardan biri bozuluyorsa ilgili metodu yeniden okuyun.
@@ -574,12 +574,12 @@ Eleman değiştikten sonra: 13
 Aynı dizi mi: false
 ```
 
-**C.** `sinif` alanı `static` olduğu için Mehmet'in kurulumu Ayşe'nin sınıfını da 1 yapar. `sayac` ise örnek alanı olduğundan her nesnede sıfırdan başlar ve iki öğrenci aynı numarayı alır. Düzeltmede `sinif` örnek alanı, `sayac` ise `private static int sayac;` olur. Tek öğrenciyle yapılan bir denemede iki hata da görünmez.
+**C.** `sinif` alanı `static` olduğu için Ahmet'in kurulumu Hatice'nin sınıfını da 1 yapar. `sayac` ise örnek alanı olduğundan her nesnede sıfırdan başlar ve iki öğrenci aynı numarayı alır. Düzeltmede `sinif` örnek alanı, `sayac` ise `private static int sayac;` olur. Tek öğrenciyle yapılan bir denemede iki hata da görünmez.
 
 <!-- OUTPUT_FOR: ch05_kapsulleme_lab_code_003 -->
 ```text
-Ayşe — sınıf: 1, no: 20240001
-Mehmet — sınıf: 1, no: 20240001
+Hatice — sınıf: 1, no: 20240001
+Ahmet — sınıf: 1, no: 20240001
 ```
 
 **D.** Denetleyen sürüm, geçersiz kurulumda sayaca hiç ulaşmaz ve numaralar ardışık kalır. Sayan sürüm sayacı denetimden önce artırır. Reddedilen kurulum `20240002` numarasını tüketir ve sonraki öğrenci `20240003` alır. Bölüm 5'teki `Ogrenci` kurucusu denetleyen sürümün sırasını izler.
@@ -665,9 +665,9 @@ Ek denemede yalnızca kurucudaki kopya kaldırılırsa çağıranın `FIZ201` at
 
 ### Görev 3
 
-Tamamlanmış program aşağıdadır. `kaydiBirak` içindeki döngü, silinen numaradan sonraki hücreleri sola alır. Son dolu hücrenin `null` yapılması, dolu bölümün dışında eski bir referansın kalmamasını sağlar. `oncekiListe` değişiklikten önce alınmış ayrı bir kopya olduğu için Mehmet'in numarasını göstermeyi sürdürür. Aynı `DersKodu` nesnesi iki şube tarafından paylaşılır, ancak kontenjan ve numaralar her şube örneğine aittir. Boş numara bir argüman hatasıdır. Dolu şubeye geçerli numara gönderilmesi ise çağıranın bekleme listesine yönlendirebileceği olağan bir ret kararıdır.
+Tamamlanmış program aşağıdadır. `kaydiBirak` içindeki döngü, silinen numaradan sonraki hücreleri sola alır. Son dolu hücrenin `null` yapılması, dolu bölümün dışında eski bir referansın kalmamasını sağlar. `oncekiListe` değişiklikten önce alınmış ayrı bir kopya olduğu için Ahmet'in numarasını göstermeyi sürdürür. Aynı `DersKodu` nesnesi iki şube tarafından paylaşılır, ancak kontenjan ve numaralar her şube örneğine aittir. Boş numara bir argüman hatasıdır. Dolu şubeye geçerli numara gönderilmesi ise çağıranın bekleme listesine yönlendirebileceği olağan bir ret kararıdır.
 
-Durum tablosu için kısa yanıtlar şöyledir. Aynı kod iki şubeye verilse de kontenjan ve numaralar dizisi her şube örneğine aittir, bu yüzden akşam şubesinde bir yer kalır. Bahar'ın ilk denemesi kontenjan dolu olduğu için reddedilir. Aynı numara akşam şubesine gönderilseydi kabul edilirdi. Mehmet son sırada olduğu için onun bırakmasında döngü hiç çalışmaz. Ayşe ilk sırada olduğu için onun bırakmasında döngü bir kez çalışır ve Bahar'ı ilk konuma alır. `oncekiListe` Mehmet'in bırakmasından önceki anı taşır.
+Durum tablosu için kısa yanıtlar şöyledir. Aynı kod iki şubeye verilse de kontenjan ve numaralar dizisi her şube örneğine aittir, bu yüzden akşam şubesinde bir yer kalır. Bahar'ın ilk denemesi kontenjan dolu olduğu için reddedilir. Aynı numara akşam şubesine gönderilseydi kabul edilirdi. Ahmet son sırada olduğu için onun bırakmasında döngü hiç çalışmaz. Hatice ilk sırada olduğu için onun bırakmasında döngü bir kez çalışır ve Bahar'ı ilk konuma alır. `oncekiListe` Ahmet'in bırakmasından önceki anı taşır.
 
 Şubenin kendi listesini değişmez yapmak da olası bir tasarımdır. Örneğin bir denetim kaydı her kabulde yeni bir anlık görüntü saklayabilir. Buradaki etkileşimli iş akışında ise kayıt ve bırakma talepleri aynı şubeyi etkiler ve çağıran yalnızca işlem sonucunu ve son durumu okur. Davranış metotlarıyla değişen şube ile güvenle paylaşılabilen kod, farklı iş gereksinimlerini karşılar.
 
@@ -688,22 +688,22 @@ public class SubeKayitUygulamasi {
         DersKaydi aksam = new DersKaydi(kod, 1);
 
         System.out.println("Paylaşılan ders kodu: " + kod.getDeger());
-        System.out.println("Ayşe, sabah: " + sabah.kaydet("20240001"));
-        System.out.println("Ayşe, tekrar: " + sabah.kaydet("20240001"));
-        System.out.println("Mehmet, sabah: " + sabah.kaydet("20240002"));
+        System.out.println("Hatice, sabah: " + sabah.kaydet("20240001"));
+        System.out.println("Hatice, tekrar: " + sabah.kaydet("20240001"));
+        System.out.println("Ahmet, sabah: " + sabah.kaydet("20240002"));
         System.out.println("Bahar, dolu şube: " + sabah.kaydet("20240003"));
         System.out.println("Akşam şubesinde boş yer: " + aksam.kalanKontenjan());
 
         String[] oncekiListe = sabah.getKayitliNumaralar();
-        System.out.println("Mehmet, kayıt bırakma: " + sabah.kaydiBirak("20240002"));
+        System.out.println("Ahmet, kayıt bırakma: " + sabah.kaydiBirak("20240002"));
         System.out.println("Bahar, yeniden deneme: " + sabah.kaydet("20240003"));
         System.out.println("Önceki liste: " + Arrays.toString(oncekiListe));
         System.out.println("Güncel liste: " + Arrays.toString(sabah.getKayitliNumaralar()));
         System.out.println("Kalan kontenjan: " + sabah.kalanKontenjan());
 
-        System.out.println("Ayşe, kayıt bırakma: " + sabah.kaydiBirak("20240001"));
+        System.out.println("Hatice, kayıt bırakma: " + sabah.kaydiBirak("20240001"));
         System.out.println("Kaydırılmış liste: " + Arrays.toString(sabah.getKayitliNumaralar()));
-        System.out.println("Ayşe, ikinci bırakma: " + sabah.kaydiBirak("20240001"));
+        System.out.println("Hatice, ikinci bırakma: " + sabah.kaydiBirak("20240001"));
         System.out.println("Son kontenjan: " + sabah.kalanKontenjan());
     }
 }
@@ -795,19 +795,19 @@ final class DersKaydi {
 <!-- OUTPUT_FOR: ch05_kapsulleme_lab_code_008 -->
 ```text
 Paylaşılan ders kodu: BLM204
-Ayşe, sabah: true
-Ayşe, tekrar: false
-Mehmet, sabah: true
+Hatice, sabah: true
+Hatice, tekrar: false
+Ahmet, sabah: true
 Bahar, dolu şube: false
 Akşam şubesinde boş yer: 1
-Mehmet, kayıt bırakma: true
+Ahmet, kayıt bırakma: true
 Bahar, yeniden deneme: true
 Önceki liste: [20240001, 20240002]
 Güncel liste: [20240001, 20240003]
 Kalan kontenjan: 0
-Ayşe, kayıt bırakma: true
+Hatice, kayıt bırakma: true
 Kaydırılmış liste: [20240003]
-Ayşe, ikinci bırakma: false
+Hatice, ikinci bırakma: false
 Son kontenjan: 1
 ```
 

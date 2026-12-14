@@ -37,7 +37,7 @@ Bölüm 7'yi okuduktan sonra bu isteğe bağlı föyü kendi başınıza 60–90
 
 ### A. Aynı nesneye giden iki başvuru
 
-İlk çalıştırmadan önce sekiz çıktı satırı için çağrının yapıldığı ifadeyi ve tanımın hangi sınıfta bulunduğunu yazın. İlk satırda `kisi` ile `ayse` aynı öğrenci nesnesine gider. Son satıra gelmeden önce bu eşitliğin bozulduğu yeri işaretleyin. `rol` okunurken `tanitim` çağrısına benzeyen veya ondan ayrılan hangi seçim yapılır? Aşırı yükleme satırlarında ise iki argümanın çalışma anındaki sınıfından önce, çağrı noktasında görülen türü kaydedin.
+İlk çalıştırmadan önce sekiz çıktı satırı için çağrının yapıldığı ifadeyi ve tanımın hangi sınıfta bulunduğunu yazın. İlk satırda `kisi` ile `hatice` aynı öğrenci nesnesine gider. Son satıra gelmeden önce bu eşitliğin bozulduğu yeri işaretleyin. `rol` okunurken `tanitim` çağrısına benzeyen veya ondan ayrılan hangi seçim yapılır? Aşırı yükleme satırlarında ise iki argümanın çalışma anındaki sınıfından önce, çağrı noktasında görülen türü kaydedin.
 
 <!-- CODE_META
 code_id: ch07_cok_bicimlilik_lab_code_001
@@ -56,15 +56,15 @@ public class BaglamaDeneyi {
     }
 
     public static void main(String[] args) {
-        Ogrenci ayse = new Ogrenci("Ayşe");
-        Kisi kisi = ayse;
+        Ogrenci hatice = new Ogrenci("Hatice");
+        Kisi kisi = hatice;
         System.out.println("Örnek metodu: " + kisi.tanitim());
         System.out.println("Alan, kişi türü: " + kisi.rol);
-        System.out.println("Alan, öğrenci türü: " + ayse.rol);
+        System.out.println("Alan, öğrenci türü: " + hatice.rol);
         System.out.println("Sınıf metodu, kişi: " + Kisi.raporBasligi());
         System.out.println("Sınıf metodu, öğrenci: " + Ogrenci.raporBasligi());
         System.out.println("Aşırı yükleme, kişi: " + raporSinifi(kisi));
-        System.out.println("Aşırı yükleme, öğrenci: " + raporSinifi(ayse));
+        System.out.println("Aşırı yükleme, öğrenci: " + raporSinifi(hatice));
 
         kisi = new OgretimUyesi("Elif");
         System.out.println("Yeni alıcı: " + kisi.tanitim());
@@ -119,7 +119,7 @@ final class OgretimUyesi extends Kisi {
 
 Programı çalıştırdıktan sonra öğretim üyesi atamasını ilk tanıtımdan önce taşıyın. Ardından son satırda yine aynı nesnenin tanıtılmasını sağlayın. İlk tanıtım değişir mi? `kisi.rol` ve `raporSinifi(kisi)` ifadelerinin sonucunu yeni çalıştırmada tekrar işaretleyin. İki koşunun farkı, hangi satırların alıcının kimliğine bağlı olduğunu çıkarmanıza yardım eder. Karıştırdığınız satırlar için Bölüm 7, Şekil 7.2'deki iki aşamaya dönün.
 
-Ek denemede `Kisi kisi = ayse` atamasıyla `kisi = new OgretimUyesi("Elif")` atamasını ayrı satırlarda izleyin. Hangi başvuruların hâlâ Ayşe'yi gösterdiğine karar verin. Yapacağınız tabloda bir sütuna değişkenin bildirimini, ikinci sütuna o anda gösterdiği nesneyi, üçüncüye çağrılan üyeyi yazın. Bir atama başka bir değişkeni değiştirmiş gibi görünüyorsa her değişken için ayrı ok çizin. Özellikle Elif atandıktan sonra `ayse.tanitim()` çağrısını ekleyip sonucun ilk öğrenci satırıyla uyuştuğunu sınayın. Bu denemede referansın değişmesi, daha önce oluşturulmuş öğrencinin alanlarına yazma işlemi değildir. Bu çıkarımı programın iki tanıtım çıktısıyla gerekçelendirin.
+Ek denemede `Kisi kisi = hatice` atamasıyla `kisi = new OgretimUyesi("Elif")` atamasını ayrı satırlarda izleyin. Hangi başvuruların hâlâ Hatice'yi gösterdiğine karar verin. Yapacağınız tabloda bir sütuna değişkenin bildirimini, ikinci sütuna o anda gösterdiği nesneyi, üçüncüye çağrılan üyeyi yazın. Bir atama başka bir değişkeni değiştirmiş gibi görünüyorsa her değişken için ayrı ok çizin. Özellikle Elif atandıktan sonra `hatice.tanitim()` çağrısını ekleyip sonucun ilk öğrenci satırıyla uyuştuğunu sınayın. Bu denemede referansın değişmesi, daha önce oluşturulmuş öğrencinin alanlarına yazma işlemi değildir. Bu çıkarımı programın iki tanıtım çıktısıyla gerekçelendirin.
 
 ### B. Öğrenci, öğretim üyesi ve boş referans
 
@@ -487,7 +487,7 @@ Son denemede `planYaz` metodundan önce iki ayrı plan için yalnızca dizileri 
 
 <!-- OUTPUT_FOR: ch07_cok_bicimlilik_lab_code_001 -->
 ```text
-Örnek metodu: Ayşe | öğrenci
+Örnek metodu: Hatice | öğrenci
 Alan, kişi türü: Kişi
 Alan, öğrenci türü: Öğrenci
 Sınıf metodu, kişi: Kişi bilgisi

@@ -139,7 +139,7 @@ public class KrediOrtalamasi {
 
 ### Görev 1.4 — Argümansız selamlayıcı
 
-Aşağıdaki sadeleştirilmiş dosya `void main(String[] args)` biçimini kullanır. Programı önce argüman vermeden, `java Selamlayici.java` komutuyla çalıştıracağınızı varsayın ve çıktıyı tahmin edin. Sonra `java Selamlayici.java Ayse Mehmet` komutu için ikinci bir tahmin yazın. İki tahminde de son satırdaki sayıya dikkat edin.
+Aşağıdaki sadeleştirilmiş dosya `void main(String[] args)` biçimini kullanır. Programı önce argüman vermeden, `java Selamlayici.java` komutuyla çalıştıracağınızı varsayın ve çıktıyı tahmin edin. Sonra `java Selamlayici.java Hatice Ahmet` komutu için ikinci bir tahmin yazın. İki tahminde de son satırdaki sayıya dikkat edin.
 
 <!-- CODE_META
 code_id: ch01_java_giris_lab_code_004
@@ -284,7 +284,7 @@ public class KayitOzetiBaslangic {
 **Kendini denetle**
 
 - `java KayitOzeti.java` komutu başlığın altına `Ogrenci: Misafir` yazmalıdır.
-- `java KayitOzeti.java Ayse` komutu aynı satırı `Ogrenci: Ayse` olarak yazmalıdır.
+- `java KayitOzeti.java Hatice` komutu aynı satırı `Ogrenci: Hatice` olarak yazmalıdır.
 - Argümansız çalıştırmada `ArrayIndexOutOfBoundsException` görüyorsanız `args[0]` değerini koşulun dışında okuyorsunuzdur.
 
 ### Adım 3 — Toplam krediyi bir metotla hesaplayın
@@ -309,7 +309,7 @@ Sınıfın içine, `main`'in üstüne `static int toplamKredi(int[] krediler)` a
 
 ### Adım 5 — İki yoldan çalıştırın ve bayt koduna bakın
 
-Programı önce `javac KayitOzeti.java` ile derleyin ve klasörde `KayitOzeti.class` dosyasının oluştuğunu görün. Sonra `java KayitOzeti Ayse` ile çalıştırın. Ardından `.class` dosyasını silip aynı programı `java KayitOzeti.java Ayse` ile çalıştırın ve klasörde yeni bir `.class` dosyası oluşmadığını doğrulayın. Son olarak yeniden derleyip `javap -c KayitOzeti` komutunun çıktısında `toplamKredi` metodunu bulun.
+Programı önce `javac KayitOzeti.java` ile derleyin ve klasörde `KayitOzeti.class` dosyasının oluştuğunu görün. Sonra `java KayitOzeti Hatice` ile çalıştırın. Ardından `.class` dosyasını silip aynı programı `java KayitOzeti.java Hatice` ile çalıştırın ve klasörde yeni bir `.class` dosyası oluşmadığını doğrulayın. Son olarak yeniden derleyip `javap -c KayitOzeti` komutunun çıktısında `toplamKredi` metodunu bulun.
 
 **Kendini denetle**
 
@@ -319,7 +319,7 @@ Programı önce `javac KayitOzeti.java` ile derleyin ve klasörde `KayitOzeti.cl
 
 ## Ek görevler
 
-1. **Karşılama dosyası.** `Karsilama.java` adlı sadeleştirilmiş bir kaynak dosyası yazın. `ogrenciAdi` ve `dersAdi` adlı iki `String` değişkeni tanımlayın ve `IO.println` ile `Hos geldiniz, Ayse Yilmaz` ve `Kayit olunan ders: Nesneye Yonelik Programlama` satırlarını yazdırın.
+1. **Karşılama dosyası.** `Karsilama.java` adlı sadeleştirilmiş bir kaynak dosyası yazın. `ogrenciAdi` ve `dersAdi` adlı iki `String` değişkeni tanımlayın ve `IO.println` ile `Hos geldiniz, Hatice Kirbas` ve `Kayit olunan ders: Nesneye Yonelik Programlama` satırlarını yazdırın.
 
    İpucu: Dosyada sınıf bildirimi olmasın, yalnızca `void main()` yazın ve `java Karsilama.java` ile çalıştırın.
 
@@ -369,7 +369,7 @@ Ondalikli bolme : 3.6666666666666665
 Bicimli (tr)    : 3,67
 ```
 
-**1.4 Selamlayıcı.** Argüman verilmediğinde `args` boş bir dizidir, `null` değildir. Bu yüzden koşul doğru olur, döngü hiç dönmez ve son satır `0` yazar. `java Selamlayici.java Ayse Mehmet` komutunda ise ilk satır yazılmaz. Program `Merhaba, Ayse!`, `Merhaba, Mehmet!` ve `Toplam arguman: 2` satırlarını yazar.
+**1.4 Selamlayıcı.** Argüman verilmediğinde `args` boş bir dizidir, `null` değildir. Bu yüzden koşul doğru olur, döngü hiç dönmez ve son satır `0` yazar. `java Selamlayici.java Hatice Ahmet` komutunda ise ilk satır yazılmaz. Program `Merhaba, Hatice!`, `Merhaba, Ahmet!` ve `Toplam arguman: 2` satırlarını yazar.
 
 <!-- OUTPUT_FOR: ch01_java_giris_lab_code_004 -->
 ```text
@@ -484,7 +484,7 @@ Toplam kredi: 11
 Ortalama kredi: 3,67
 ```
 
-`java KayitOzeti.java Ayse` komutunda ikinci satır `Ogrenci: Ayse` olur, diğer satırlar değişmez. Birden çok argüman verilirse yalnızca ilki kullanılır. Programınız bu çıktıyı veriyor ama koddaki yerleşim farklıysa sorun yoktur. Önemli olan, toplama kuralının tek bir metotta durması ve ortalamanın tamsayı bölmesine düşmemesidir.
+`java KayitOzeti.java Hatice` komutunda ikinci satır `Ogrenci: Hatice` olur, diğer satırlar değişmez. Birden çok argüman verilirse yalnızca ilki kullanılır. Programınız bu çıktıyı veriyor ama koddaki yerleşim farklıysa sorun yoktur. Önemli olan, toplama kuralının tek bir metotta durması ve ortalamanın tamsayı bölmesine düşmemesidir.
 
 ### Ek görevlerin denetimi
 
@@ -500,7 +500,7 @@ language: java
 // File: Karsilama.java
 // Sadeleştirilmiş kaynak dosyası: iki değişken, iki satır
 void main() {
-    String ogrenciAdi = "Ayse Yilmaz";
+    String ogrenciAdi = "Hatice Kirbas";
     String dersAdi = "Nesneye Yonelik Programlama";
     IO.println("Hos geldiniz, " + ogrenciAdi);
     IO.println("Kayit olunan ders: " + dersAdi);
@@ -508,7 +508,7 @@ void main() {
 ```
 <!-- OUTPUT_FOR: ch01_java_giris_lab_code_009 -->
 ```text
-Hos geldiniz, Ayse Yilmaz
+Hos geldiniz, Hatice Kirbas
 Kayit olunan ders: Nesneye Yonelik Programlama
 ```
 

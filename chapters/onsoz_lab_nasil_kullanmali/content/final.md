@@ -105,11 +105,11 @@ javac -version
 java -version
 
 # Her program kendi klasöründe, tek adımda çalıştırılır
-java KayitOzeti.java Ayse
+java KayitOzeti.java Hatice
 
 # Bir görev .class dosyası istediğinde iki adımda çalıştırılır
 javac KayitOzeti.java
-java KayitOzeti Ayse
+java KayitOzeti Hatice
 ```
 
 Çalışma düzeni için üç kural yeterlidir:

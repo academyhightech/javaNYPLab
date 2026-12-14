@@ -39,7 +39,7 @@ Aşağıdaki dört programı önce yalnızca okuyun. Her program için çıktın
 
 ### A. Başarısız öğrenci kaydı ve sayaç
 
-Bölüm 6'daki çalışan örnekte geçersiz e-posta, öğrenci sayacının artmasını engelliyordu. Bu kez kişi bilgisi geçerli, fakat sınıf düzeyi 0 olan bir öğrenci iki geçerli öğrencinin arasına konmuştur. Hatanın hangi sınıfın kurucusunda doğacağını belirleyin. “Kişi doğrulandı” satırının bu öğrenci için görünüp görünmeyeceğini ve Mehmet'in alacağı numarayı tahmin edin.
+Bölüm 6'daki çalışan örnekte geçersiz e-posta, öğrenci sayacının artmasını engelliyordu. Bu kez kişi bilgisi geçerli, fakat sınıf düzeyi 0 olan bir öğrenci iki geçerli öğrencinin arasına konmuştur. Hatanın hangi sınıfın kurucusunda doğacağını belirleyin. “Kişi doğrulandı” satırının bu öğrenci için görünüp görünmeyeceğini ve Ahmet'in alacağı numarayı tahmin edin.
 
 <!-- CODE_META
 code_id: ch06_kalitim_lab_code_001
@@ -56,8 +56,8 @@ public class LabSayacKaydi {
         } catch (IllegalArgumentException hata) {
             System.out.println("Reddedildi: " + hata.getMessage());
         }
-        Ogrenci mehmet = new Ogrenci("K102", 1);
-        System.out.println("Son numara: " + mehmet.getOgrenciNo());
+        Ogrenci ahmet = new Ogrenci("K102", 1);
+        System.out.println("Son numara: " + ahmet.getOgrenciNo());
     }
 }
 
@@ -102,10 +102,10 @@ language: java
 ```java
 public class LabGolgeAlan {
     public static void main(String[] args) {
-        Ogrenci ayse = new Ogrenci("Ayşe Yılmaz", "Ayşe Y.");
-        System.out.println("Üst metot: " + ayse.kisiAdi());
-        System.out.println("Alt metot: " + ayse.raporAdi());
-        System.out.println("İki alan: " + ayse.ikiAlan());
+        Ogrenci hatice = new Ogrenci("Hatice Kırbaş", "Hatice Y.");
+        System.out.println("Üst metot: " + hatice.kisiAdi());
+        System.out.println("Alt metot: " + hatice.raporAdi());
+        System.out.println("İki alan: " + hatice.ikiAlan());
     }
 }
 
@@ -152,7 +152,7 @@ language: java
 ```java
 public class LabThisZinciri {
     public static void main(String[] args) {
-        GeciciKart kart = new GeciciKart("Ayşe", "20240001");
+        GeciciKart kart = new GeciciKart("Hatice", "20240001");
         System.out.println("Kartın süresi: " + kart.getGun() + " gün");
     }
 }
@@ -203,8 +203,8 @@ language: java
 ```java
 public class LabSuperHedefi {
     public static void main(String[] args) {
-        System.out.println(new KisiSatiri("Ayşe").tanitim());
-        System.out.println(new OgrenciSatiri("Mehmet").tanitim());
+        System.out.println(new KisiSatiri("Hatice").tanitim());
+        System.out.println(new OgrenciSatiri("Ahmet").tanitim());
         System.out.println(new BursluSatir("Elif").tanitim());
     }
 }
@@ -256,9 +256,9 @@ language: java
 ```java
 public class KayipSinifBilgisi {
     public static void main(String[] args) {
-        HataOgrencisi ayse = new HataOgrencisi("Ayşe", 2);
-        System.out.println("Mevcut ekran: " + ayse.tanitim());
-        System.out.println("Yeni deneme: " + ayse.tanitim("Danışman"));
+        HataOgrencisi hatice = new HataOgrencisi("Hatice", 2);
+        System.out.println("Mevcut ekran: " + hatice.tanitim());
+        System.out.println("Yeni deneme: " + hatice.tanitim("Danışman"));
     }
 }
 
@@ -289,11 +289,11 @@ final class HataOgrencisi extends HataKisisi {
 ```
 <!-- OUTPUT_FOR: ch06_kalitim_lab_code_005 -->
 ```text
-Mevcut ekran: Kişi: Ayşe
-Yeni deneme: Danışman — Kişi: Ayşe — sınıf: 2
+Mevcut ekran: Kişi: Hatice
+Yeni deneme: Danışman — Kişi: Hatice — sınıf: 2
 ```
 
-**Belirti.** İlk satırda sınıf düzeyi yoktur, ikinci satırda vardır. Her iki çağrı aynı `ayse` nesnesine gider. Kodu değiştirmeden önce ilk satırın neden yalnızca genel tanıtımı verdiğini bir cümleyle yazın.
+**Belirti.** İlk satırda sınıf düzeyi yoktur, ikinci satırda vardır. Her iki çağrı aynı `hatice` nesnesine gider. Kodu değiştirmeden önce ilk satırın neden yalnızca genel tanıtımı verdiğini bir cümleyle yazın.
 
 **İpucu 1.** Eksik bilgi, `sinif` alanının atanmadığını göstermez. İkinci çağrı aynı nesnedeki bu alanı okuyabildiğine göre sorun alanda değil, hangi gövdenin çağrıldığındadır.
 
@@ -449,7 +449,7 @@ Denemelerinizin sonunda konsoldaki satırları kurucu düzeylerine göre gruplay
 
 ### Görev 1 — Beklenen çıktılar
 
-**A. Başarısız öğrenci kaydı.** İkinci öğrencinin kimlik kodu geçerli olduğu için `Kisi` kurucusu tamamlanır ve “Kişi doğrulandı: K104” satırı görünür. Sınıf denetimi `Ogrenci` gövdesinde başarısız olur. İstisna, sayaç artışından önce fırlatıldığı için numara üretilmez. Mehmet bu yüzden `20240002` numarasını alır. Ortak kural başarıyla bitmiş olsa da nesne kullanılabilir hâle gelmemiştir.
+**A. Başarısız öğrenci kaydı.** İkinci öğrencinin kimlik kodu geçerli olduğu için `Kisi` kurucusu tamamlanır ve “Kişi doğrulandı: K104” satırı görünür. Sınıf denetimi `Ogrenci` gövdesinde başarısız olur. İstisna, sayaç artışından önce fırlatıldığı için numara üretilmez. Ahmet bu yüzden `20240002` numarasını alır. Ortak kural başarıyla bitmiş olsa da nesne kullanılabilir hâle gelmemiştir.
 
 <!-- OUTPUT_FOR: ch06_kalitim_lab_code_001 -->
 ```text
@@ -466,32 +466,32 @@ Son numara: 20240002
 
 <!-- OUTPUT_FOR: ch06_kalitim_lab_code_002 -->
 ```text
-Üst metot: Ayşe Yılmaz
-Alt metot: Ayşe Y.
-İki alan: Ayşe Yılmaz / Ayşe Y.
+Üst metot: Hatice Kırbaş
+Alt metot: Hatice Y.
+İki alan: Hatice Kırbaş / Hatice Y.
 ```
 
 **C. `this` zinciri.** Dış çağrı iki parametreli kurucudan başlar. `this(ad, ogrenciNo, 7)` aynı sınıftaki üç parametreli kurucuya, o da `super(ad, ogrenciNo)` ile iki üst sınıfa gider. İlk yazan kart kaydı, ikinci yazan öğrenci kartı, üçüncü yazan üç parametreli geçici kart gövdesidir. İki parametreli kurucunun kendi satırı bütün zincir döndükten sonra, dördüncü sırada görülür. Bir kurucu gövdesinde yalnızca bir açık kurucu çağrısı bulunabilir. Bu nedenle `this` çağrısından sonra `super(ad)` eklenemez.
 
 <!-- OUTPUT_FOR: ch06_kalitim_lab_code_003 -->
 ```text
-1. Kart sahibinin adı: Ayşe
+1. Kart sahibinin adı: Hatice
 2. Öğrenci numarası: 20240001
 3. Geçici kart süresi: 7
 4. Varsayılan süre kullanıldı.
 Kartın süresi: 7 gün
 ```
 
-**D. `super` hedefi.** `OgrenciSatiri`, `tanitim()` metodunu kalıtır ve kendi gövdesini yazmaz. Bu yüzden Mehmet'in satırı `KisiSatiri` gövdesinden gelir. `BursluSatir` içindeki `super.tanitim()` çağrısı doğrudan üst sınıf olan `OgrenciSatiri` üzerinden aranır. Orada bir bildirim bulunmadığı için kalıtılan `KisiSatiri` uygulaması çalışır. Ortadaki sınıfın bildirimi olmaması çağrıyı engellemez.
+**D. `super` hedefi.** `OgrenciSatiri`, `tanitim()` metodunu kalıtır ve kendi gövdesini yazmaz. Bu yüzden Ahmet'in satırı `KisiSatiri` gövdesinden gelir. `BursluSatir` içindeki `super.tanitim()` çağrısı doğrudan üst sınıf olan `OgrenciSatiri` üzerinden aranır. Orada bir bildirim bulunmadığı için kalıtılan `KisiSatiri` uygulaması çalışır. Ortadaki sınıfın bildirimi olmaması çağrıyı engellemez.
 
 <!-- OUTPUT_FOR: ch06_kalitim_lab_code_004 -->
 ```text
-Ad: Ayşe
-Ad: Mehmet
+Ad: Hatice
+Ad: Ahmet
 Ad: Elif — burslu
 ```
 
-**Değişiklik denemeleri.** A programında `K10` kodu `Kisi` kurucusunda reddedilir: “Kişi doğrulandı” satırı görünmez ve ileti `Reddedildi: Geçersiz kimlik kodu: K10` olur. Mehmet yine `20240002` alır. B programında alt alan silinince `this.ad` kalıtılan üst alanı gösterir. Kurucudaki ikinci atama ilk değerin üzerine yazar ve üç satırda da `Ayşe Y.` görünür. C programında dört numaralı satır kaybolur, çünkü iki parametreli kurucu hiç çağrılmaz. D programında Mehmet'in satırı `Ad: Mehmet — öğrenci`, Elif'in satırı `Ad: Elif — öğrenci — burslu` olur: `super.tanitim()` artık ortadaki sınıfın yeni gövdesini bulur.
+**Değişiklik denemeleri.** A programında `K10` kodu `Kisi` kurucusunda reddedilir: “Kişi doğrulandı” satırı görünmez ve ileti `Reddedildi: Geçersiz kimlik kodu: K10` olur. Ahmet yine `20240002` alır. B programında alt alan silinince `this.ad` kalıtılan üst alanı gösterir. Kurucudaki ikinci atama ilk değerin üzerine yazar ve üç satırda da `Hatice Y.` görünür. C programında dört numaralı satır kaybolur, çünkü iki parametreli kurucu hiç çağrılmaz. D programında Ahmet'in satırı `Ad: Ahmet — öğrenci`, Elif'in satırı `Ad: Elif — öğrenci — burslu` olur: `super.tanitim()` artık ortadaki sınıfın yeni gövdesini bulur.
 
 ### Görev 2 — Düzeltilmiş program
 
@@ -506,9 +506,9 @@ language: java
 ```java
 public class DuzeltilmisTanitim {
     public static void main(String[] args) {
-        TamOgrenci ayse = new TamOgrenci("Ayşe", 2);
-        System.out.println("Mevcut ekran: " + ayse.tanitim());
-        System.out.println("Yeni deneme: " + ayse.tanitim("Danışman"));
+        TamOgrenci hatice = new TamOgrenci("Hatice", 2);
+        System.out.println("Mevcut ekran: " + hatice.tanitim());
+        System.out.println("Yeni deneme: " + hatice.tanitim("Danışman"));
     }
 }
 
@@ -544,8 +544,8 @@ final class TamOgrenci extends TemelTanitim {
 ```
 <!-- OUTPUT_FOR: ch06_kalitim_lab_code_007 -->
 ```text
-Mevcut ekran: Kişi: Ayşe — sınıf: 2
-Yeni deneme: Danışman — Kişi: Ayşe — sınıf: 2
+Mevcut ekran: Kişi: Hatice — sınıf: 2
+Yeni deneme: Danışman — Kişi: Hatice — sınıf: 2
 ```
 
 İki satırda da sınıf düzeyi bir kez görünür ve ekran ön eki yalnızca ikinci satıra eklenir. Sınıf düzeyini parametreli metotta ayrıca eklediyseniz ikinci satırda `sınıf: 2` iki kez görünür. Bu durumda parametreli metodu `ekran + " — " + tanitim()` biçimine sadeleştirin.

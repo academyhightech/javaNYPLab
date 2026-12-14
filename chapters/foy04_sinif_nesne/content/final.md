@@ -140,7 +140,7 @@ language: java
 ```java
 public class LabKopyaKurucu {
     public static void main(String[] args) {
-        Ogrenci asilOgrenci = new Ogrenci("Ayşe Yılmaz", 2);
+        Ogrenci asilOgrenci = new Ogrenci("Hatice Kırbaş", 2);
         Ogrenci sahteKopya = asilOgrenci;
         sahteKopya.sinif = 4;
         System.out.println("Asıl sınıf: " + asilOgrenci.sinif);
@@ -170,7 +170,7 @@ class Ogrenci {
 
 ### D. Metoda ne geçer?
 
-Üç yardımcı metot, çağıranın verisini değiştirmeye çalışır. Birincisi nesnenin alanına yazar, ikincisi parametreye yeni bir nesne atar, üçüncüsü bir `int` parametreyi artırır. Her çağrıdan sonra `ayse` değişkeninin hangi nesneyi gösterdiğini ve yerel `sinif` değişkeninin değerini tablo halinde yazın. `static` sözcüğü burada da yalnızca kalıp olarak okunur.
+Üç yardımcı metot, çağıranın verisini değiştirmeye çalışır. Birincisi nesnenin alanına yazar, ikincisi parametreye yeni bir nesne atar, üçüncüsü bir `int` parametreyi artırır. Her çağrıdan sonra `hatice` değişkeninin hangi nesneyi gösterdiğini ve yerel `sinif` değişkeninin değerini tablo halinde yazın. `static` sözcüğü burada da yalnızca kalıp olarak okunur.
 
 <!-- CODE_META
 code_id: ch04_sinif_nesne_lab_code_004
@@ -194,12 +194,12 @@ public class LabDegerleGecirme {
     }
 
     public static void main(String[] args) {
-        Ogrenci ayse = new Ogrenci("Ayşe Yılmaz");
+        Ogrenci hatice = new Ogrenci("Hatice Kırbaş");
         int sinif = 2;
-        ortalamaGuncelle(ayse, 3.4);
-        referansiDegistirmeDene(ayse);
+        ortalamaGuncelle(hatice, 3.4);
+        referansiDegistirmeDene(hatice);
         sinifiArtir(sinif);
-        System.out.println(ayse.ad + ", ortalama: " + ayse.notOrtalamasi + ", sınıf: " + sinif);
+        System.out.println(hatice.ad + ", ortalama: " + hatice.notOrtalamasi + ", sınıf: " + sinif);
     }
 }
 
@@ -225,7 +225,7 @@ Dört programı bitirdiğinizde aşağıdaki ifadelerin her birindeki yanlışı
 
 ### Belirti
 
-Bölüm sekreterliği, Ayşe'nin bu dönemki kaydını ve gelecek yıl için hazırlanan ayrı bir plan kaydını yan yana görmek istiyor. Ayşe bu dönem 2. sınıftadır. Gelecek yılın planında sınıf 3 olmalı, bu dönemin kaydı ise değişmemelidir. `MAT201` dersinin kredisi belirtilmediği için 3 kredi varsayılmalıdır. Aşağıdaki program derlenir, istisna vermeden çalışır ve aşağıdaki çıktıyı üretir.
+Bölüm sekreterliği, Hatice'nin bu dönemki kaydını ve gelecek yıl için hazırlanan ayrı bir plan kaydını yan yana görmek istiyor. Hatice bu dönem 2. sınıftadır. Gelecek yılın planında sınıf 3 olmalı, bu dönemin kaydı ise değişmemelidir. `MAT201` dersinin kredisi belirtilmediği için 3 kredi varsayılmalıdır. Aşağıdaki program derlenir, istisna vermeden çalışır ve aşağıdaki çıktıyı üretir.
 
 <!-- CODE_META
 code_id: ch04_sinif_nesne_lab_code_005
@@ -238,13 +238,13 @@ public class LabKayitHatali {
     public static void main(String[] args) {
         Ders nesneyeYonelik = new Ders("BLM204", "Nesneye Yönelik Programlama", 4);
         Ders ayrikMatematik = new Ders("MAT201", "Ayrık Matematik");
-        Ogrenci ayse = new Ogrenci("Ayşe Yılmaz", "20240001", 2);
-        ayse.dersEkle(nesneyeYonelik);
-        ayse.dersEkle(ayrikMatematik);
+        Ogrenci hatice = new Ogrenci("Hatice Kırbaş", "20240001", 2);
+        hatice.dersEkle(nesneyeYonelik);
+        hatice.dersEkle(ayrikMatematik);
         // Gelecek yılın planı için ayrı bir kayıt hazırlanıyor
-        Ogrenci gelecekYil = ayse;
-        gelecekYil.sinif = ayse.sinif + 1;
-        ayse.ozetYaz();
+        Ogrenci gelecekYil = hatice;
+        gelecekYil.sinif = hatice.sinif + 1;
+        hatice.ozetYaz();
         gelecekYil.ozetYaz();
     }
 }
@@ -309,7 +309,7 @@ null (20240001), sınıf 3, toplam kredi 4
   null - null (0 kredi)
 ```
 
-Beklenen çıktıda ilk kayıt `Ayşe Yılmaz (20240001), sınıf 2, toplam kredi 7` satırıyla başlamalı, ikinci kayıt ise aynı ad ve numarayla `sınıf 3` göstermelidir. Her iki kayıtta da `MAT201 - Ayrık Matematik (3 kredi)` satırı yer almalıdır. Çıktıda üç ayrı belirti vardır: öğrencinin adı `null`, bu dönemin sınıfı yanlış ve ikinci dersin bütün alanları varsayılan değerde. Her belirtiyi ayrı bir satıra yazın ve hangi sınıfın hangi satırından doğabileceğini tahmin edin. Belirtilerin her biri farklı bir hatadan gelir. Biri düzeltildiğinde öbürleri kendiliğinden kaybolmaz.
+Beklenen çıktıda ilk kayıt `Hatice Kırbaş (20240001), sınıf 2, toplam kredi 7` satırıyla başlamalı, ikinci kayıt ise aynı ad ve numarayla `sınıf 3` göstermelidir. Her iki kayıtta da `MAT201 - Ayrık Matematik (3 kredi)` satırı yer almalıdır. Çıktıda üç ayrı belirti vardır: öğrencinin adı `null`, bu dönemin sınıfı yanlış ve ikinci dersin bütün alanları varsayılan değerde. Her belirtiyi ayrı bir satıra yazın ve hangi sınıfın hangi satırından doğabileceğini tahmin edin. Belirtilerin her biri farklı bir hatadan gelir. Biri düzeltildiğinde öbürleri kendiliğinden kaybolmaz.
 
 ### Nereye bakmalı?
 
@@ -317,7 +317,7 @@ Beklenen çıktıda ilk kayıt `Ayşe Yılmaz (20240001), sınıf 2, toplam kred
 
 **İpucu 2.** `Ogrenci` kurucusunda atamanın sol tarafındaki ad neyi gösterir? `Ders` sınıfının iki parametreli kurucusu yeni bir nesne oluşturuyor mu, yoksa oluşmakta olan nesneyi mi dolduruyor? Programda kaç `new Ders` ifadesi çalışır ve bunların kaçının referansı bir değişkende saklanır?
 
-**İpucu 3.** `Ogrenci gelecekYil = ayse;` satırından sonra kaç `Ogrenci` nesnesi vardır? İki ayrı kayıt isteniyorsa ikinci nesnenin `new` ile oluşturulması gerekir. Görev 1'in C programındaki kopya kurucu burada işe yarar. Kopya, Ayşe'nin ders dizisini paylaşmamalı, kendi dizisine aynı `Ders` nesnelerinin referanslarını yazmalıdır.
+**İpucu 3.** `Ogrenci gelecekYil = hatice;` satırından sonra kaç `Ogrenci` nesnesi vardır? İki ayrı kayıt isteniyorsa ikinci nesnenin `new` ile oluşturulması gerekir. Görev 1'in C programındaki kopya kurucu burada işe yarar. Kopya, Hatice'nin ders dizisini paylaşmamalı, kendi dizisine aynı `Ders` nesnelerinin referanslarını yazmalıdır.
 
 Düzeltmeyi yaptıktan sonra programı yeniden çalıştırın ve çıktıyı beklenen satırlarla karşılaştırın. Ardından kendinize şu soruları sorun: Kopya kurucu dizinin kendisini kopyalasaydı, yani `this.kayitliDersler = baska.kayitliDersler;` yazsaydı, plan kaydına eklenen yeni bir ders bu dönemin kaydında da görünür müydü? `ayrikMatematik` dersinin kredisi sonradan 4 yapılsa iki kaydın toplamı da değişir mi? İkinci sorunun yanıtının "evet" olması bir hata mıdır, yoksa aynı dersin paylaşılmasının doğal sonucu mu?
 
@@ -335,8 +335,8 @@ language: java
 ```java
 public class LabParantezsizCagri {
     public static void main(String[] args) {
-        Ogrenci ayse = new Ogrenci("Ayşe Yılmaz", 2);
-        int sonraki = ayse.sonrakiSinif;
+        Ogrenci hatice = new Ogrenci("Hatice Kırbaş", 2);
+        int sonraki = hatice.sonrakiSinif;
         System.out.println("Sonraki sınıf: " + sonraki);
     }
 }
@@ -382,16 +382,16 @@ public class LabKontenjanBaslangic {
     public static void main(String[] args) {
         Ders nesneyeYonelik = new Ders("BLM204", "Nesneye Yönelik Programlama", 4);
         Ders ayrikMatematik = new Ders("MAT201", "Ayrık Matematik", 3);
-        Ogrenci ayse = new Ogrenci("Ayşe Yılmaz", "20240001");
-        Ogrenci mehmet = new Ogrenci("Mehmet Kaya", "20240002");
-        Ogrenci zeynep = new Ogrenci("Zeynep Arslan", "20240003");
-        kayitDene(ayse, nesneyeYonelik);
-        kayitDene(mehmet, nesneyeYonelik);
-        kayitDene(zeynep, nesneyeYonelik);
-        kayitDene(ayse, ayrikMatematik);
-        ayse.ozetYaz();
-        mehmet.ozetYaz();
-        zeynep.ozetYaz();
+        Ogrenci hatice = new Ogrenci("Hatice Kırbaş", "20240001");
+        Ogrenci ahmet = new Ogrenci("Ahmet Çifci", "20240002");
+        Ogrenci yasemin = new Ogrenci("Yasemin Cömert", "20240003");
+        kayitDene(hatice, nesneyeYonelik);
+        kayitDene(ahmet, nesneyeYonelik);
+        kayitDene(yasemin, nesneyeYonelik);
+        kayitDene(hatice, ayrikMatematik);
+        hatice.ozetYaz();
+        ahmet.ozetYaz();
+        yasemin.ozetYaz();
     }
 }
 
@@ -446,19 +446,19 @@ class Ogrenci {
 ```
 <!-- OUTPUT_FOR: ch04_sinif_nesne_lab_code_007 -->
 ```text
-KABUL: Ayşe Yılmaz -> BLM204
-KABUL: Mehmet Kaya -> BLM204
-KABUL: Zeynep Arslan -> BLM204
-KABUL: Ayşe Yılmaz -> MAT201
-Ayşe Yılmaz (20240001): 7 kredi | BLM204 MAT201
-Mehmet Kaya (20240002): 4 kredi | BLM204
-Zeynep Arslan (20240003): 4 kredi | BLM204
+KABUL: Hatice Kırbaş -> BLM204
+KABUL: Ahmet Çifci -> BLM204
+KABUL: Yasemin Cömert -> BLM204
+KABUL: Hatice Kırbaş -> MAT201
+Hatice Kırbaş (20240001): 7 kredi | BLM204 MAT201
+Ahmet Çifci (20240002): 4 kredi | BLM204
+Yasemin Cömert (20240003): 4 kredi | BLM204
 ```
 
 **Kendini denetle**
 
 - Dört `KABUL` satırı ve üç özet satırı görmelisiniz.
-- Ayşe'nin satırı `7 kredi` göstermelidir: 4 + 3.
+- Hatice'nin satırı `7 kredi` göstermelidir: 4 + 3.
 - `BLM204` üç öğrencinin dizisinde de aynı nesnedir. Programda yalnızca iki `new Ders` ifadesi olduğunu sayarak bunu doğrulayın.
 - Program derlenmiyorsa dosya adının `public class` adıyla aynı olup olmadığına bakın.
 
@@ -469,7 +469,7 @@ Zeynep Arslan (20240003): 4 kredi | BLM204
 **Kendini denetle**
 
 - İlk çıktı satırı `Ders oluşmadı: kredi 1 ile 8 arasında olmalı: 12` olmalıdır.
-- Ayşe'nin özeti yine `7 kredi` göstermelidir. Gösteriyorsa iki parametreli kurucu krediyi doğru tamamlıyordur.
+- Hatice'nin özeti yine `7 kredi` göstermelidir. Gösteriyorsa iki parametreli kurucu krediyi doğru tamamlıyordur.
 - `MAT201` satırı `0 kredi` ya da `null` gösteriyorsa ikinci kurucuda `this(...)` yerine `new Ders(...)` yazmış olabilirsiniz. Bu, Görev 2'deki hatanın aynısıdır.
 - İki parametreli kurucuda doğrulama kodunu yeniden yazdıysanız silin. Doğrulama yalnızca üç parametreli kurucuda bulunmalı, `this(...)` çağrısı ise kurucunun ilk satırında durmalıdır.
 
@@ -479,39 +479,39 @@ Zeynep Arslan (20240003): 4 kredi | BLM204
 
 **Kendini denetle**
 
-- `KABUL: Ayşe Yılmaz -> BLM204 (boş yer: 1)` ve `KABUL: Mehmet Kaya -> BLM204 (boş yer: 0)` satırlarını görmelisiniz.
-- Zeynep için satır `RED: Zeynep Arslan -> BLM204 (boş yer: 0)` olmalıdır.
-- Zeynep kabul ediliyorsa `kayitliSayi` alanının gerçekten arttığını kontrol edin. Artırmayı `dersEkle` içindeki `return true;` satırından sonra yazdıysanız o satır hiç çalışmaz.
+- `KABUL: Hatice Kırbaş -> BLM204 (boş yer: 1)` ve `KABUL: Ahmet Çifci -> BLM204 (boş yer: 0)` satırlarını görmelisiniz.
+- Yasemin için satır `RED: Yasemin Cömert -> BLM204 (boş yer: 0)` olmalıdır.
+- Yasemin kabul ediliyorsa `kayitliSayi` alanının gerçekten arttığını kontrol edin. Artırmayı `dersEkle` içindeki `return true;` satırından sonra yazdıysanız o satır hiç çalışmaz.
 - Boş yer sayısı her öğrenci için ayrı görünüyorsa sayacı `Ders` yerine `Ogrenci` sınıfına koymuş olabilirsiniz. Kontenjan dersin durumudur ve tek bir `Ders` nesnesinde tutulmalıdır.
 
 ### Adım 4 — Dersten çekilmeyi ekleyin
 
-`Ogrenci` sınıfına `boolean dersCikar(Ders ders)` metodu yazın. Metot, dersi `kayitliDersler` dizisinde `==` ile arasın. Bulursa sonraki elemanları birer yuva sola kaydırsın, son dolu yuvayı `null` yapsın, `dersSayisi` değerini ve dersin `kayitliSayi` alanını birer azaltsın ve `true` döndürsün. Bulamazsa hiçbir şeyi değiştirmeden `false` döndürsün. `main` içinde Mehmet'i `BLM204` dersinden iki kez çıkarmayı deneyin ve iki sonucu yazdırın. Sonra Zeynep için kaydı yeniden deneyin.
+`Ogrenci` sınıfına `boolean dersCikar(Ders ders)` metodu yazın. Metot, dersi `kayitliDersler` dizisinde `==` ile arasın. Bulursa sonraki elemanları birer yuva sola kaydırsın, son dolu yuvayı `null` yapsın, `dersSayisi` değerini ve dersin `kayitliSayi` alanını birer azaltsın ve `true` döndürsün. Bulamazsa hiçbir şeyi değiştirmeden `false` döndürsün. `main` içinde Ahmet'i `BLM204` dersinden iki kez çıkarmayı deneyin ve iki sonucu yazdırın. Sonra Yasemin için kaydı yeniden deneyin.
 
 Arama için `==` kullanılmasının nedeni, öğrencinin dizisindeki yuvanın kayıt masasındaki aynı `Ders` nesnesini göstermesidir. Bölüm 4'teki Şekil 4.3'te gördüğünüz gibi `==` iki referansın aynı nesneye varıp varmadığını sınar. Bu görevde aranan şey de tam olarak budur.
 
 **Kendini denetle**
 
-- `Mehmet BLM204 çıkardı mı: true` ve ardından `Mehmet BLM204 yine çıkardı mı: false` satırlarını görmelisiniz.
-- Zeynep'in ikinci denemesi `KABUL: Zeynep Arslan -> BLM204 (boş yer: 0)` olmalıdır.
-- Mehmet'in özeti `0 kredi |` ile bitmelidir. Burada `NullPointerException` alıyorsanız son yuva `null` yapılmış ama `dersSayisi` azaltılmamış olabilir. Bu durumda `toplamKredi` döngüsü boş yuvaya ulaşır.
+- `Ahmet BLM204 çıkardı mı: true` ve ardından `Ahmet BLM204 yine çıkardı mı: false` satırlarını görmelisiniz.
+- Yasemin'in ikinci denemesi `KABUL: Yasemin Cömert -> BLM204 (boş yer: 0)` olmalıdır.
+- Ahmet'in özeti `0 kredi |` ile bitmelidir. Burada `NullPointerException` alıyorsanız son yuva `null` yapılmış ama `dersSayisi` azaltılmamış olabilir. Bu durumda `toplamKredi` döngüsü boş yuvaya ulaşır.
 - İkinci çekilme denemesi `true` dönüyorsa metot, ders bulunmadığında da bir şeyleri değiştiriyordur.
 
 ### Adım 5 — Bütün akışı doğrulayın
 
-Programı baştan sona çalıştırın ve çıktıyı satır satır izleyin. Her `KABUL` ya da `RED` satırının yanına, o anda `BLM204` dersinin `kayitliSayi` değerini not edin. Ayşe'nin `MAT201` kaydının neden kabul edildiğini hem kredi sınırı hem kontenjan açısından gerekçelendirin.
+Programı baştan sona çalıştırın ve çıktıyı satır satır izleyin. Her `KABUL` ya da `RED` satırının yanına, o anda `BLM204` dersinin `kayitliSayi` değerini not edin. Hatice'nin `MAT201` kaydının neden kabul edildiğini hem kredi sınırı hem kontenjan açısından gerekçelendirin.
 
 **Kendini denetle**
 
-- Çıktı on bir satırdır ve sonraki üç satırla biter: `Ayşe Yılmaz (20240001): 7 kredi | BLM204 MAT201`, `Mehmet Kaya (20240002): 0 kredi |`, `Zeynep Arslan (20240003): 4 kredi | BLM204`.
-- `MAT201` satırında boş yer 1 görünmelidir, çünkü bu derse yalnızca Ayşe kayıtlıdır.
+- Çıktı on bir satırdır ve sonraki üç satırla biter: `Hatice Kırbaş (20240001): 7 kredi | BLM204 MAT201`, `Ahmet Çifci (20240002): 0 kredi |`, `Yasemin Cömert (20240003): 4 kredi | BLM204`.
+- `MAT201` satırında boş yer 1 görünmelidir, çünkü bu derse yalnızca Hatice kayıtlıdır.
 - Toplam kredi ile ders listesi uyuşmuyorsa `dersCikar` içindeki kaydırma döngüsünün sınırını kontrol edin: döngü `dersSayisi - 1` değerine kadar dönmelidir.
 
 Bitirdikten sonra iki sınır durumunu ayrıca deneyin. İlkinde aynı öğrenciyi aynı derse iki kez kaydetmeyi deneyin. Mevcut kurallar bunu engeller mi? Engellemiyorsa hangi denetimin eksik olduğunu yazın. İkincisinde bir öğrenciye beş ders eklemeye çalışın. Hangi koşul önce devreye girer: dizi kapasitesi mi, kredi sınırı mı? Bu iki deneme, kuralların hangi sırayla denetlendiğini görmenizi sağlar.
 
 ## Ek görevler
 
-1. `Kayit` sınıfını `Ogrenci`, `Ders`, `vizeNotu` ve `finalNotu` alanlarıyla yazın. `ortalama()` metodu vizenin yüzde 40'ı ile finalin yüzde 60'ını toplasın, `gectiMi()` ise ortalamanın 50 ve üzeri olup olmadığını döndürsün. 60 vize ve 80 final için `Ayşe Yılmaz - BLM204: ortalama 72.0, geçti` satırını üretin.
+1. `Kayit` sınıfını `Ogrenci`, `Ders`, `vizeNotu` ve `finalNotu` alanlarıyla yazın. `ortalama()` metodu vizenin yüzde 40'ı ile finalin yüzde 60'ını toplasın, `gectiMi()` ise ortalamanın 50 ve üzeri olup olmadığını döndürsün. 60 vize ve 80 final için `Hatice Kırbaş - BLM204: ortalama 72.0, geçti` satırını üretin.
 
    İpucu: `(40 * vizeNotu + 60 * finalNotu) / 100.0` ifadesi ondalık yuvarlama artıklarını önler.
 
@@ -564,11 +564,11 @@ Kopya sınıf: 1
 Aynı ad nesnesi: true
 ```
 
-**D. Değerle geçirme.** `ortalamaGuncelle`, referansın kopyasıyla asıl nesneye ulaşır ve ortalamayı 3.4 yapar. `referansiDegistirmeDene`, yalnızca kendi yerel kopyasını yeni bir nesneye yönlendirir. `ayse` eski nesneyi göstermeye devam eder ve ortalama 0.0 olmaz. `sinifiArtir` ise `int` değerinin kopyasını artırır, `main` içindeki `sinif` 2 kalır.
+**D. Değerle geçirme.** `ortalamaGuncelle`, referansın kopyasıyla asıl nesneye ulaşır ve ortalamayı 3.4 yapar. `referansiDegistirmeDene`, yalnızca kendi yerel kopyasını yeni bir nesneye yönlendirir. `hatice` eski nesneyi göstermeye devam eder ve ortalama 0.0 olmaz. `sinifiArtir` ise `int` değerinin kopyasını artırır, `main` içindeki `sinif` 2 kalır.
 
 <!-- OUTPUT_FOR: ch04_sinif_nesne_lab_code_004 -->
 ```text
-Ayşe Yılmaz, ortalama: 3.4, sınıf: 2
+Hatice Kırbaş, ortalama: 3.4, sınıf: 2
 ```
 
 **Yanlış ifadelerin düzeltilmesi.**
@@ -594,13 +594,13 @@ public class LabKayitDuzeltilmis {
     public static void main(String[] args) {
         Ders nesneyeYonelik = new Ders("BLM204", "Nesneye Yönelik Programlama", 4);
         Ders ayrikMatematik = new Ders("MAT201", "Ayrık Matematik");
-        Ogrenci ayse = new Ogrenci("Ayşe Yılmaz", "20240001", 2);
-        ayse.dersEkle(nesneyeYonelik);
-        ayse.dersEkle(ayrikMatematik);
+        Ogrenci hatice = new Ogrenci("Hatice Kırbaş", "20240001", 2);
+        hatice.dersEkle(nesneyeYonelik);
+        hatice.dersEkle(ayrikMatematik);
         // Kopya kurucu ayrı bir nesne üretir
-        Ogrenci gelecekYil = new Ogrenci(ayse);
-        gelecekYil.sinif = ayse.sinif + 1;
-        ayse.ozetYaz();
+        Ogrenci gelecekYil = new Ogrenci(hatice);
+        gelecekYil.sinif = hatice.sinif + 1;
+        hatice.ozetYaz();
         gelecekYil.ozetYaz();
     }
 }
@@ -665,10 +665,10 @@ class Ogrenci {
 ```
 <!-- OUTPUT_FOR: ch04_sinif_nesne_lab_code_008 -->
 ```text
-Ayşe Yılmaz (20240001), sınıf 2, toplam kredi 7
+Hatice Kırbaş (20240001), sınıf 2, toplam kredi 7
   BLM204 - Nesneye Yönelik Programlama (4 kredi)
   MAT201 - Ayrık Matematik (3 kredi)
-Ayşe Yılmaz (20240001), sınıf 3, toplam kredi 7
+Hatice Kırbaş (20240001), sınıf 3, toplam kredi 7
   BLM204 - Nesneye Yönelik Programlama (4 kredi)
   MAT201 - Ayrık Matematik (3 kredi)
 ```
@@ -677,7 +677,7 @@ Görev 2'nin sonundaki sorular için: kopya kurucu diziyi paylaşsaydı plan kay
 
 ### Görev 3 — Tamamlanmış kayıt masası
 
-Program önce geçersiz kredili dersi reddeder. Ayşe ve Mehmet `BLM204` kontenjanını doldurur, Zeynep reddedilir. Mehmet çekildiğinde dersin sayacı azalır ve Zeynep'in ikinci denemesi kabul edilir. Mehmet'in ikinci çekilme denemesi, ders artık dizisinde bulunmadığı için `false` döner.
+Program önce geçersiz kredili dersi reddeder. Hatice ve Ahmet `BLM204` kontenjanını doldurur, Yasemin reddedilir. Ahmet çekildiğinde dersin sayacı azalır ve Yasemin'in ikinci denemesi kabul edilir. Ahmet'in ikinci çekilme denemesi, ders artık dizisinde bulunmadığı için `false` döner.
 
 <!-- CODE_META
 code_id: ch04_sinif_nesne_lab_code_009
@@ -701,19 +701,19 @@ public class LabKontenjanliKayit {
         } catch (IllegalArgumentException hata) {
             System.out.println("Ders oluşmadı: " + hata.getMessage());
         }
-        Ogrenci ayse = new Ogrenci("Ayşe Yılmaz", "20240001");
-        Ogrenci mehmet = new Ogrenci("Mehmet Kaya", "20240002");
-        Ogrenci zeynep = new Ogrenci("Zeynep Arslan", "20240003");
-        kayitDene(ayse, nesneyeYonelik);
-        kayitDene(mehmet, nesneyeYonelik);
-        kayitDene(zeynep, nesneyeYonelik);
-        kayitDene(ayse, ayrikMatematik);
-        System.out.println("Mehmet BLM204 çıkardı mı: " + mehmet.dersCikar(nesneyeYonelik));
-        System.out.println("Mehmet BLM204 yine çıkardı mı: " + mehmet.dersCikar(nesneyeYonelik));
-        kayitDene(zeynep, nesneyeYonelik);
-        ayse.ozetYaz();
-        mehmet.ozetYaz();
-        zeynep.ozetYaz();
+        Ogrenci hatice = new Ogrenci("Hatice Kırbaş", "20240001");
+        Ogrenci ahmet = new Ogrenci("Ahmet Çifci", "20240002");
+        Ogrenci yasemin = new Ogrenci("Yasemin Cömert", "20240003");
+        kayitDene(hatice, nesneyeYonelik);
+        kayitDene(ahmet, nesneyeYonelik);
+        kayitDene(yasemin, nesneyeYonelik);
+        kayitDene(hatice, ayrikMatematik);
+        System.out.println("Ahmet BLM204 çıkardı mı: " + ahmet.dersCikar(nesneyeYonelik));
+        System.out.println("Ahmet BLM204 yine çıkardı mı: " + ahmet.dersCikar(nesneyeYonelik));
+        kayitDene(yasemin, nesneyeYonelik);
+        hatice.ozetYaz();
+        ahmet.ozetYaz();
+        yasemin.ozetYaz();
     }
 }
 
@@ -800,16 +800,16 @@ class Ogrenci {
 <!-- OUTPUT_FOR: ch04_sinif_nesne_lab_code_009 -->
 ```text
 Ders oluşmadı: kredi 1 ile 8 arasında olmalı: 12
-KABUL: Ayşe Yılmaz -> BLM204 (boş yer: 1)
-KABUL: Mehmet Kaya -> BLM204 (boş yer: 0)
-RED: Zeynep Arslan -> BLM204 (boş yer: 0)
-KABUL: Ayşe Yılmaz -> MAT201 (boş yer: 1)
-Mehmet BLM204 çıkardı mı: true
-Mehmet BLM204 yine çıkardı mı: false
-KABUL: Zeynep Arslan -> BLM204 (boş yer: 0)
-Ayşe Yılmaz (20240001): 7 kredi | BLM204 MAT201
-Mehmet Kaya (20240002): 0 kredi |
-Zeynep Arslan (20240003): 4 kredi | BLM204
+KABUL: Hatice Kırbaş -> BLM204 (boş yer: 1)
+KABUL: Ahmet Çifci -> BLM204 (boş yer: 0)
+RED: Yasemin Cömert -> BLM204 (boş yer: 0)
+KABUL: Hatice Kırbaş -> MAT201 (boş yer: 1)
+Ahmet BLM204 çıkardı mı: true
+Ahmet BLM204 yine çıkardı mı: false
+KABUL: Yasemin Cömert -> BLM204 (boş yer: 0)
+Hatice Kırbaş (20240001): 7 kredi | BLM204 MAT201
+Ahmet Çifci (20240002): 0 kredi |
+Yasemin Cömert (20240003): 4 kredi | BLM204
 ```
 
 Sınır denemeleri için: mevcut kurallar aynı dersin aynı öğrenciye ikinci kez eklenmesini engellemez, eksik olan, dizide aynı referansın zaten bulunup bulunmadığını soran bir denetimdir. Beşinci ders denemesinde hangi koşulun önce devreye gireceği derslerin kredisine bağlıdır. Krediler küçükse dört yuvalık dizi önce dolar, büyükse 10 kredilik sınır önce aşılır.
@@ -827,10 +827,10 @@ language: java
 ```java
 public class LabKayitNotu {
     public static void main(String[] args) {
-        Ogrenci ayse = new Ogrenci("Ayşe Yılmaz");
+        Ogrenci hatice = new Ogrenci("Hatice Kırbaş");
         Ders nesneyeYonelik = new Ders("BLM204");
-        Kayit birinci = new Kayit(ayse, nesneyeYonelik, 60, 80);
-        Kayit ikinci = new Kayit(ayse, new Ders("MAT201"), 30, 45);
+        Kayit birinci = new Kayit(hatice, nesneyeYonelik, 60, 80);
+        Kayit ikinci = new Kayit(hatice, new Ders("MAT201"), 30, 45);
         System.out.println(birinci.ozetMetni());
         System.out.println(ikinci.ozetMetni());
         System.out.println("Aynı öğrenci: " + (birinci.ogrenci == ikinci.ogrenci));
@@ -876,8 +876,8 @@ class Kayit {
 ```
 <!-- OUTPUT_FOR: ch04_sinif_nesne_lab_code_010 -->
 ```text
-Ayşe Yılmaz - BLM204: ortalama 72.0, geçti
-Ayşe Yılmaz - MAT201: ortalama 39.0, kaldı
+Hatice Kırbaş - BLM204: ortalama 72.0, geçti
+Hatice Kırbaş - MAT201: ortalama 39.0, kaldı
 Aynı öğrenci: true
 ```
 

@@ -141,7 +141,7 @@ public class MetinTahmini {
         String kod = "BM201";
         String girilen = new String("BM201");
         System.out.println((kod == girilen) + " " + kod.equals(girilen) + " " + "bm201".equalsIgnoreCase(kod));
-        System.out.println("Ali".compareTo("Veli") + " " + "BM".compareTo("BM201"));
+        System.out.println("Elif".compareTo("Rıfat") + " " + "BM".compareTo("BM201"));
         System.out.println("Programlama".substring(3, 7) + " " + "a,b,,c".split(",").length);
 
         StringBuilder ters = new StringBuilder("BM204").reverse();
@@ -303,7 +303,7 @@ language: java
 public class TranskriptIskelet {
     public static void main(String[] args) {
         // Girdi verisi: paralel ilkel tip dizileri ve var ile çıkarım
-        var ogrenciAdi = "Elif Kaya";
+        var ogrenciAdi = "Elif Çifci";
         String[] dersKodlari = {"BM201", "BM203", "MAT101", "FIZ102"};
         int[] krediler = {6, 5, 4, 4};
         int[] basariPuanlari = {72, 88, 45, 91};
@@ -325,7 +325,7 @@ public class TranskriptIskelet {
 ```
 <!-- OUTPUT_FOR: ch02_tipler_kontrol_lab_code_006 -->
 ```text
-Öğrenci: Elif Kaya
+Öğrenci: Elif Çifci
 BM201 (6 kredi): 72 -> BB
 BM203 (5 kredi): 88 -> BA
 MAT101 (4 kredi): 45 -> FF
@@ -421,13 +421,13 @@ YANLIŞ == : false DOĞRU equals : true
 3345
 ```
 
-**C.** `ad` değişmez, çünkü yeni nesne atanmamıştır. `new String` ayrı nesne oluşturur, `equals` ve `equalsIgnoreCase` içeriğe bakar. `'A' - 'V'` -21'dir. `"BM"` metni `"BM201"`in önekidir ve sonuç uzunluk farkı olan -3'tür. `substring(3, 7)` dört karakter alır. `split` ortadaki boş parçayı korur. `StringBuilder` ise yerinde ters çevrilir. Türkçe dil ayarında `i` harfi `İ` olur, bu yüzden kod karşılaştırmasında `Locale.ROOT` kullanılır.
+**C.** `ad` değişmez, çünkü yeni nesne atanmamıştır. `new String` ayrı nesne oluşturur, `equals` ve `equalsIgnoreCase` içeriğe bakar. `'E' - 'R'` -13'tür. `"BM"` metni `"BM201"`in önekidir ve sonuç uzunluk farkı olan -3'tür. `substring(3, 7)` dört karakter alır. `split` ortadaki boş parçayı korur. `StringBuilder` ise yerinde ters çevrilir. Türkçe dil ayarında `i` harfi `İ` olur, bu yüzden kod karşılaştırmasında `Locale.ROOT` kullanılır.
 
 <!-- OUTPUT_FOR: ch02_tipler_kontrol_lab_code_003 -->
 ```text
 ali
 false true true
--21 -3
+-13 -3
 gram 4
 402MB 5
 TITLE TİTLE
@@ -502,7 +502,7 @@ import java.util.List;
 public class BolumUygulamasi {
     public static void main(String[] args) {
         // Girdi verisi: ilkel dizileri ve var ile çıkarım
-        var ogrenciAdi = "Elif Kaya";
+        var ogrenciAdi = "Elif Çifci";
         String[] dersKodlari = {"BM201", "BM203", "MAT101", "FIZ102"};
         int[] krediler = {6, 5, 4, 4};
         int[] basariPuanlari = {72, 88, 45, 91};
@@ -572,7 +572,7 @@ public class BolumUygulamasi {
 ```
 <!-- OUTPUT_FOR: ch02_tipler_kontrol_lab_code_008 -->
 ```text
-Öğrenci   : Elif Kaya
+Öğrenci   : Elif Çifci
 Dersler   : BM201=BB, BM203=BA, MAT101=FF, FIZ102=AA
 Kalan     : MAT101 (%25)
 En yüksek : 91
