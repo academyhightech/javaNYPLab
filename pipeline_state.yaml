@@ -8,7 +8,8 @@ pipeline:
   created_at: '2026-12-13T22:36:06+03:00'
   updated_at: '2026-12-13T22:36:06+03:00'
   active_chapter: onsoz_lab_nasil_kullanmali
-  next_action: Föyler ../javaNYP/lab kaynağından aktarıldı; önsöz yazılıp onaylanacak.
+  next_action: Föyler ../javaNYP/lab kaynağından aktarıldı; önsöz yazılıp
+    onaylanacak.
 production_context:
   producer_model: manual
   observer_model: manual
@@ -315,3 +316,17 @@ export_state:
   pdf_generated: false
   included_chapters: []
 history: []
+release:
+  version: 0.1.1
+  status: published
+  last_export: logs/production/export_20261214T161505.json
+  last_export_formats: &id001
+  - docx
+  - pdf
+  - html
+  history:
+  - version: 0.1.1
+    tagged_at: '2026-12-14T16:15:33.210994+00:00'
+    formats: *id001
+    export_path: exports/v0.1.1
+    chapter_count: 15

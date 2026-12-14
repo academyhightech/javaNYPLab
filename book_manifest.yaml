@@ -74,12 +74,13 @@ persona:
   - gördüğünüz gibi çok kolay
   - kaynak gösterilmeden 'araştırmalar gösteriyor ki'
   - birinci çoğul şahıs pazarlama dili
-  - Türkçe karakterli kod tanımlayıcısı (Öğrenci, kayıtOl) — tanımlayıcılar ASCII yazılır (Ogrenci, kayitOl)
+  - Türkçe karakterli kod tanımlayıcısı (Öğrenci, kayıtOl) — tanımlayıcılar
+    ASCII yazılır (Ogrenci, kayitOl)
   style_notes: Alan sınıfları, metotları ve değişkenleri Türkçe ve ASCII ile
     adlandırılır (Ogrenci, OgretimUyesi, kayitOl()); Java API adları (List,
-    equals) olduğu gibi kalır. Yorumlar ve açıklamalar Türkçedir. Her kod
-    örneği Java 25 ile derlenir; çıktısı verilen örnekler çalıştırılarak
-    doğrulanmış çıktıyı gösterir.
+    equals) olduğu gibi kalır. Yorumlar ve açıklamalar Türkçedir. Her kod örneği
+    Java 25 ile derlenir; çıktısı verilen örnekler çalıştırılarak doğrulanmış
+    çıktıyı gösterir.
 
 automation:
   code_meta_required: true
@@ -92,8 +93,8 @@ automation:
 integrated_project:
   name: Üniversite Ders Kayıt Sistemi
   description: Ana kitapla ortak bağlam. Föylerdeki programlar ders kayıt
-    kavramları (öğrenci, ders, öğretim üyesi, kayıt, not) üzerinden kurulur;
-    her föy kendi başına derlenip çalışır.
+    kavramları (öğrenci, ders, öğretim üyesi, kayıt, not) üzerinden kurulur; her
+    föy kendi başına derlenip çalışır.
   tech_stack:
   - java 25
   - junit 5
@@ -149,13 +150,15 @@ canonical_terms:
   preferred_form: 'kapsülleme'
   forbidden_forms:
   - 'sarmalama'
-  definition: 'Nesnenin iç durumunu gizleyip yalnızca denetimli metotlarla erişime açma ilkesi.'
+  definition: 'Nesnenin iç durumunu gizleyip yalnızca denetimli metotlarla erişime
+    açma ilkesi.'
 - term: 'erişim belirleyici'
   tr: 'access modifier'
   preferred_form: 'erişim belirleyici'
   forbidden_forms:
   - 'erişim niteleyicisi'
-  definition: 'public, protected, private ve varsayılan erişim düzeylerini belirten anahtar sözcük.'
+  definition: 'public, protected, private ve varsayılan erişim düzeylerini belirten
+    anahtar sözcük.'
 - term: 'kalıtım'
   tr: 'inheritance'
   preferred_form: 'kalıtım'
@@ -207,7 +210,8 @@ canonical_terms:
   preferred_form: 'soyut sınıf'
   forbidden_forms:
   - 'abstract sınıf'
-  definition: 'Doğrudan nesnesi oluşturulamayan, alt sınıflara ortak yapı ve sözleşme sağlayan sınıf.'
+  definition: 'Doğrudan nesnesi oluşturulamayan, alt sınıflara ortak yapı ve sözleşme
+    sağlayan sınıf.'
 - term: 'soyut metot'
   tr: 'abstract method'
   preferred_form: 'soyut metot'
@@ -231,7 +235,8 @@ canonical_terms:
   preferred_form: 'kompozisyon'
   forbidden_forms:
   - 'bileşim'
-  definition: 'Bir nesnenin başka nesneleri parça olarak içermesiyle kurulan sahiptir ilişkisi.'
+  definition: 'Bir nesnenin başka nesneleri parça olarak içermesiyle kurulan sahiptir
+    ilişkisi.'
 - term: 'istisna'
   tr: 'exception'
   preferred_form: 'istisna'
@@ -243,7 +248,8 @@ canonical_terms:
   preferred_form: 'checked istisna'
   forbidden_forms:
   - 'denetlenen istisna'
-  definition: 'Derleyicinin yakalanmasını ya da throws ile bildirilmesini zorunlu kıldığı istisna.'
+  definition: 'Derleyicinin yakalanmasını ya da throws ile bildirilmesini zorunlu
+    kıldığı istisna.'
 - term: 'unchecked istisna'
   tr: 'unchecked exception'
   preferred_form: 'unchecked istisna'
@@ -261,7 +267,8 @@ canonical_terms:
   preferred_form: 'çöp toplayıcı'
   forbidden_forms:
   - 'çöp toplama aracı'
-  definition: 'Erişilemeyen nesnelerin belleğini otomatik olarak geri kazanan JVM bileşeni.'
+  definition: 'Erişilemeyen nesnelerin belleğini otomatik olarak geri kazanan JVM
+    bileşeni.'
 - term: 'ilkel tip'
   tr: 'primitive type'
   preferred_form: 'ilkel tip'
@@ -293,7 +300,8 @@ canonical_terms:
   preferred_form: 'tip parametresi'
   forbidden_forms:
   - 'tür parametresi'
-  definition: 'Generic bir tanımda yer tutan ve kullanımda somut tiple değiştirilen tip (T, E, K, V).'
+  definition: 'Generic bir tanımda yer tutan ve kullanımda somut tiple değiştirilen
+    tip (T, E, K, V).'
 - term: 'koleksiyon'
   tr: 'collection'
   preferred_form: 'koleksiyon'
@@ -305,7 +313,8 @@ canonical_terms:
   preferred_form: 'lambda ifadesi'
   forbidden_forms:
   - 'lambda fonksiyonu'
-  definition: 'Fonksiyonel bir arayüzün tek metodunu kısa sözdizimiyle gerçekleştiren ifade.'
+  definition: 'Fonksiyonel bir arayüzün tek metodunu kısa sözdizimiyle gerçekleştiren
+    ifade.'
 - term: 'fonksiyonel arayüz'
   tr: 'functional interface'
   preferred_form: 'fonksiyonel arayüz'
@@ -322,21 +331,24 @@ canonical_terms:
   preferred_form: 'akış'
   forbidden_forms:
   - 'stream akışı'
-  definition: 'Koleksiyon öğeleri üzerinde ardışık ara ve son işlemlerle çalışan veri hattı (Stream API).'
+  definition: 'Koleksiyon öğeleri üzerinde ardışık ara ve son işlemlerle çalışan veri
+    hattı (Stream API).'
 - term: 'desen eşleştirme'
   tr: 'pattern matching'
   preferred_form: 'desen eşleştirme'
   forbidden_forms:
   - 'örüntü eşleme'
   - 'kalıp eşleştirme'
-  definition: 'Bir değerin tipini ya da yapısını sınayıp parçalarını değişkenlere bağlama.'
+  definition: 'Bir değerin tipini ya da yapısını sınayıp parçalarını değişkenlere
+    bağlama.'
 - term: 'tasarım kalıbı'
   tr: 'design pattern'
   preferred_form: 'tasarım kalıbı'
   forbidden_forms:
   - 'tasarım deseni'
   - 'dizayn paterni'
-  definition: 'Sık karşılaşılan bir tasarım sorununa yeniden kullanılabilir çözüm şablonu.'
+  definition: 'Sık karşılaşılan bir tasarım sorununa yeniden kullanılabilir çözüm
+    şablonu.'
 - term: 'bağlılık'
   tr: 'coupling'
   preferred_form: 'bağlılık'
@@ -354,53 +366,59 @@ canonical_terms:
   preferred_form: 'birim testi'
   forbidden_forms:
   - 'ünite testi'
-  definition: 'Bir sınıfın ya da metodun davranışını yalıtılmış olarak doğrulayan otomatik test.'
+  definition: 'Bir sınıfın ya da metodun davranışını yalıtılmış olarak doğrulayan
+    otomatik test.'
 - term: 'bayt kodu'
   tr: 'bytecode'
   preferred_form: 'bayt kodu'
   forbidden_forms:
   - 'byte kod'
   - 'ara kod'
-  definition: 'javac''ın ürettiği ve JVM tarafından çalıştırılan platformdan bağımsız kod.'
+  definition: 'javac''ın ürettiği ve JVM tarafından çalıştırılan platformdan bağımsız
+    kod.'
 
 chapters:
 - order: 1
   alias: onsoz_lab_nasil_kullanmali
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:55:56.809142+00:00'
-  reviewed_content_sha256: 78919b65d749e6cb1e3cbcefec82bc6be1152dc580fda917e97e282970ba09fd
+  reviewed_content_sha256:
+    78919b65d749e6cb1e3cbcefec82bc6be1152dc580fda917e97e282970ba09fd
   chapter_id: onsoz_lab_nasil_kullanmali
   title: Bu Laboratuvar Kitabını Nasıl Kullanmalı?
   numbered: false
   description: Laboratuvar Kitabının ana kitapla ilişkisi (Föy N ↔ Bölüm N,
-    birlikte kullanım akışı); föylerin isteğe bağlı, notlandırılmayan ve
-    kendi başına çalışılan yapısı; föy bölümlerinin (Bu föyde, Hazırlık,
-    üç görev, Ek görevler, Çözümler) nasıl kullanılacağı; çalışma ortamı
-    (Java 25, java Dosya.java, ana kitap Ek B); tahmin et–çalıştır–karşılaştır
-    yöntemi ve çözümlere ne zaman bakılacağı; föy–bölüm eşleme tablosu.
+    birlikte kullanım akışı); föylerin isteğe bağlı, notlandırılmayan ve kendi
+    başına çalışılan yapısı; föy bölümlerinin (Bu föyde, Hazırlık, üç görev, Ek
+    görevler, Çözümler) nasıl kullanılacağı; çalışma ortamı (Java 25, java
+    Dosya.java, ana kitap Ek B); tahmin et–çalıştır–karşılaştır yöntemi ve
+    çözümlere ne zaman bakılacağı; föy–bölüm eşleme tablosu.
   section_validation:
     enabled: false
   structure:
     mandatory_sections: []
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 2
   alias: foy01_java_giris
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:55:48.050704+00:00'
-  reviewed_content_sha256: e21d337c1eb7ce92a2772776c54e9dceb2eaec2e6711d6fe107dffc3b16a220d
+  reviewed_content_sha256:
+    e21d337c1eb7ce92a2772776c54e9dceb2eaec2e6711d6fe107dffc3b16a220d
   chapter_id: foy01_java_giris
   title: "Föy 1: Java'ya Giriş: JDK, JVM ve İlk Program"
-  description: Bölüm 1 (ch01_java_giris) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 1 (ch01_java_giris) için isteğe bağlı, çözümlü, kendi
+    başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra
+    yapılır.
   companion_chapter: ch01_java_giris
   learning_outcomes:
-  - 'JDK kurulumunuzu `javac -version` ve `java -version` ile doğrulayabilir,
-    `PATH` sorununu tanıyabilirsiniz.'
-  - 'Sadeleştirilmiş, geleneksel ve örnek `main` biçimlerindeki programların
-    çıktısını çalıştırmadan önce tahmin edebilirsiniz.'
-  - 'Derleme, başlatma ve mantık hatalarını ortaya çıktıkları aşamaya göre
-    ayırabilirsiniz.'
-  - 'Paralel dizilerle çalışan küçük bir kayıt özeti programını adım adım
-    kurabilir ve iki yoldan çalıştırabilirsiniz.'
+  - 'JDK kurulumunuzu `javac -version` ve `java -version` ile doğrulayabilir, `PATH`
+    sorununu tanıyabilirsiniz.'
+  - 'Sadeleştirilmiş, geleneksel ve örnek `main` biçimlerindeki programların çıktısını
+    çalıştırmadan önce tahmin edebilirsiniz.'
+  - 'Derleme, başlatma ve mantık hatalarını ortaya çıktıkları aşamaya göre ayırabilirsiniz.'
+  - 'Paralel dizilerle çalışan küçük bir kayıt özeti programını adım adım kurabilir
+    ve iki yoldan çalıştırabilirsiniz.'
   structure: &yapi_foy
     sections:
     - title: Bu föyde
@@ -427,277 +445,316 @@ chapters:
     screenshot_required: false
     default_code_language: java
     default_framework: Java 25
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 3
   alias: foy02_tipler_kontrol
-  status: approved
+  status: published
   approved_at: '2026-12-14T05:01:29.272569+00:00'
-  reviewed_content_sha256: e6f9dc2cb77b91e06ee6e08c8daa8648d10e9b549c6edab4f7cb3908dafd56cb
+  reviewed_content_sha256:
+    e6f9dc2cb77b91e06ee6e08c8daa8648d10e9b549c6edab4f7cb3908dafd56cb
   chapter_id: foy02_tipler_kontrol
   title: "Föy 2: Tipler, Operatörler ve Kontrol Yapıları"
-  description: Bölüm 2 (ch02_tipler_kontrol) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 2 (ch02_tipler_kontrol) için isteğe bağlı, çözümlü, kendi
+    başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra
+    yapılır.
   companion_chapter: ch02_tipler_kontrol
   learning_outcomes:
-  - 'Taşma, tamsayı bölmesi, bileşik atama ve `char` aritmetiğinin ürettiği
-    değerleri çalıştırmadan tahmin edin.'
-  - '`String` ve `Integer` karşılaştırmalarında `==` ile `equals` arasındaki
-    farkı çıktı üzerinden gösterin.'
-  - 'Derleyiciden geçen ama yanlış sonuç veren bir not hesabını kademeli
-    ipuçlarıyla düzeltin.'
-  - 'Paralel dizileri, `switch` ifadelerini, sarmalayıcıyı ve metin bloğunu
-    kullanan bir transkript özetini adım adım kurun.'
+  - 'Taşma, tamsayı bölmesi, bileşik atama ve `char` aritmetiğinin ürettiği değerleri
+    çalıştırmadan tahmin edin.'
+  - '`String` ve `Integer` karşılaştırmalarında `==` ile `equals` arasındaki farkı
+    çıktı üzerinden gösterin.'
+  - 'Derleyiciden geçen ama yanlış sonuç veren bir not hesabını kademeli ipuçlarıyla
+    düzeltin.'
+  - 'Paralel dizileri, `switch` ifadelerini, sarmalayıcıyı ve metin bloğunu kullanan
+    bir transkript özetini adım adım kurun.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 4
   alias: foy03_metot_dizi_bellek
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:55:53.904635+00:00'
-  reviewed_content_sha256: 4c7dd47b00ec2472e733d8a080da07b9f65594406dd128b12f1a90e667506eca
+  reviewed_content_sha256:
+    4c7dd47b00ec2472e733d8a080da07b9f65594406dd128b12f1a90e667506eca
   chapter_id: foy03_metot_dizi_bellek
   title: "Föy 3: Metotlar, Diziler ve Bellek Modeli"
-  description: Bölüm 3 (ch03_metot_dizi_bellek) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 3 (ch03_metot_dizi_bellek) için isteğe bağlı, çözümlü,
+    kendi başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan
+    sonra yapılır.
   companion_chapter: ch03_metot_dizi_bellek
   learning_outcomes:
-  - 'Aşırı yüklenmiş bir çağrının hangi bildirime bağlandığını argüman
-    türlerinden çıkaracaksınız.'
-  - 'Bir metot çağrısının öncesi ve sonrası için yığıt ve öbek şeması
-    çizeceksiniz.'
-  - 'Düzensiz bir dizide yanlış döngü sınırından doğan hatayı bulup
-    düzelteceksiniz.'
-  - 'Katalog araması ve kredi raporunu aynı veri kümesi üzerinde adım adım
-    kuracaksınız.'
+  - 'Aşırı yüklenmiş bir çağrının hangi bildirime bağlandığını argüman türlerinden
+    çıkaracaksınız.'
+  - 'Bir metot çağrısının öncesi ve sonrası için yığıt ve öbek şeması çizeceksiniz.'
+  - 'Düzensiz bir dizide yanlış döngü sınırından doğan hatayı bulup düzelteceksiniz.'
+  - 'Katalog araması ve kredi raporunu aynı veri kümesi üzerinde adım adım kuracaksınız.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 5
   alias: foy04_sinif_nesne
-  status: approved
+  status: published
   approved_at: '2026-12-14T05:01:30.732401+00:00'
-  reviewed_content_sha256: d1187cc217ad8aa3fe9e2c0b21f33d7a949d2d3ea5b1ecd767e10bf04517d57f
+  reviewed_content_sha256:
+    d1187cc217ad8aa3fe9e2c0b21f33d7a949d2d3ea5b1ecd767e10bf04517d57f
   chapter_id: foy04_sinif_nesne
   title: "Föy 4: Sınıf ve Nesne"
-  description: Bölüm 4 (ch04_sinif_nesne) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 4 (ch04_sinif_nesne) için isteğe bağlı, çözümlü, kendi
+    başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra
+    yapılır.
   companion_chapter: ch04_sinif_nesne
   learning_outcomes:
-  - 'Alan ile parametre arasındaki gölgelemeyi, `null` dizi yuvalarını ve
-    takma adı kod okuyarak fark edebilirsiniz.'
-  - 'Bir metoda nesne geçirildiğinde neyin değişip neyin değişmediğini
-    çıktıdan önce söyleyebilirsiniz.'
-  - 'Kurucu zinciri ve doğrulama ile geçersiz nesnelerin oluşmasını
-    engelleyebilirsiniz.'
-  - 'Kontenjanlı bir kayıt masasını adım adım genişletip her adımı beklenen
-    çıktıyla denetleyebilirsiniz.'
+  - 'Alan ile parametre arasındaki gölgelemeyi, `null` dizi yuvalarını ve takma adı
+    kod okuyarak fark edebilirsiniz.'
+  - 'Bir metoda nesne geçirildiğinde neyin değişip neyin değişmediğini çıktıdan önce
+    söyleyebilirsiniz.'
+  - 'Kurucu zinciri ve doğrulama ile geçersiz nesnelerin oluşmasını engelleyebilirsiniz.'
+  - 'Kontenjanlı bir kayıt masasını adım adım genişletip her adımı beklenen çıktıyla
+    denetleyebilirsiniz.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 6
   alias: foy05_kapsulleme
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:52:43.601542+00:00'
-  reviewed_content_sha256: fbcf9cc7b742a42e7f62417a59c5767c7ad05c1350b9d6b371e68808c556e9e5
+  reviewed_content_sha256:
+    fbcf9cc7b742a42e7f62417a59c5767c7ad05c1350b9d6b371e68808c556e9e5
   chapter_id: foy05_kapsulleme
   title: "Föy 5: Kapsülleme, Erişim Belirleyiciler ve Paketler"
-  description: Bölüm 5 (ch05_kapsulleme) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 5 (ch05_kapsulleme) için isteğe bağlı, çözümlü, kendi
+    başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra
+    yapılır.
   companion_chapter: ch05_kapsulleme
   learning_outcomes:
-  - 'Doğrulamanın atamadan önce mi sonra mı yapıldığını, reddedilen çağrıdan
-    sonraki alan değerine bakarak ayırt etmek.'
-  - 'Bir dizinin sızdığı yolu bularak getter''a savunmacı kopya eklemek ve
-    sığ kopyanın sınırını göstermek.'
-  - 'Örnek alanı ile `static` alanın sahipliğini iki nesneli bir denemeyle
-    sınamak.'
-  - 'Paylaşılan değişmez bir ders kodu ile değişen bir şube kaydını adım adım
-    kurmak.'
+  - 'Doğrulamanın atamadan önce mi sonra mı yapıldığını, reddedilen çağrıdan sonraki
+    alan değerine bakarak ayırt etmek.'
+  - 'Bir dizinin sızdığı yolu bularak getter''a savunmacı kopya eklemek ve sığ kopyanın
+    sınırını göstermek.'
+  - 'Örnek alanı ile `static` alanın sahipliğini iki nesneli bir denemeyle sınamak.'
+  - 'Paylaşılan değişmez bir ders kodu ile değişen bir şube kaydını adım adım kurmak.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 7
   alias: foy06_kalitim
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:52:45.164360+00:00'
-  reviewed_content_sha256: ab06eae7a283226fe9272bc07b14bbaefef9b56b21c0d41cc1df42d701deaa72
+  reviewed_content_sha256:
+    ab06eae7a283226fe9272bc07b14bbaefef9b56b21c0d41cc1df42d701deaa72
   chapter_id: foy06_kalitim
   title: "Föy 6: Kalıtım"
   description: Bölüm 6 (ch06_kalitim) için isteğe bağlı, çözümlü, kendi başına
     çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
   companion_chapter: ch06_kalitim
   learning_outcomes:
-  - 'Kurucu zincirinde çağrı yönünü ve gövdelerin tamamlanma sırasını çıktı
-    üzerinden izleyebilirsiniz.'
-  - 'Bir metot bildiriminin ezme mi, aşırı yükleme mi olduğunu imzaya bakarak
-    ayırabilir ve `@Override` ile sınayabilirsiniz.'
-  - 'Üst sınıfta toplanan ortak doğrulamayı ve `super.metot()` ile
-    genişletilen hesabı üç düzeyli bir hiyerarşide kurabilirsiniz.'
-  - 'Bir ilişkinin kalıtıma mı, alan ilişkisine mi uygun olduğunu
-    gerekçesiyle savunabilirsiniz.'
+  - 'Kurucu zincirinde çağrı yönünü ve gövdelerin tamamlanma sırasını çıktı üzerinden
+    izleyebilirsiniz.'
+  - 'Bir metot bildiriminin ezme mi, aşırı yükleme mi olduğunu imzaya bakarak ayırabilir
+    ve `@Override` ile sınayabilirsiniz.'
+  - 'Üst sınıfta toplanan ortak doğrulamayı ve `super.metot()` ile genişletilen hesabı
+    üç düzeyli bir hiyerarşide kurabilirsiniz.'
+  - 'Bir ilişkinin kalıtıma mı, alan ilişkisine mi uygun olduğunu gerekçesiyle savunabilirsiniz.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 8
   alias: foy07_cok_bicimlilik
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:52:46.703732+00:00'
-  reviewed_content_sha256: 8038d74a1296653499ea2afd67f1ef8de7619858f49f457de0171a8066ac1e54
+  reviewed_content_sha256:
+    8038d74a1296653499ea2afd67f1ef8de7619858f49f457de0171a8066ac1e54
   chapter_id: foy07_cok_bicimlilik
   title: "Föy 7: Çok Biçimlilik ve Object Sınıfı"
-  description: Bölüm 7 (ch07_cok_bicimlilik) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 7 (ch07_cok_bicimlilik) için isteğe bağlı, çözümlü, kendi
+    başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra
+    yapılır.
   companion_chapter: ch07_cok_bicimlilik
   learning_outcomes:
-  - 'Bildirilen türle seçilen üyeyi, çalışma sırasında çağrılan örnek metodu
-    gövdesinden ayırın.'
+  - 'Bildirilen türle seçilen üyeyi, çalışma sırasında çağrılan örnek metodu gövdesinden
+    ayırın.'
   - 'Uygun ve uygunsuz tür dönüşümlerini ayrı girdilerle sınayın.'
-  - 'Bir kayıt tekrarının yanlış eşitlik imzasından kaynaklandığını gösterip
-    iki metodu birlikte düzeltin.'
-  - 'Farklı değerlendirme türlerini tek plan hesabına alıp ağırlık ve kod
-    doğrulamasını sınayın.'
+  - 'Bir kayıt tekrarının yanlış eşitlik imzasından kaynaklandığını gösterip iki metodu
+    birlikte düzeltin.'
+  - 'Farklı değerlendirme türlerini tek plan hesabına alıp ağırlık ve kod doğrulamasını
+    sınayın.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 9
   alias: foy08_soyut_arayuz
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:52:48.234961+00:00'
-  reviewed_content_sha256: 0453394c6d48fa7f763414d38f4433ab4ebb0a3c7fb36fb07a6549f75d691a76
+  reviewed_content_sha256:
+    0453394c6d48fa7f763414d38f4433ab4ebb0a3c7fb36fb07a6549f75d691a76
   chapter_id: foy08_soyut_arayuz
   title: "Föy 8: Soyut Sınıflar ve Arayüzler"
-  description: Bölüm 8 (ch08_soyut_arayuz) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 8 (ch08_soyut_arayuz) için isteğe bağlı, çözümlü, kendi
+    başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra
+    yapılır.
   companion_chapter: ch08_soyut_arayuz
   learning_outcomes:
-  - 'Aynı arayüzü kullanan nesnelerin çıktılarını ve varsayılan metotların
-    çağrı sırasını tahmin edin.'
-  - 'Ders koduna göre karşılaştırma, eşitlik ve kayıt sırası kararlarını ayrı
-    ayrı sınayın.'
-  - 'Alt sınıfın kuruluşu tamamlanmadan yapılan ücret çağrısını bulun ve
-    güvenli çağrı noktasına taşıyın.'
-  - 'Yeni tahsilat kalemini var olan rapor dolaşımına ekleyin ve toplamı
-    bağımsız olarak doğrulayın.'
+  - 'Aynı arayüzü kullanan nesnelerin çıktılarını ve varsayılan metotların çağrı sırasını
+    tahmin edin.'
+  - 'Ders koduna göre karşılaştırma, eşitlik ve kayıt sırası kararlarını ayrı ayrı
+    sınayın.'
+  - 'Alt sınıfın kuruluşu tamamlanmadan yapılan ücret çağrısını bulun ve güvenli çağrı
+    noktasına taşıyın.'
+  - 'Yeni tahsilat kalemini var olan rapor dolaşımına ekleyin ve toplamı bağımsız
+    olarak doğrulayın.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 10
   alias: foy09_istisna
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:52:49.777323+00:00'
-  reviewed_content_sha256: 8d5db3a0fef04999447ecd7b56beeb5c8907776e8c0d5348906e280b29fb9fb9
+  reviewed_content_sha256:
+    8d5db3a0fef04999447ecd7b56beeb5c8907776e8c0d5348906e280b29fb9fb9
   chapter_id: foy09_istisna
   title: "Föy 9: İstisna Yönetimi"
   description: Bölüm 9 (ch09_istisna) için isteğe bağlı, çözümlü, kendi başına
     çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
   companion_chapter: ch09_istisna
   learning_outcomes:
-  - 'Çağrı yığınında hangi deyimlerin atlandığını ve hangi işleyicinin
-    çalıştığını izleyin.'
-  - 'Sessizce sıfır döndüren bir ayrıştırıcıyı, satır numarası ve hata nedeni
-    taşıyan bir çözümle düzeltin.'
+  - 'Çağrı yığınında hangi deyimlerin atlandığını ve hangi işleyicinin çalıştığını
+    izleyin.'
+  - 'Sessizce sıfır döndüren bir ayrıştırıcıyı, satır numarası ve hata nedeni taşıyan
+    bir çözümle düzeltin.'
   - 'Satır satır doğrulama yapan bellek içi not aktarımını oluşturun.'
-  - 'Kaynak kapanış sırasını, asıl ve bastırılmış istisnaları ayrı ayrı
-    gözleyin.'
+  - 'Kaynak kapanış sırasını, asıl ve bastırılmış istisnaları ayrı ayrı gözleyin.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 11
   alias: foy10_generics_koleksiyon
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:52:51.321773+00:00'
-  reviewed_content_sha256: e989a73f0b7205bcc64a0ae500781f6e679fc6c25ac2b237a6740e9e2e2a0ca4
+  reviewed_content_sha256:
+    e989a73f0b7205bcc64a0ae500781f6e679fc6c25ac2b237a6740e9e2e2a0ca4
   chapter_id: foy10_generics_koleksiyon
   title: "Föy 10: Generics ve Koleksiyonlar"
-  description: Bölüm 10 (ch10_generics_koleksiyon) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 10 (ch10_generics_koleksiyon) için isteğe bağlı, çözümlü,
+    kendi başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan
+    sonra yapılır.
   companion_chapter: ch10_generics_koleksiyon
   learning_outcomes:
   - 'Generic sınıf ve metotta girdiyle dönüş tipini birlikte izleyin.'
-  - 'Aynı başvuruların liste, küme ve eşlemde koruduğu bilgileri
-    karşılaştırın.'
+  - 'Aynı başvuruların liste, küme ve eşlemde koruduğu bilgileri karşılaştırın.'
   - 'Ardışık silmelerde öğe atlayan kodu yineleyiciyle düzeltin.'
   - 'Aday önceliği, tercih sırası ve rapor sırasını ayrı yapılarla uygulayın.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 12
   alias: foy11_lambda_fonksiyonel
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:52:52.870617+00:00'
-  reviewed_content_sha256: 0b3a2edffc3739517931424b618452025da7b94a73a2fab686e06c1666930ab2
+  reviewed_content_sha256:
+    0b3a2edffc3739517931424b618452025da7b94a73a2fab686e06c1666930ab2
   chapter_id: foy11_lambda_fonksiyonel
   title: "Föy 11: Lambda İfadeleri ve Fonksiyonel Arayüzler"
-  description: Bölüm 11 (ch11_lambda_fonksiyonel) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 11 (ch11_lambda_fonksiyonel) için isteğe bağlı, çözümlü,
+    kendi başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan
+    sonra yapılır.
   companion_chapter: ch11_lambda_fonksiyonel
   learning_outcomes:
-  - 'Bir lambda ifadesinin hedef tipini ve çağrılan soyut metodu
-    belirleyebilirsiniz.'
+  - 'Bir lambda ifadesinin hedef tipini ve çağrılan soyut metodu belirleyebilirsiniz.'
   - 'Birden çok koşulu ve sıralama ölçütünü birleştirebilirsiniz.'
-  - 'Bir Stream hattının ne zaman çalıştığını ve her adımda hangi tipte öğe
-    taşıdığını izleyebilirsiniz.'
-  - 'Bir seçmeli ders öneri listesini süzüp sıralayabilir ve sonuçlarını
-    metin raporuna dönüştürebilirsiniz.'
+  - 'Bir Stream hattının ne zaman çalıştığını ve her adımda hangi tipte öğe taşıdığını
+    izleyebilirsiniz.'
+  - 'Bir seçmeli ders öneri listesini süzüp sıralayabilir ve sonuçlarını metin raporuna
+    dönüştürebilirsiniz.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 13
   alias: foy12_modern_java
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:52:54.432252+00:00'
-  reviewed_content_sha256: b3947c5ef505ec6af68de9d694a8252ad6faf19e2b881334ceaccd9bdbd2da6c
+  reviewed_content_sha256:
+    b3947c5ef505ec6af68de9d694a8252ad6faf19e2b881334ceaccd9bdbd2da6c
   chapter_id: foy12_modern_java
   title: "Föy 12: Modern Java Yapıları: enum, record, sealed ve Pattern Matching"
-  description: Bölüm 12 (ch12_modern_java) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 12 (ch12_modern_java) için isteğe bağlı, çözümlü, kendi
+    başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra
+    yapılır.
   companion_chapter: ch12_modern_java
   learning_outcomes:
-  - 'Enum sabitlerinin bildirim sırasını ve karşılaştırma sonucunu tahmin
-    edin.'
+  - 'Enum sabitlerinin bildirim sırasını ve karşılaştırma sonucunu tahmin edin.'
   - 'Record örneklerini eşitlik ve kimlik bakımından karşılaştırın.'
   - 'Korumalı bir switch kolunun ardından hangi kolun deneneceğini izleyin.'
-  - 'Dönem not dökümünü kurup izin listesi değiştiğinde derleyicinin verdiği
-    tepkiyi gözlemleyin.'
+  - 'Dönem not dökümünü kurup izin listesi değiştiğinde derleyicinin verdiği tepkiyi
+    gözlemleyin.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 14
   alias: foy13_tasarim_ilkeleri
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:52:55.951863+00:00'
-  reviewed_content_sha256: e380b6c0d455e6b11a81cd2893614c6021d822be7fd971345144b75357d8ba59
+  reviewed_content_sha256:
+    e380b6c0d455e6b11a81cd2893614c6021d822be7fd971345144b75357d8ba59
   chapter_id: foy13_tasarim_ilkeleri
   title: "Föy 13: Tasarım İlkeleri ve Tasarım Kalıplarına Giriş"
-  description: Bölüm 13 (ch13_tasarim_ilkeleri) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 13 (ch13_tasarim_ilkeleri) için isteğe bağlı, çözümlü,
+    kendi başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan
+    sonra yapılır.
   companion_chapter: ch13_tasarim_ilkeleri
   learning_outcomes:
   - 'Farklı hesap yöntemlerinin aynı girdiye verdiği sonuçları tahmin edin.'
   - 'Bir kayıt olayı için çağrılan dinleyicileri ve çağrı sıralarını izleyin.'
-  - 'Başarısız bir başvurunun neden kabul olarak bildirildiğini bulun ve
-    düzeltin.'
-  - 'Bir not raporunu küçük adımlarla yeniden düzenleyip sınıf ilişkilerini
-    UML ile gösterin.'
+  - 'Başarısız bir başvurunun neden kabul olarak bildirildiğini bulun ve düzeltin.'
+  - 'Bir not raporunu küçük adımlarla yeniden düzenleyip sınıf ilişkilerini UML ile
+    gösterin.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
 - order: 15
   alias: foy14_dosya_test
-  status: approved
+  status: published
   approved_at: '2026-12-14T02:52:57.485309+00:00'
-  reviewed_content_sha256: f9786188e15eeb434aad70fd370df773b3e95de3eafe3e8ea7474b55756591d6
+  reviewed_content_sha256:
+    f9786188e15eeb434aad70fd370df773b3e95de3eafe3e8ea7474b55756591d6
   chapter_id: foy14_dosya_test
   title: "Föy 14: Dosya İşlemleri, Birim Testi ve Bütünleştirme"
-  description: Bölüm 14 (ch14_dosya_test) için isteğe bağlı, çözümlü, kendi başına
-    çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra yapılır.
+  description: Bölüm 14 (ch14_dosya_test) için isteğe bağlı, çözümlü, kendi
+    başına çalışılan laboratuvar föyü. Ana kitaptaki bölüm okunduktan sonra
+    yapılır.
   companion_chapter: ch14_dosya_test
   learning_outcomes:
-  - 'Dosyaya erişmeden yapılan yol işlemlerinin ve kaynak kapatmanın
-    çıktılarını tahmin edin.'
+  - 'Dosyaya erişmeden yapılan yol işlemlerinin ve kaynak kapatmanın çıktılarını tahmin
+    edin.'
   - 'Tekrar kaydetmede çoğalan başlık ve kayıt satırlarını bulup düzeltin.'
-  - 'UTF-8 katalog dosyasını yazın, okuyun ve geçersiz satırı numarasıyla
-    ayırın.'
+  - 'UTF-8 katalog dosyasını yazın, okuyun ve geçersiz satırı numarasıyla ayırın.'
   - 'Gidiş-dönüşü ve iki geçersiz girdiyi denetleyin.'
   structure: *yapi_foy
   pedagogy: *pedagoji
   automation: *otomasyon
+  published_at: '2026-12-14T16:15:33.210994+00:00'
+  published_version: 0.1.1
