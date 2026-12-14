@@ -17,6 +17,7 @@ book:
   edition: '1'
   year: 2027
   profile: university_textbook
+  companion_of: ../javaNYP
 
 manifest_policy:
   mode: single_file
