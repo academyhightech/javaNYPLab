@@ -496,7 +496,7 @@ chapters:
   alias: foy04_sinif_nesne
   status: published
   approved_at: '2026-12-14T05:01:30.732401+00:00'
-  reviewed_content_sha256: 3c227434561b56034c7aa85fb0e5838152cd0193b8f9e6926689f0fbcc05f696
+  reviewed_content_sha256: ab8e2f120b5c2df95ac1488418e0fa62b777b60d2c4a1231f14fa94d13e145e7
   chapter_id: foy04_sinif_nesne
   title: "Föy 4: Sınıf ve Nesne"
   description: Bölüm 4 (ch04_sinif_nesne) için isteğe bağlı, çözümlü, kendi
