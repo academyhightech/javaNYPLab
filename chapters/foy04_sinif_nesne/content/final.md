@@ -37,7 +37,7 @@ Tahminlerinizi kâğıda ya da bir metin dosyasına, her programın dosya adıyl
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
-Aşağıdaki dört programı sırayla okuyun. Her biri için önce kaç `new` ifadesi bulunduğunu, yani kaç nesne oluştuğunu sayın. Sonra hangi değişkenin hangi nesneyi gösterdiğini küçük kutular ve oklarla çizin. Bölüm 4'teki Şekil 4.3 bu çizimin biçimini gösterir. Çıktıyı ancak bu iki adımdan sonra yazın. Doğru çıktılar `## Çözümler` bölümünde, aynı program adıyla verilmiştir.
+Aşağıdaki dört programı sırayla okuyun. Her biri için çalıştırılan `new` ifadelerini izleyin. Oluşan dizi nesnelerini ve sınıf örneklerini ayrı sayın. Sonra hangi değişkenin hangi nesneyi gösterdiğini küçük kutular ve oklarla çizin. Bölüm 4'teki Şekil 4.3 bu çizimin biçimini gösterir. Çıktıyı ancak bu iki adımdan sonra yazın. Doğru çıktılar `## Çözümler` bölümünde, aynı program adıyla verilmiştir.
 
 ### A. Aynı ad, iki anlam
 

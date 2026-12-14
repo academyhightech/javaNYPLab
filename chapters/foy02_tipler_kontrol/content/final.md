@@ -39,7 +39,7 @@ Bu görevdeki dört programın çıktıları burada verilmez. Her program için 
 
 ### A. Dört sık hata yan yana
 
-Program dört sık hatayı yanlış ve doğru hâliyle art arda çalıştırır. Her `YANLIŞ` satırı için derleyicinin neden uyarı vermediğini, her `DOĞRU` satırı için ise farkı yaratan tek değişikliği işaretleyin. Dördüncü karşılaştırmada öğrenci numarasının önbellek aralığının dışında olduğuna dikkat edin.
+Program dört sık hatayı yanlış ve doğru hâliyle art arda çalıştırır. Her `YANLIŞ` satırı için derleyicinin neden uyarı vermediğini, her `DOĞRU` satırı için ise farkı yaratan tek değişikliği işaretleyin. Dördüncü karşılaştırmada öğrenci numarası, dilin `Integer` kutuları için referans eşitliğini garanti ettiği −128…127 aralığının dışındadır. Bu satırın sonucunu varsayılan ortamın bir gözlemi olarak okuyun.
 
 <!-- CODE_META
 code_id: ch02_tipler_kontrol_lab_code_001
@@ -79,7 +79,7 @@ public class YanlisVeDogru {
 }
 ```
 
-Programı çalıştırdıktan sonra dördüncü karşılaştırmadaki numaraları 100 yapın ve yeniden çalıştırın. `==` satırının neden değiştiğini Bölüm 2, Şekil 2.2 üzerinden açıklayın. Ardından numarayı yeniden 20250001 yapın. Bu küçük deney, testlerde yalnızca küçük sabit değerler kullanmanın neden yetmediğini gösterir. İkinci hatada `dersKodu.toUpperCase();` satırının hiçbir şey yapmadığını değil, yeni bir nesne üretip onu kaybettiğini not edin.
+Programı çalıştırdıktan sonra dördüncü karşılaştırmadaki numaraları 100 yapın ve yeniden çalıştırın. `==` satırının neden değiştiğini Bölüm 2, Şekil 2.2 üzerinden açıklayın. Ardından numarayı yeniden 20250001 yapın. Bu küçük deney, testlerde yalnızca küçük sabit değerler kullanmanın neden yetmediğini gösterir. İkinci hatada `dersKodu.toUpperCase();` satırının hiçbir şey yapmadığını değil, bu girdide büyük harfli sonucu döndürüp bu sonucun atılmasına yol açtığını not edin.
 
 ### B. Dönüşüm ve bölme
 
@@ -121,7 +121,7 @@ public class DonusumTahmini {
 
 ### C. Metin karşılaştırma ve metotlar
 
-`String` metotları yeni nesne döndürür ve `==` referansı karşılaştırır. Bu programda bir metot sonucunun atılması, iki farklı karşılaştırma, sözlük sırası ve dil ayarına bağlı büyük harfe çevirme bir arada yer alır. `compareTo` sonucunu tahmin ederken ilk farklı karakterin kodunu, karakterlerden biri bitmişse uzunluk farkını düşünün.
+`String` metotları asıl metni değiştirmez, sonucu döndürür. `==` ise referansı karşılaştırır. Bu programda bir metot sonucunun atılması, iki farklı karşılaştırma, sözlük sırası ve dil ayarına bağlı büyük harfe çevirme bir arada yer alır. `compareTo` sonucunu tahmin ederken ilk farklı karakterin kodunu, karakterlerden biri bitmişse uzunluk farkını düşünün.
 
 <!-- CODE_META
 code_id: ch02_tipler_kontrol_lab_code_003
@@ -397,7 +397,7 @@ Beş adımı bitirdiğinizde programınızın çıktısını çözümdeki beş s
 
 ### Görev 1
 
-**A.** `==` iki ayrı nesne için `false` verir, `equals` içeriği karşılaştırır. Sonucu atanmayan `toUpperCase` çağrısı `dersKodu` değişkenini değiştirmez. `45 / 60` tamsayı bölmesiyle 0 olduğu için çarpım da 0 kalır. 20250001 önbellek aralığının dışında olduğundan iki `Integer` ayrı nesnedir. Numaralar 100 yapıldığında `==` satırı `true` verir, fakat bu yalnızca önbelleğin sonucudur.
+**A.** `==` iki ayrı nesne için `false` verir, `equals` içeriği karşılaştırır. Sonucu atanmayan `toUpperCase` çağrısı `dersKodu` değişkenini değiştirmez. `45 / 60` tamsayı bölmesiyle 0 olduğu için çarpım da 0 kalır. Varsayılan HotSpot ayarlarında 20250001 için iki ayrı `Integer` görülür. Dil belirtimi bu sayı için referans kimliğini garanti etmez. Numaralar 100 yapıldığında bu kutulanan tamsayı sabitleri için `==` sonucu `true` olur. Değer eşitliğini `equals` ile sınayın.
 
 <!-- OUTPUT_FOR: ch02_tipler_kontrol_lab_code_001 -->
 ```text
@@ -443,7 +443,7 @@ sayac=1
 Nesneye Yönelik Programlama | 1 satır
 ```
 
-**E.** (1) 500 önbellek aralığının dışındadır. İki ayrı nesne oluşabilir ve `==` genellikle `false` verir, doğru karşılaştırma `equals`'tır. (2) `var` ile bildirilen değişkenin tipi `int` olarak sabitlenir ve metin ataması derlenmez. (3) `7 / 2` tamsayı bölmesiyle 3 olur ve `double`'a 3,0 olarak atanır. (4) Ok sözdiziminde düşme yoktur, `break` gerekmez. (5) `(int)` dönüşümü keser ve 3 verir, yuvarlamak için `Math.round` kullanılır. (6) `String` değişmezdir ve `replace` yeni bir nesne döndürür.
+**E.** (1) 500 dilin referans eşitliğini garanti ettiği aralığın dışındadır. Varsayılan HotSpot ayarlarında `==` sonucu `false` olur, doğru karşılaştırma `equals`'tır. (2) `var` ile bildirilen değişkenin tipi `int` olarak sabitlenir ve metin ataması derlenmez. (3) `7 / 2` tamsayı bölmesiyle 3 olur ve `double`'a 3,0 olarak atanır. (4) Ok sözdiziminde düşme yoktur, `break` gerekmez. (5) `(int)` dönüşümü keser ve 3 verir, yuvarlamak için `Math.round` kullanılır. (6) `String` değişmezdir. `replace` sonucu döndürür. Örneğin aranan karakter metinde yoksa `replace(char, char)` aynı referansı döndürür.
 
 ### Görev 2
 

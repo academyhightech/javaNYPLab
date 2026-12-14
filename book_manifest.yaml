@@ -430,8 +430,8 @@ chapters:
 - order: 3
   alias: foy02_tipler_kontrol
   status: approved
-  approved_at: '2026-12-14T02:55:50.934304+00:00'
-  reviewed_content_sha256: de31ed6f9c4c03da06ec4cf8b8df24641bff573b120d72db016d1ae50e8f2dd5
+  approved_at: '2026-12-14T05:01:29.272569+00:00'
+  reviewed_content_sha256: e6f9dc2cb77b91e06ee6e08c8daa8648d10e9b549c6edab4f7cb3908dafd56cb
   chapter_id: foy02_tipler_kontrol
   title: "Föy 2: Tipler, Operatörler ve Kontrol Yapıları"
   description: Bölüm 2 (ch02_tipler_kontrol) için isteğe bağlı, çözümlü, kendi başına
@@ -474,8 +474,8 @@ chapters:
 - order: 5
   alias: foy04_sinif_nesne
   status: approved
-  approved_at: '2026-12-14T02:52:42.067541+00:00'
-  reviewed_content_sha256: 1a355f4242cc787c9081b842725dc65af704d4cd7f7cd0c63003b589ae4bb1f4
+  approved_at: '2026-12-14T05:01:30.732401+00:00'
+  reviewed_content_sha256: d1187cc217ad8aa3fe9e2c0b21f33d7a949d2d3ea5b1ecd767e10bf04517d57f
   chapter_id: foy04_sinif_nesne
   title: "Föy 4: Sınıf ve Nesne"
   description: Bölüm 4 (ch04_sinif_nesne) için isteğe bağlı, çözümlü, kendi başına
