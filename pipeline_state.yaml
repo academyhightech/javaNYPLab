@@ -42,12 +42,13 @@ chapters:
 - alias: onsoz_lab_nasil_kullanmali
   order: 1
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:59.154883+00:00'
     issues: []
     suggestions: []
   automation:
@@ -59,12 +60,13 @@ chapters:
 - alias: foy01_java_giris
   order: 2
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:37.578980+00:00'
     issues: []
     suggestions: []
   automation:
@@ -76,12 +78,13 @@ chapters:
 - alias: foy02_tipler_kontrol
   order: 3
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:39.092441+00:00'
     issues: []
     suggestions: []
   automation:
@@ -93,12 +96,13 @@ chapters:
 - alias: foy03_metot_dizi_bellek
   order: 4
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:40.634312+00:00'
     issues: []
     suggestions: []
   automation:
@@ -110,12 +114,13 @@ chapters:
 - alias: foy04_sinif_nesne
   order: 5
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:42.199093+00:00'
     issues: []
     suggestions: []
   automation:
@@ -127,12 +132,13 @@ chapters:
 - alias: foy05_kapsulleme
   order: 6
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:43.746474+00:00'
     issues: []
     suggestions: []
   automation:
@@ -144,12 +150,13 @@ chapters:
 - alias: foy06_kalitim
   order: 7
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:45.309828+00:00'
     issues: []
     suggestions: []
   automation:
@@ -161,12 +168,13 @@ chapters:
 - alias: foy07_cok_bicimlilik
   order: 8
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:46.826722+00:00'
     issues: []
     suggestions: []
   automation:
@@ -178,12 +186,13 @@ chapters:
 - alias: foy08_soyut_arayuz
   order: 9
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:48.376823+00:00'
     issues: []
     suggestions: []
   automation:
@@ -195,12 +204,13 @@ chapters:
 - alias: foy09_istisna
   order: 10
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:49.903322+00:00'
     issues: []
     suggestions: []
   automation:
@@ -212,12 +222,13 @@ chapters:
 - alias: foy10_generics_koleksiyon
   order: 11
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:51.454327+00:00'
     issues: []
     suggestions: []
   automation:
@@ -229,12 +240,13 @@ chapters:
 - alias: foy11_lambda_fonksiyonel
   order: 12
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:53.021687+00:00'
     issues: []
     suggestions: []
   automation:
@@ -246,12 +258,13 @@ chapters:
 - alias: foy12_modern_java
   order: 13
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:54.563977+00:00'
     issues: []
     suggestions: []
   automation:
@@ -263,12 +276,13 @@ chapters:
 - alias: foy13_tasarim_ilkeleri
   order: 14
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:56.078830+00:00'
     issues: []
     suggestions: []
   automation:
@@ -280,12 +294,13 @@ chapters:
 - alias: foy14_dosya_test
   order: 15
   status:
-    state: pending
+    state: approved
     draft_generated: false
     review_completed: false
     revision_required: false
-    final_approved: false
+    final_approved: true
     exported: false
+    last_updated: '2026-12-14T02:52:57.607246+00:00'
     issues: []
     suggestions: []
   automation:
@@ -294,3 +309,9 @@ chapters:
     screenshots_done: false
     qr_generation_done: false
     github_links_patched: false
+export_state:
+  merged_markdown_generated: false
+  docx_generated: false
+  pdf_generated: false
+  included_chapters: []
+history: []
