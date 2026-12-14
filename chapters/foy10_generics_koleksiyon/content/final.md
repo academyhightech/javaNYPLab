@@ -29,6 +29,10 @@ Bu föy isteğe bağlıdır. Bölüm 10'u okuduktan sonra bir öğretim elemanı
 - Ardışık silmelerde öğe atlayan kodu yineleyiciyle düzeltin.
 - Aday önceliği, tercih sırası ve rapor sırasını ayrı yapılarla uygulayın.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 10](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy10_generics_koleksiyon)
+
+![Kod sayfası QR](assets/foy10_generics_koleksiyon_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 Terminalde `java -version` ile JDK 25'i doğrulayın. Kurulum için Bölüm 1'e başvurun. Çalışma klasörünüze her örneği verilen dosya adıyla UTF-8 olarak kaydedin. Örneğin `java KutuTahmini.java` o kaynak dosyayı tek başına çalıştırır. Farklı örneklerde aynı adlı yardımcı tipler yer aldığından her programı ayrı çalıştırın. İlk tahminlerinizi kâğıt üzerinde satır satır saklayın. Çalıştırmada farklı sonuç gördüğünüz ilk satırı işaretleyin ve farkı oluşturan çağrıyı bulun.

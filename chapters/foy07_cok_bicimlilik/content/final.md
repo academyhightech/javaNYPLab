@@ -29,6 +29,10 @@ Bölüm 7'yi okuduktan sonra bu isteğe bağlı föyü kendi başınıza 60–90
 - Bir kayıt tekrarının yanlış eşitlik imzasından kaynaklandığını gösterip iki metodu birlikte düzeltin.
 - Farklı değerlendirme türlerini tek plan hesabına alıp ağırlık ve kod doğrulamasını sınayın.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 7](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy07_cok_bicimlilik)
+
+![Kod sayfası QR](assets/foy07_cok_bicimlilik_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 `java -version` komutunu çalıştırın ve ana sürümün 25 olduğunu doğrulayın. Ortamı kurmak için Bölüm 1'e başvurun. Föy için bir çalışma klasörü açın ve her kaynak dosyayı kendi alt klasörüne UTF-8 olarak kaydedin. Örnekler aynı sınıf adlarını farklı amaçlarla kullanabildiğinden tüm kaynakları birlikte derlemeyin. Her programı `java Dosya.java` biçiminde kendi klasöründe çalıştırın. Tahminlerinizi dosya adlarıyla eşleştirirseniz sonraki denemelerde doğru çıktıyla kolayca karşılaştırabilirsiniz.

@@ -31,6 +31,10 @@ Bu föyün sonunda şunları yapabilirsiniz:
 - Örnek alanı ile `static` alanın sahipliğini iki nesneli bir denemeyle sınamak.
 - Paylaşılan değişmez bir ders kodu ile değişen bir şube kaydını adım adım kurmak.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 5](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy05_kapsulleme)
+
+![Kod sayfası QR](assets/foy05_kapsulleme_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 Komut satırında `java -version` çalıştırın ve ana sürümün 25 olduğunu doğrulayın. Kurulum gerekiyorsa Bölüm 1'e dönün. Föy için bir çalışma klasörü açın ve her programı kendi alt klasörüne, dosya adı `public` sınıfın adıyla aynı olacak biçimde UTF-8 olarak kaydedin. Bazı örnekler aynı yardımcı sınıf adlarını farklı biçimlerde kullandığı için dosyaları birlikte derlemeyin. Her programı kendi klasöründe `java Dosya.java` komutuyla çalıştırın. Tahminlerinizi dosya adlarıyla eşleştirirseniz sonraki denemelerde karşılaştırma kolaylaşır.

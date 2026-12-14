@@ -29,6 +29,10 @@ Bu isteğe bağlı föy, Bölüm 13'ü okumuş öğrenciler için hazırlanmış
 - Başarısız bir başvurunun neden kabul olarak bildirildiğini bulun ve düzeltin.
 - Bir not raporunu küçük adımlarla yeniden düzenleyip sınıf ilişkilerini UML ile gösterin.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 13](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy13_tasarim_ilkeleri)
+
+![Kod sayfası QR](assets/foy13_tasarim_ilkeleri_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 `java -version` komutuyla JDK 25'i doğrulayın. Başka bir sürüm görürseniz kurulum ve terminal yolu için Bölüm 1'e dönün. Ayrı bir çalışma klasörü açın. Her programı gösterilen dosya adıyla ve UTF-8 olarak kaydedin. Örneğin `java SinavPuaniTahmini.java` komutu yalnızca o dosyayı çalıştırır. Bazı programlarda üst düzey tip adları tekrarlandığı için örnekleri tek tek çalıştırın. UML görevi için kâğıt ve kalem hazırlayın.

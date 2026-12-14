@@ -29,6 +29,10 @@ Bu föy isteğe bağlıdır. Bölüm 4'ü okuduktan sonra tek başınıza, bir �
 - Kurucu zinciri ve doğrulama ile geçersiz nesnelerin oluşmasını engelleyebilirsiniz.
 - Kontenjanlı bir kayıt masasını adım adım genişletip her adımı beklenen çıktıyla denetleyebilirsiniz.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 4](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy04_sinif_nesne)
+
+![Kod sayfası QR](assets/foy04_sinif_nesne_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 Terminalde `java -version` komutunu çalıştırın ve ana sürümün 25 olduğunu doğrulayın. Kurulum için Bölüm 1'e başvurun. Her programı, içindeki `public class` adıyla aynı adlı bir dosyaya kaydedin. Örneğin ilk programı `LabGolgeleme.java` olarak kaydedip `java LabGolgeleme.java` komutuyla çalıştırın. Föydeki programların birçoğu `Ogrenci` ve `Ders` adlı yardımcı sınıflar içerir. Aynı klasörde derlenmiş eski sınıf dosyaları karışıklık yaratmasın diye çalışma klasörünüzün altında her program için ayrı bir alt klasör açın.

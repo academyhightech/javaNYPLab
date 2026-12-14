@@ -29,6 +29,10 @@ Bu föy isteğe bağlıdır. Bölüm 6'yı okuduktan sonra tek başınıza, bir 
 - Üst sınıfta toplanan ortak doğrulamayı ve `super.metot()` ile genişletilen hesabı üç düzeyli bir hiyerarşide kurabilirsiniz.
 - Bir ilişkinin kalıtıma mı, alan ilişkisine mi uygun olduğunu gerekçesiyle savunabilirsiniz.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 6](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy06_kalitim)
+
+![Kod sayfası QR](assets/foy06_kalitim_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 Terminalde `java -version` komutunu çalıştırın ve ana sürümün 25 olduğunu doğrulayın. Kurulum için Bölüm 1'e başvurun. Föy için bir çalışma klasörü açın. Örneklerin bazıları aynı yardımcı sınıf adlarını (`Kisi`, `Ogrenci`, `Ders`) farklı biçimlerde kullanır. Bu yüzden her programı kendi alt klasörüne, public sınıfın adıyla aynı dosya adıyla ve UTF-8 olarak kaydedin. Programı o klasörde `java Dosya.java` biçiminde çalıştırın. Örneğin ilk program `LabSayacKaydi.java` dosyasına kaydedilir ve `java LabSayacKaydi.java` ile çalıştırılır. Tahminlerinizi dosya adıyla birlikte bir metin dosyasında saklayın.

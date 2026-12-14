@@ -120,6 +120,10 @@ java KayitOzeti Hatice
 
 Föy 14'teki JUnit 5 gösterimi isteğe bağlıdır; gerekli proje ayarı yine ana kitabın Ek B kısmında anlatılır.
 
+**Kitap Kod Deposu:** Föylerdeki programlar ve çözümleri, föy föy ayrı klasörlerde, GitHub üzerindeki kod deposunda sunulmuştur: [javaNYPKodlar](https://github.com/bmdersleri/javaNYPKodlar). Her föyün başındaki bağlantı ve kare kod, doğrudan o föyün klasörünü açar; çözüm programları klasörün `cozumler/` alt klasöründedir. Kendi çözümünüzü yazmadan bu klasöre bakmamanız önerilir.
+
+![Kod sayfası QR](assets/kod_deposu_qr_sayfa.png){width=2cm}
+
 ## Föy–Bölüm Eşleme Tablosu
 
 Aşağıdaki tablo her föyün konusunu, ana kitaptaki karşılığını ve Görev 3'te kurulan mini uygulamayı gösterir. Föyler bölümlerle aynı sırayı izler ve dönemin on dört haftasına karşılık gelir.

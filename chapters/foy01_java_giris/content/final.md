@@ -29,6 +29,10 @@ Bu föy isteğe bağlıdır. Bölüm 1'i okuduktan sonra tek başınıza, bir ö
 - Derleme, başlatma ve mantık hatalarını ortaya çıktıkları aşamaya göre ayırabilirsiniz.
 - Paralel dizilerle çalışan küçük bir kayıt özeti programını adım adım kurabilir ve iki yoldan çalıştırabilirsiniz.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 1](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy01_java_giris)
+
+![Kod sayfası QR](assets/foy01_java_giris_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 Bir terminal açın ve önce derleyiciyi, sonra başlatıcıyı sorgulayın: `javac -version` ve `java -version`. İki komutun da ana sürüm olarak 25 bildirmesi gerekir. Satıcı adı ve yama numarası kurulumunuza göre farklı olabilir, önemli olan iki aracın aynı sürümü göstermesidir. Aynı denetimi `jshell --version` ile de yapın. Ek görevlerdeki JShell denemeleri bu araca dayanır. Kurulum adımları ve JDK, JRE, JVM ayrımı için Bölüm 1'e (Şekil 1.1) başvurun.

@@ -31,6 +31,10 @@ companion-chapter: ch14_dosya_test
 
 Bu son föyün ardından ders kayıt sisteminin uçtan uca uygulamasını Ek A'da inceleyebilirsiniz.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 14](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy14_dosya_test)
+
+![Kod sayfası QR](assets/foy14_dosya_test_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 Terminalde `java -version` ile JDK 25'i doğrulayın. Kurulum için Bölüm 1'e dönün. Çalışma klasörünüzde her Java örneğini gösterilen adla UTF-8 olarak kaydedin. Örneğin `java YolTahmini.java` komutu o dosyayı tek başına çalıştırır. Dosya kullanan programlar kendi geçici dizinlerini kurar ve sonunda siler. Çalışma klasöründe kaynak dosyanız dışında yeni bir dosya oluşmamalıdır. JUnit gösterimini çalıştırmak isteğe bağlıdır. Gerekli proje ayarı için Ek B'yi kullanın.

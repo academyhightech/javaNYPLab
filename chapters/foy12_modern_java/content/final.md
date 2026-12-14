@@ -29,6 +29,10 @@ companion-chapter: ch12_modern_java
 - Korumalı bir switch kolunun ardından hangi kolun deneneceğini izleyin.
 - Dönem not dökümünü kurup izin listesi değiştiğinde derleyicinin verdiği tepkiyi gözlemleyin.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 12](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy12_modern_java)
+
+![Kod sayfası QR](assets/foy12_modern_java_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 Terminalde `java -version` komutuyla sürümün 25 olduğunu doğrulayın. Uygun sürüm yoksa Bölüm 1'deki kurulum ve yol ayarlarına dönün. Yalnızca bu föy için bir çalışma klasörü açın. Her programı kodun üstündeki dosya adıyla UTF-8 olarak kaydedin. Örneğin `java NotSirasi.java` komutu kaynak dosyayı tek başına çalıştırır. Aynı üst düzey tür adları farklı programlarda yeniden kullanıldığından komutları dosya dosya çalıştırın. Derleyici deneyi için ayrıca `javac -version` ile aynı sürümü doğrulayın. Bu föy için `--enable-preview` bayrağı gerekmez.

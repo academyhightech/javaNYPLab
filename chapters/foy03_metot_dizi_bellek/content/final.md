@@ -29,6 +29,10 @@ Bölüm 3'ü okuduktan sonra bu isteğe bağlı föyü kendi başınıza 60–90
 - Düzensiz bir dizide yanlış döngü sınırından doğan hatayı bulup düzelteceksiniz.
 - Katalog araması ve kredi raporunu aynı veri kümesi üzerinde adım adım kuracaksınız.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 3](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy03_metot_dizi_bellek)
+
+![Kod sayfası QR](assets/foy03_metot_dizi_bellek_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 `java -version` komutunu çalıştırın ve ana sürümün 25 olduğunu doğrulayın. Kurulumda bir sorun varsa Bölüm 1'e dönün. Föy için bir çalışma klasörü açın ve her programı kendi alt klasörüne, `public class` adıyla aynı adlı bir dosyaya UTF-8 olarak kaydedin. Tek dosyalı programları derleme adımı olmadan `java Dosya.java` biçiminde çalıştırabilirsiniz. Föydeki hiçbir program klavyeden girdi beklemez; girdi gereken yerlerde `Scanner` sabit bir metinden okur. Tahminlerinizi dosya adlarıyla eşleştirirseniz sonraki denemelerde doğru çıktıyla karşılaştırmanız kolaylaşır.

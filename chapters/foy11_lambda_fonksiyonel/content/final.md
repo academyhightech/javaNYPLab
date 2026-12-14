@@ -29,6 +29,10 @@ Bu föy isteğe bağlıdır. Bölüm 11'i okuduktan sonra tek başınıza, bir �
 - Bir Stream hattının ne zaman çalıştığını ve her adımda hangi tipte öğe taşıdığını izleyebilirsiniz.
 - Bir seçmeli ders öneri listesini süzüp sıralayabilir ve sonuçlarını metin raporuna dönüştürebilirsiniz.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 11](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy11_lambda_fonksiyonel)
+
+![Kod sayfası QR](assets/foy11_lambda_fonksiyonel_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 Terminalde `java -version` çalıştırın ve ana sürümün 25 olduğunu kontrol edin. Kurulum için Bölüm 1'e başvurun. Örneği public sınıfın adıyla aynı dosyaya kaydedin. Örneğin ilk programı `LabHedefTip.java` olarak kaydedip `java LabHedefTip.java` ile çalıştırın. Föydeki tek dosyalı programlarda başka örneklerle aynı adlı yardımcı türler bulunur. Bu yüzden çalışma klasörünüzün altında her örnek için ayrı bir alt klasör açın ve komutu ilgili klasörde çalıştırın.

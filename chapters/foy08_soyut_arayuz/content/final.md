@@ -29,6 +29,10 @@ Bölüm 8'i okuduysanız bu isteğe bağlı föyü yaklaşık 60–90 dakikada b
 - Alt sınıfın kuruluşu tamamlanmadan yapılan ücret çağrısını bulun ve güvenli çağrı noktasına taşıyın.
 - Yeni tahsilat kalemini var olan rapor dolaşımına ekleyin ve toplamı bağımsız olarak doğrulayın.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 8](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy08_soyut_arayuz)
+
+![Kod sayfası QR](assets/foy08_soyut_arayuz_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 Terminalde `java -version` çalıştırıp ana sürümün 25 olduğunu doğrulayın. Kurulum ve terminal kullanımı için Bölüm 1'e başvurun. Bir çalışma klasörü, onun altında her program için ayrı bir alt klasör oluşturun. Programı belirtilen dosya adıyla UTF-8 olarak kaydedin ve kendi klasöründen `java Dosya.java` biçiminde çalıştırın. Örneğin ilk program için `java OrtakPuanRaporu.java` kullanın. Örneklerde yinelenen sınıf adları olduğundan dosyaları tek bir kaynak klasöründe toplamayın. Her deneme için önce tahmininizi, sonra gördüğünüz sonucu yazabileceğiniz iki sütun açın.

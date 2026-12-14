@@ -29,6 +29,10 @@ Bölüm 2'yi okuduktan sonra bu isteğe bağlı föyü kendi başınıza 60–90
 - Derleyiciden geçen ama yanlış sonuç veren bir not hesabını kademeli ipuçlarıyla düzeltin.
 - Paralel dizileri, `switch` ifadelerini, sarmalayıcıyı ve metin bloğunu kullanan bir transkript özetini adım adım kurun.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 2](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy02_tipler_kontrol)
+
+![Kod sayfası QR](assets/foy02_tipler_kontrol_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 `java -version` komutunu çalıştırın ve ana sürümün 25 olduğunu doğrulayın. Kurulum adımları için Bölüm 1'e başvurun. Föy için bir çalışma klasörü açın ve her programı kendi alt klasörüne, dosya adı `public class` adıyla aynı olacak biçimde UTF-8 olarak kaydedin. Programları derlemeden `java Dosya.java` komutuyla çalıştırabilirsiniz. Görev 2'de iki ayrı sürümün dosya adı aynı olduğu için onları farklı alt klasörlerde tutun. Tahminlerinizi dosya adıyla birlikte bir kâğıda yazarsanız çözümlerle karşılaştırmak kolaylaşır. Türkçe karakterli çıktılar konsolda bozuk görünürse terminalinizin UTF-8 kullandığını denetleyin. Derleme hatası beklediğiniz denemelerde `javac Dosya.java` komutu iletiyi daha açık gösterir.

@@ -29,6 +29,10 @@ companion-chapter: ch09_istisna
 - Satır satır doğrulama yapan bellek içi not aktarımını oluşturun.
 - Kaynak kapanış sırasını, asıl ve bastırılmış istisnaları ayrı ayrı gözleyin.
 
+**Bölüm Kod Deposu:** Bu föydeki Java programlarının ve çözümlerinin tamamına GitHub üzerinden erişebilirsiniz: [javaNYPKodlar — Föy 9](https://github.com/bmdersleri/javaNYPKodlar/tree/main/lab/foy09_istisna)
+
+![Kod sayfası QR](assets/foy09_istisna_qr_sayfa.png){width=2cm}
+
 ## Hazırlık
 
 Terminalde `java -version` ile JDK 25'i doğrulayın. Sürüm veya yol ayarı için Bölüm 1'e dönün. Bir çalışma klasörü açın. Her programı gösterilen dosya adıyla ve UTF-8 olarak kaydedin. Örneğin `java YayilimTahmini.java` o dosyayı tek başına çalıştırır. Ayrı örneklerde aynı sınıf adları bulunabildiğinden dosyaları tek tek başlatın. Girdiler kodda tanımlı olduğundan konsoldan veri girmeniz veya bir veri dosyası hazırlamanız gerekmez.
