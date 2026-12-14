@@ -234,7 +234,7 @@ Gözlemlerinizi üç sütunlu bir çizelgeye yazın: eklediğiniz satır, görd�
 
 ## Görev 3: Mini uygulama — Kayıt özeti
 
-Bu görevde Bölüm 1'deki `ChapterMiniApp` programının küçük bir kardeşini adım adım kuracaksınız. Program bir öğrencinin bu dönem aldığı üç dersi, kredilerini, toplam krediyi ve ortalama krediyi yazacak. Öğrencinin adı komut satırından gelecek, verilmezse varsayılan bir ad kullanılacak. Ders adları ve kredileri, bölümdeki gibi paralel dizilerde tutulacak. Her adımın sonunda programı çalıştırın ve "Kendini denetle" listesine bakın.
+Bu görevde Bölüm 1'deki `BolumUygulamasi` programının küçük bir kardeşini adım adım kuracaksınız. Program bir öğrencinin bu dönem aldığı üç dersi, kredilerini, toplam krediyi ve ortalama krediyi yazacak. Öğrencinin adı komut satırından gelecek, verilmezse varsayılan bir ad kullanılacak. Ders adları ve kredileri, bölümdeki gibi paralel dizilerde tutulacak. Her adımın sonunda programı çalıştırın ve "Kendini denetle" listesine bakın.
 
 ### Adım 1 — İskeleti çalıştırın
 
@@ -335,7 +335,7 @@ Programı önce `javac KayitOzeti.java` ile derleyin ve klasörde `KayitOzeti.cl
 
    İpucu: Metni sayıya çevirmek için `Integer.parseInt(args[0])` kullanın. Çıkış kodunu Windows'ta `echo %ERRORLEVEL%`, Git Bash, Linux ve macOS'ta `echo $?` ile görebilirsiniz.
 
-5. **Döngünün bayt kodu.** Bölüm 1'deki `toplamKrediHesapla` metodunun mantığını önce JShell'de `int[] krediler = {4, 4, 3, 4}` dizisiyle deneyin. Sonra `ChapterMiniApp` programını derleyip `javap -c ChapterMiniApp` çıktısında bu metodun döngüsünü oluşturan komutları bulun.
+5. **Döngünün bayt kodu.** Bölüm 1'deki `toplamKrediHesapla` metodunun mantığını önce JShell'de `int[] krediler = {4, 4, 3, 4}` dizisiyle deneyin. Sonra `BolumUygulamasi` programını derleyip `javap -c BolumUygulamasi` çıktısında bu metodun döngüsünü oluşturan komutları bulun.
 
    İpucu: Döngünün geri dönüşü bir `goto` komutuyla, toplama `iadd` ile yapılır. Önce `iadd` satırını bulup oradan yukarı doğru okuyun.
 

@@ -366,8 +366,8 @@ chapters:
 - order: 1
   alias: onsoz_lab_nasil_kullanmali
   status: approved
-  approved_at: '2026-12-14T02:52:59.016916+00:00'
-  reviewed_content_sha256: 476087d1fb90a61fa2335098b96feeef087ab7ee446794f2e94b73f9db03a1eb
+  approved_at: '2026-12-14T02:55:56.809142+00:00'
+  reviewed_content_sha256: 78919b65d749e6cb1e3cbcefec82bc6be1152dc580fda917e97e282970ba09fd
   chapter_id: onsoz_lab_nasil_kullanmali
   title: Bu Laboratuvar Kitabını Nasıl Kullanmalı?
   numbered: false
@@ -384,8 +384,8 @@ chapters:
 - order: 2
   alias: foy01_java_giris
   status: approved
-  approved_at: '2026-12-14T02:52:37.442487+00:00'
-  reviewed_content_sha256: 1dd655a71adad975d69de8def3786cfa6e077ff3721a5580bb8e28ff2a1cc241
+  approved_at: '2026-12-14T02:55:48.050704+00:00'
+  reviewed_content_sha256: e21d337c1eb7ce92a2772776c54e9dceb2eaec2e6711d6fe107dffc3b16a220d
   chapter_id: foy01_java_giris
   title: "Föy 1: Java'ya Giriş: JDK, JVM ve İlk Program"
   description: Bölüm 1 (ch01_java_giris) için isteğe bağlı, çözümlü, kendi başına
@@ -429,8 +429,8 @@ chapters:
 - order: 3
   alias: foy02_tipler_kontrol
   status: approved
-  approved_at: '2026-12-14T02:52:38.969953+00:00'
-  reviewed_content_sha256: 8f88e4bb1a50715f2d04d3d212fe4b3305da7d168367d961f49ab53f6128c5fb
+  approved_at: '2026-12-14T02:55:50.934304+00:00'
+  reviewed_content_sha256: de31ed6f9c4c03da06ec4cf8b8df24641bff573b120d72db016d1ae50e8f2dd5
   chapter_id: foy02_tipler_kontrol
   title: "Föy 2: Tipler, Operatörler ve Kontrol Yapıları"
   description: Bölüm 2 (ch02_tipler_kontrol) için isteğe bağlı, çözümlü, kendi başına
@@ -451,8 +451,8 @@ chapters:
 - order: 4
   alias: foy03_metot_dizi_bellek
   status: approved
-  approved_at: '2026-12-14T02:52:40.492476+00:00'
-  reviewed_content_sha256: 88874b5fb3da2868f5e36c41d0b2ed92c6079f189474ff5ddb5d90368c2e74ef
+  approved_at: '2026-12-14T02:55:53.904635+00:00'
+  reviewed_content_sha256: 4c7dd47b00ec2472e733d8a080da07b9f65594406dd128b12f1a90e667506eca
   chapter_id: foy03_metot_dizi_bellek
   title: "Föy 3: Metotlar, Diziler ve Bellek Modeli"
   description: Bölüm 3 (ch03_metot_dizi_bellek) için isteğe bağlı, çözümlü, kendi başına

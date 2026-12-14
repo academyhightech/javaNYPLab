@@ -291,7 +291,7 @@ Bu görevde bir öğrencinin dönem transkriptini özetleyen programı beş adı
 
 ### Adım 1 — İskeleti çalıştırın
 
-Aşağıdaki iskeleti `TranskriptIskelet.java` adıyla kaydedip çalıştırın. Program her ders için puanın onluk dilimini bir `switch` ifadesiyle harf notuna çevirir. Çalıştırdıktan sonra kalan adımlar için dosyanın bir kopyasını `ChapterMiniApp.java` adıyla oluşturun ve sınıf adını da buna göre değiştirin.
+Aşağıdaki iskeleti `TranskriptIskelet.java` adıyla kaydedip çalıştırın. Program her ders için puanın onluk dilimini bir `switch` ifadesiyle harf notuna çevirir. Çalıştırdıktan sonra kalan adımlar için dosyanın bir kopyasını `BolumUygulamasi.java` adıyla oluşturun ve sınıf adını da buna göre değiştirin.
 
 <!-- CODE_META
 code_id: ch02_tipler_kontrol_lab_code_006
@@ -491,7 +491,7 @@ Tamamlanmış programda `for` döngüsü her derse bir harf notu, ikinci `switch
 
 <!-- CODE_META
 code_id: ch02_tipler_kontrol_lab_code_008
-file: ChapterMiniApp.java
+file: BolumUygulamasi.java
 validation_mode: runnable
 language: java
 -->
@@ -499,7 +499,7 @@ language: java
 import java.util.ArrayList;
 import java.util.List;
 
-public class ChapterMiniApp {
+public class BolumUygulamasi {
     public static void main(String[] args) {
         // Girdi verisi: ilkel dizileri ve var ile çıkarım
         var ogrenciAdi = "Elif Kaya";

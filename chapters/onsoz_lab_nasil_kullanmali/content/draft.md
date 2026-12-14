@@ -55,7 +55,7 @@ Her hafta için önerilen çalışma akışı dört adımdan oluşur ve ana kita
 3. **Föy N'yi yapın.** Görevleri sırayla, önce tahmin edip sonra çalıştırarak tamamlayın.
 4. **Çözümlerle karşılaştırın.** Yalnızca sonucun doğru olup olmadığına değil, farklılığın hangi adımda başladığına bakın. Bir tahmin yanlış çıktığında ilgili bölümün şekline ya da alt başlığına geri dönün.
 
-Sıra önemlidir. Föyler bölümün kavramlarını ve çoğu zaman Çalışan Örnek'teki programı bilinen kabul eder; Föy 1'deki mini uygulama, örneğin, Bölüm 1'deki `ChapterMiniApp` programının küçük bir kardeşidir. Bölümü okumadan föye başlamak, görevleri deneme yanılmaya dönüştürür.
+Sıra önemlidir. Föyler bölümün kavramlarını ve çoğu zaman Çalışan Örnek'teki programı bilinen kabul eder; Föy 1'deki mini uygulama, örneğin, Bölüm 1'deki `BolumUygulamasi` programının küçük bir kardeşidir. Bölümü okumadan föye başlamak, görevleri deneme yanılmaya dönüştürür.
 
 ## Bir Föyün Bölümleri ve Kullanımı
 

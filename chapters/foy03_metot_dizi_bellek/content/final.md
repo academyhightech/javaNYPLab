@@ -349,9 +349,9 @@ Boş bir konsol satırı, uzunluğu sıfır olan bir dizi ve `null` bir referans
    İpucu: İki boyutlu sürüm her satır için tek boyutlu sürümü çağırsın.
 3. **Bağımsız kopya oluşturun.** Düzensiz bir `int[][]` diziyi her iç satırıyla kopyalayan bir metot yazın. Başlangıçta `Arrays.deepEquals` sonucunu sınayın, sonra kopyada bir değeri değiştirip asıl dizinin korunduğunu doğrulayın.
    İpucu: `Arrays.copyOf` yalnızca dış diziye uygulanırsa satırlar paylaşılmaya devam eder.
-4. **Ders koduyla güncelleyin.** Bölüm 3'teki `ChapterMiniApp` programını, sıra numarası yerine ders kodu alacak biçimde değiştirin. Geçerli kodu, bilinmeyen kodu ve girdinin sona ermesini ayrı girdi metinleriyle sınayın.
+4. **Ders koduyla güncelleyin.** Bölüm 3'teki `BolumUygulamasi` programını, sıra numarası yerine ders kodu alacak biçimde değiştirin. Geçerli kodu, bilinmeyen kodu ve girdinin sona ermesini ayrı girdi metinleriyle sınayın.
    İpucu: Kodu `equals` ile arayan `katalogIndisi` metodu burada da işe yarar.
-5. **Girdi sözleşmesini sınayın.** `ChapterMiniApp` programında `new Scanner("\n0\n2\n5\n")` ifadesini `new Scanner(System.in)` ile değiştirin. Sırasıyla boş satır, geçerli ders sırası, aralık dışı kredi ve geçerli kredi verin. Ayrı bir denemede ders sırasından hemen sonra girdiyi kapatın.
+5. **Girdi sözleşmesini sınayın.** `BolumUygulamasi` programında `new Scanner("\n0\n2\n5\n")` ifadesini `new Scanner(System.in)` ile değiştirin. Sırasıyla boş satır, geçerli ders sırası, aralık dışı kredi ve geçerli kredi verin. Ayrı bir denemede ders sırasından hemen sonra girdiyi kapatın.
    İpucu: Girdiyi kapatmak için Windows'ta Ctrl+Z ve Enter, Linux ile macOS'ta Ctrl+D kullanılır.
 
 ## Çözümler
