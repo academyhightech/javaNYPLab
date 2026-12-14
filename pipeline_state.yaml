@@ -317,9 +317,9 @@ export_state:
   included_chapters: []
 history: []
 release:
-  version: 0.1.1
+  version: 0.1.2
   status: published
-  last_export: logs/production/export_20261214T161505.json
+  last_export: logs/production/export_20261214T175755.json
   last_export_formats: &id001
   - docx
   - pdf
@@ -327,6 +327,14 @@ release:
   history:
   - version: 0.1.1
     tagged_at: '2026-12-14T16:15:33.210994+00:00'
-    formats: *id001
+    formats:
+    - docx
+    - pdf
+    - html
     export_path: exports/v0.1.1
+    chapter_count: 15
+  - version: 0.1.2
+    tagged_at: '2026-12-14T17:58:21.005292+00:00'
+    formats: *id001
+    export_path: exports/v0.1.2
     chapter_count: 15
