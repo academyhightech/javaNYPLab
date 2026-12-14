@@ -533,7 +533,7 @@ Bitirdikten sonra iki sınır durumunu ayrıca deneyin. İlkinde aynı öğrenci
 
 5. Görev 3'teki `Ogrenci.dersEkle` metodu için JUnit 5 ile üç test yazın: başarılı ekleme, kapasite dolduğunda `false` dönmesi ve `null` dersin reddedilmesi. Her testte `@Test` ek açıklaması ile `assertTrue` ya da `assertFalse` kullanın.
 
-   İpucu: JUnit bir derleme aracı gerektirir. Kurulum Bölüm 14'te ele alınır, bu görevi o bölümden sonra yeniden açabilirsiniz.
+   İpucu: JUnit 5 bir derleme aracı gerektirmez, ancak kütüphanesinin sınıf yoluna eklenmesi gerekir. En yalın yol, ana kitabın Ek B'sindeki tek JAR dosyalı `junit-platform-console-standalone` ile `javac` ve `java` komutlarıdır. Maven veya Gradle gibi araçlar yalnızca bu bağımlılığın yönetimini kolaylaştırır. Test yazımı Bölüm 14'te ele alınır, bu görevi o bölümden sonra yeniden açabilirsiniz.
 
 ## Çözümler
 
