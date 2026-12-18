@@ -3,9 +3,9 @@
     <marker id="flowArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
       <path d="M 0 0 L 10 5 L 0 10" fill="none" stroke="#E65100" stroke-width="1.6"/>
     </marker>
-    <marker id="kalitim" viewBox="0 0 20 20" refX="19" refY="10" markerWidth="9" markerHeight="9" orient="auto">
-      <path d="M 1 1 L 19 10 L 1 19 Z" fill="#1B2B48" stroke="#EAF0F7" stroke-width="2.2"/>
-    </marker>
+    <pattern id="nokta" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="2.2" fill="#EAF0F7" opacity="0.10"/>
+    </pattern>
   </defs>
 
   <rect id="bg" x="0" y="0" width="2480" height="3508" fill="#F7FAFC"/>
@@ -13,31 +13,49 @@
 
   <text x="100" y="300" font-size="34" font-weight="bold" letter-spacing="8" fill="#EAF0F7" opacity="0.85">ÜNİVERSİTE DERS KİTABI</text>
 
-  <g id="motif">
-    <rect x="80" y="720" width="680" height="1080" rx="14" fill="#0F1A2E" stroke="#EAF0F7" stroke-width="5"/>
-    <rect x="80" y="720" width="680" height="70" rx="14" fill="#EAF0F7" opacity="0.18"/>
-    <circle cx="130" cy="755" r="13" fill="#E65100"/><circle cx="172" cy="755" r="13" fill="#EAF0F7" opacity="0.6"/><circle cx="214" cy="755" r="13" fill="#EAF0F7" opacity="0.6"/>
-    <text x="120" y="870" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="42" fill="#EAF0F7" xml:space="preserve">$ javac Gorev.java</text>
-    <text x="120" y="952" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="42" fill="#EAF0F7" xml:space="preserve">$ java Gorev</text>
-    <text x="120" y="1116" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="42" fill="#FFB74D" xml:space="preserve">tahmin : 7</text>
-    <text x="120" y="1198" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="42" fill="#81C784" xml:space="preserve">çıktı  : 7</text>
-    <text x="120" y="1362" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="42" fill="#FFB74D" xml:space="preserve">tahmin : 0</text>
-    <text x="120" y="1444" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="42" fill="#E57373" xml:space="preserve">çıktı  : 12</text>
-    <text x="120" y="1608" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="42" fill="#EAF0F7" xml:space="preserve">$ jshell</text>
-    <text x="120" y="1690" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="42" fill="#EAF0F7" xml:space="preserve">jshell&gt; _</text>
-    <rect x="100" y="1954" width="56" height="56" rx="8" fill="none" stroke="#EAF0F7" stroke-width="5"/>
-    <path d="M 110 1980 L 126 1998 L 150 1962" fill="none" stroke="#E65100" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="190" y="2000" font-size="48" fill="#EAF0F7">Tahmin et</text>
-    <rect x="100" y="2064" width="56" height="56" rx="8" fill="none" stroke="#EAF0F7" stroke-width="5"/>
-    <path d="M 110 2090 L 126 2108 L 150 2072" fill="none" stroke="#E65100" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="190" y="2110" font-size="48" fill="#EAF0F7">Çalıştır</text>
-    <rect x="100" y="2174" width="56" height="56" rx="8" fill="none" stroke="#EAF0F7" stroke-width="5"/>
-    <path d="M 110 2200 L 126 2218 L 150 2182" fill="none" stroke="#E65100" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="190" y="2220" font-size="48" fill="#EAF0F7">Hatayı daralt</text>
-    <rect x="100" y="2284" width="56" height="56" rx="8" fill="none" stroke="#EAF0F7" stroke-width="5"/>
-    <text x="190" y="2330" font-size="48" fill="#EAF0F7">Uygulamayı kur</text>
+  <g id="motif" font-family="Consolas, monospace" fill="#F7FAFC">
+    <rect y="420" width="820" height="2480" fill="url(#nokta)"/>
+    <g id="sinif" font-size="43">
+      <text x="100" y="655"><tspan fill="#FF802E">record</tspan> Kare(<tspan fill="#73C4FF">int</tspan> a) {</text>
+      <text x="148" y="719"><tspan fill="#73C4FF">int</tspan> alan() {</text>
+      <text x="196" y="783"><tspan fill="#FF802E">return</tspan> a * a;</text>
+      <text x="148" y="847">}</text>
+      <text x="100" y="911">}</text>
+    </g>
+    <g id="sekiller">
+      <circle cx="238" cy="1202" r="80" fill="#FF741C"/>
+      <rect x="370" y="973" width="142" height="142" rx="9" transform="rotate(14 441 1044)"/>
+      <path d="M606 1136L658 1322 474 1274Z" fill="#53B5FF"/>
+      <circle cx="199" cy="1017" r="18" fill="#53B5FF"/>
+      <circle cx="617" cy="1000" r="25" stroke="#FF741C" fill="none" stroke-width="10"/>
+      <circle cx="407" cy="1205" r="15"/>
+      <circle cx="683" cy="1418" r="12"/>
+      <circle cx="141" cy="1391" r="27" fill="none" stroke="#53B5FF" stroke-width="10"/>
+    </g>
+    <g id="buhar">
+      <path fill="#FF741C" d="M248 1310C222 1440 458 1430 365 1610C383 1482 150 1457 248 1310Z"/>
+      <path fill="#53B5FF" d="M555 1330C590 1441 380 1468 454 1606C444 1498 664 1442 555 1330Z"/>
+      <path d="M423 1265C337 1330 357 1380 433 1431C394 1368 464 1325 423 1265Z"/>
+    </g>
+    <g id="deney">
+      <path d="M315 1650V1830L104 2198Q50 2305 176 2305H644Q770 2305 716 2198L505 1830V1650" fill="#1B2B48" stroke="#F7FAFC" stroke-width="38" stroke-linejoin="round"/>
+      <rect x="263" y="1624" width="294" height="52" rx="26"/>
+      <path d="M282 1966C363 1911 459 2022 561 2006L676 2210Q704 2262 644 2262H176Q116 2262 144 2210Z" fill="#FF741C"/>
+      <path d="M362 1730h48M362 1792h27M362 1854h48" stroke="#53B5FF" stroke-width="13" stroke-linecap="round"/>
+      <circle cx="460" cy="1910" r="20" fill="#FF741C"/>
+      <circle cx="510" cy="1953" r="10" fill="#FF741C"/>
+      <g font-size="162" text-anchor="middle" font-weight="bold" fill="#1B2B48">
+        <text x="279" y="2201">{</text>
+        <text x="541" y="2201">}</text>
+      </g>
+      <path d="M352 2147L394 2189L472 2095" stroke="#1B2B48" fill="none" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M93 2361Q410 2400 727 2361Q410 2455 93 2361Z" fill="#53B5FF"/>
+    </g>
+    <g id="junit" font-size="43" text-anchor="middle">
+      <text x="410" y="2570"><tspan fill="#73C4FF">Kare</tspan> k = <tspan fill="#FF802E">new</tspan> Kare(4);</text>
+      <text x="410" y="2636">assertEquals(<tspan fill="#FF802E">16</tspan>, k.alan());</text>
+    </g>
   </g>
-
   <text x="100" y="3010" font-size="34" font-weight="bold" letter-spacing="8" fill="#EAF0F7" opacity="0.85">1. BASKI</text>
   <text x="92" y="3250" font-size="220" font-weight="bold" fill="#E65100">2027</text>
 
@@ -46,7 +64,7 @@
     <text x="960" y="1080">Nesneye Yönelik</text>
     <text x="960" y="1260">Programlama</text>
   </g>
-  <rect x="960" y="1480" width="1060" height="120" fill="#E65100"/><text x="1000" y="1565" font-size="72" font-weight="bold" letter-spacing="6" fill="#FFFFFF">LABORATUVAR KİTABI</text>
+  <rect x="960" y="1480" width="1060" height="120" fill="#E65100"/><text x="1490" text-anchor="middle" y="1565" font-size="72" font-weight="bold" letter-spacing="6" fill="#FFFFFF">LABORATUVAR KİTABI</text>
 
   <g id="subtitle" font-size="56" fill="#1565C0">
     <text x="960" y="1730">14 föy · tahmin et, çalıştır, karşılaştır</text>
