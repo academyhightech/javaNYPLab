@@ -39,6 +39,8 @@ Terminalde `java -version` ile JDK 25'i doğrulayın. Sürüm veya yol ayarı i�
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 20 dk.**
+
 Önce her çıktı satırını kâğıda yazın ve yanına satırı üreten metodu ekleyin. Yazılmayacağını düşündüğünüz bir başarı iletisini de ayrı işaretleyin. Kodu çalıştırdıktan sonra ilk farkı bulun. Bir sayı yanlışsa hesap ifadesini, satır eksikse çağrı akışını, iki satırın yeri değişmişse kapanış ya da yakalama sırasını yeniden okuyun. Çözümlerdeki metin, örneklerin ilk hâline aittir. İlave denemeleri ayrı bir kopyada yapın.
 
 Her örnekte programın önceki bir çalıştırmasından kalan sonucu tahmin olarak kullanmamak için önce verileri yeniden okuyun. Deneme tablonuzda “çağrı başladı”, “değer döndü” ve “hata yakalandı” gibi kısa işaretler kullanabilirsiniz. Özellikle çağrı tamamlanmadan istisna oluştuğunda o çağrının dönüş değerini aramayın. Normal yol ile hata yolunun hangi noktada yeniden bir araya geldiğini yazmanız, görünürde aynı çıktı üreten alternatif akışları ayırt etmeye yardım eder.
@@ -208,6 +210,8 @@ final class KayitOturumu implements AutoCloseable {
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 Danışman raporu “4, üç, 2” biçiminde üç ayrı girdi alır. İkinci girdi bir sayı olmadığı için satır reddedilmelidir. Program toplam krediyi altı yazıyor, ancak kabul edilen satır sayısı üç görünüyor. İki geçerli sayının toplamı zaten altıdır. Bu nedenle doğru toplam tek başına doğru kabul sayısını göstermez. Önce programı olduğu gibi çalıştırın ve yanlış sayının ilk ne zaman arttığını kâğıtta izleyin.
 
 <!-- CODE_META
@@ -255,6 +259,8 @@ Düzeltmeden sonra ayrı bir kopyada `"4,5"` girdisiyle ek bir deneme yapın. No
 Hatanın hangi düzeyde ele alındığını görmek için ayrı kopyada tüm döngüyü tek bir `try` içine almayı düşünün. Yakalama döngünün dışında kalırsa ikinci girdi ret yoluna girince üçüncü girdi işlenmez. Aynı üç girdiyle iki çözümü karşılaştırdığınızda, ikisinin de hatayı bildirmesi yeterli değildir. Bu raporun amacı geçerli satırları korumak olduğu için belli bir satır reddedildiğinde döngünün devam etmesi de bir sınama sonucudur. Bu ilkeyi mini uygulamanın ret sınırına aktarın.
 
 ## Görev 3: Mini uygulama — Bellekteki not dökümünü kabul etmek
+
+**İleri düzey · 40 dk.**
 
 Bir bölüm sekreterliği `ogrenciNo;dersKodu;puan` biçimindeki satırları alıyor. Dizinin tamamını işlemden kaldırmadan tek tek hatalı satırları reddeden bir uygulama kurun. Bölüm 9'daki neden zinciriyle ilgili örneğe dönüp kullanıcıya gösterilen bilgi ile tanı için saklanan nedeni ayrı planlayın. Başlangıç iskeletini ayrı kaydedin. İlerleyen adımlarda aynı üç alanı kullanacaksınız. Tam sürümde altı girdi vardır ve kapanıştan sonra yalnız kabul edilen notlar görünür.
 
@@ -338,7 +344,19 @@ Tam sürümdeki altı satırı giriş dizisine koyun. Her döngü adımında `sa
 
 Son doğrulamada önce ret mesajlarını sayın, sonra kabul raporunu okuyun. Altı giriş, dört açık ret ve iki kabul varsa sayaçların toplamı girdi sayısına eşittir. Buna ek olarak kabul edilenlerin hangi iki öğrenciye ait olduğunu denetleyin. Yalnız sayaçların doğru olması, yanlış iki kaydın saklanmadığını kanıtlamaz. Oturum kapandıktan sonra ekrana yazılan kopyayla kabul beklediğiniz ilk ve son satırları yan yana koyun.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Hangi bilgi kaybolursa hata izlenemez?
+2. Satır numarasını ve dönüştürme hatasının nedenini koruyun.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `catch (NumberFormatException neden)`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 9 — Kontenjan istisnası.** Kod deposunda `donem/Hafta09.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. Kontenjan dolması, boş ders argümanı, yanlış katalog kodu ve bozuk dış not satırı için checked, unchecked veya açık sonuç seçeneklerinden birini önerin. Her kararın yanında çağıranın hangi eylemi yapabileceğini yazın.
    **İpucu:** Dışarıdan gelen ham değer ile doğrulandığı varsayılan iç çağrı aynı sorumluluğu taşımaz.

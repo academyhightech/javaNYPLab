@@ -41,6 +41,8 @@ Komut satırında `java -version` çalıştırın ve ana sürümün 25 olduğunu
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 15 dk.**
+
 Bu görevde dört kısa program var. Her birinde çıktıyı satır satır tahmin edin, ardından programı çalıştırın. Çıktılar burada verilmez. Karşılaştırmayı `## Çözümler` altındaki aynı adlı başlıkta yapın. Tahmin yazarken her satır için iki bilgiyi not edin: değerin hangi nesnede ya da sınıfta saklandığı ve o satıra gelmeden önce hangi çağrının onu değiştirdiği. Bu iki not, yanlış tahminlerin nedenini sonradan bulmanızı kolaylaştırır.
 
 ### A. Doğrulamanın sırası
@@ -319,6 +321,8 @@ Hangi sürümün Bölüm 5'teki `KayitMasasi` içindeki `Ogrenci` kurucusuyla ay
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 ### Belirti
 
 Bir kayıt kartı en fazla 10 krediye izin verir. Kartın kurucusu iki dersin toplamını denetler. Danışman ekranı listeyi göstermek için kartın getter'ını çağırır ve geçici bir düzenleme için aldığı dizinin ilk hücresini değiştirir. Bu işlemden sonra kart 12 kredi gösterir. Oysa kartın içinde sınırı kaldıran bir metot yoktur. Ders nesneleri değişmezdir ve kurucu dışarıdan dizi kabul etmez. İncelenecek tek dolaylı yazma yolu getter'dır. Programı çalıştırıp aşağıdaki çıktıyı aynen üretin.
@@ -396,6 +400,8 @@ Düzeltmenizi sınarken yalnızca toplamın 8 kalmasına güvenmeyin. Bir eleman
 Ek bir deneme olarak Bölüm 5'teki `DersPlaniKopyasi` programını kopyalayın. Önce yalnızca kurucudaki `Arrays.copyOf` çağrısını kaldırıp diziyi olduğu gibi saklayın. Ayrı bir çalıştırmada kurucuyu geri alın ve bu kez yalnızca `dersleriKopyala` metodunda kopyayı kaldırıp `dersler` dizisini döndürün. Her iki çalıştırmada `Saklanan plan` satırının nasıl değiştiğini ve değişikliğin hangi referans yolunu kullandığını yazın.
 
 ## Görev 3: Mini uygulama — Bir ders şubesinin kontenjanı
+
+**İleri düzey · 40 dk.**
 
 Bölüm 5'teki kayıt masası öğrencinin seçtiği dersleri tutuyordu. Bu görevde aynı alanın diğer tarafını kuracaksınız. Bir ders şubesi kendisine yazılan öğrenci numaralarını ve kalan kontenjanı yönetir. Dersin kodu paylaşılabilir bir değerdir. Kontenjanın doluluğu ise oturum boyunca değişen bir kayıttır. Aynı kodu taşıyan iki şube farklı öğrenci listelerine sahip olabilir. Kodu ve listeyi aynı nesnenin değişmezi gibi düşünmek, hangi verinin paylaşılabileceğini belirsizleştirir. Bu yüzden görevde iki ayrı sınıf kuracaksınız. Her adımda yalnızca bir metot ekleyin, programı çalıştırın ve "Kendini denetle" listesindeki satırları gördükten sonra bir sonraki adıma geçin.
 
@@ -537,7 +543,19 @@ Programın son hâlini çalıştırdıktan sonra şube durumunu bir tabloya yaz�
 
 Tabloyu bitirdikten sonra şubenin değişmezini her satır için denetleyin. `kayitSayisi` sıfır ile kapasite arasında mı? Dolu bölümdeki her hücre bir numara, dolu bölümün dışındaki her hücre `null` mı? Bir satırda bu koşullardan biri bozuluyorsa ilgili metodu yeniden okuyun.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Listeyi alan kişi şubeyi değiştirebilir mi?
+2. Dışarıya dönen diziyle iç diziyi ayırın.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `return java.util.Arrays.copyOf(kayitlar, sayi);`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 5 — Korunan kapasite.** Kod deposunda `donem/Hafta05.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. **Açık alanı sınırlayın.** Bölüm 5'in açılışındaki `AcikOgrenci` sınıfında numara alanını `private final` yapın ve yalnızca bir okuma metodu açın. Önce getter çağrısını, sonra `main` içindeki doğrudan atamanın derleyicideki sonucunu sınayın.
    İpucu: Derleyici iletisini Bölüm 5'teki `DisaridanAtama` iletisiyle karşılaştırın.

@@ -41,6 +41,8 @@ Tahminlerinizi kâğıda ya da bir metin dosyasına, her programın dosya adıyl
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 15 dk.**
+
 Aşağıdaki dört programı sırayla okuyun. Her biri için çalıştırılan `new` ifadelerini izleyin. Oluşan dizi nesnelerini ve sınıf örneklerini ayrı sayın. Sonra hangi değişkenin hangi nesneyi gösterdiğini küçük kutular ve oklarla çizin. Bölüm 4'teki Şekil 4.3 bu çizimin biçimini gösterir. Çıktıyı ancak bu iki adımdan sonra yazın. Doğru çıktılar `## Çözümler` bölümünde, aynı program adıyla verilmiştir.
 
 ### A. Aynı ad, iki anlam
@@ -227,6 +229,8 @@ Dört programı bitirdiğinizde aşağıdaki ifadelerin her birindeki yanlışı
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 ### Belirti
 
 Bölüm sekreterliği, Hatice'nin bu dönemki kaydını ve gelecek yıl için hazırlanan ayrı bir plan kaydını yan yana görmek istiyor. Hatice bu dönem 2. sınıftadır. Gelecek yılın planında sınıf 3 olmalı, bu dönemin kaydı ise değişmemelidir. `MAT201` dersinin kredisi belirtilmediği için 3 kredi varsayılmalıdır. Aşağıdaki program derlenir, istisna vermeden çalışır ve aşağıdaki çıktıyı üretir.
@@ -363,6 +367,8 @@ class Ogrenci {
 Derleyici `LabParantezsizCagri.java:4: error: cannot find symbol` satırını yazar. Parantez yazılmadığında derleyici `sonrakiSinif` adlı bir alan arar ve bulamaz. Derleme hatalarını yukarıdan aşağıya tek tek gidermek en güvenli yoldur. Bir hata düzeltildiğinde altta yeni hatalar ortaya çıkabilir, çünkü derleyici bazı hataları ilk hata giderilmeden raporlamaz.
 
 ## Görev 3: Mini uygulama — Kontenjanlı kayıt masası
+
+**İleri düzey · 40 dk.**
 
 Bu görevde Bölüm 4'ün Çalışan Örnek'indeki kayıt masasını adım adım genişleteceksiniz. Her dersin en çok iki öğrenci alabildiği bir kontenjanı olacak, geçersiz kredili dersler hiç oluşmayacak ve öğrenciler bir dersten çekilebilecek. Kontenjan ve kredi sınırları öğretim amaçlıdır. Her adımın sonunda **Kendini denetle** listesindeki satırları kendi çıktınızla karşılaştırın. Bir adım tutmuyorsa sonrakine geçmeyin.
 
@@ -513,7 +519,19 @@ Programı baştan sona çalıştırın ve çıktıyı satır satır izleyin. Her
 
 Bitirdikten sonra iki sınır durumunu ayrıca deneyin. İlkinde aynı öğrenciyi aynı derse iki kez kaydetmeyi deneyin. Mevcut kurallar bunu engeller mi? Engellemiyorsa hangi denetimin eksik olduğunu yazın. İkincisinde bir öğrenciye beş ders eklemeye çalışın. Hangi koşul önce devreye girer: dizi kapasitesi mi, kredi sınırı mı? Bu iki deneme, kuralların hangi sırayla denetlendiğini görmenizi sağlar.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Geçersiz krediyle nesne kurulabilir mi?
+2. Kısa kurucuyu tüm kuralları bilen kurucuya yönlendirin.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `if (kredi < 1 || kredi > 8)`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 4 — Ders nesnesi.** Kod deposunda `donem/Hafta04.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. `Kayit` sınıfını `Ogrenci`, `Ders`, `vizeNotu` ve `finalNotu` alanlarıyla yazın. `ortalama()` metodu vizenin yüzde 40'ı ile finalin yüzde 60'ını toplasın, `gectiMi()` ise ortalamanın 50 ve üzeri olup olmadığını döndürsün. 60 vize ve 80 final için `Hatice Kırbaş - BLM204: ortalama 72.0, geçti` satırını üretin.
 

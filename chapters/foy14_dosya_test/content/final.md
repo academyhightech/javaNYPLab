@@ -37,9 +37,11 @@ Bu son föyün ardından ders kayıt sisteminin uçtan uca uygulamasını Ek A'd
 
 ## Hazırlık
 
-Terminalde `java -version` ile JDK 25'i doğrulayın. Kurulum için Bölüm 1'e dönün. Çalışma klasörünüzde her Java örneğini gösterilen adla UTF-8 olarak kaydedin. Örneğin `java YolTahmini.java` komutu o dosyayı tek başına çalıştırır. Dosya kullanan programlar kendi geçici dizinlerini kurar ve sonunda siler. Çalışma klasöründe kaynak dosyanız dışında yeni bir dosya oluşmamalıdır. JUnit gösterimini çalıştırmak isteğe bağlıdır. Gerekli proje ayarı için Ek B'yi kullanın.
+Terminalde `java -version` ile JDK 25'i doğrulayın. Kurulum için Bölüm 1'e dönün. Çalışma klasörünüzde her Java örneğini gösterilen adla UTF-8 olarak kaydedin. Örneğin `java YolTahmini.java` komutu o dosyayı tek başına çalıştırır. Dosya kullanan programlar kendi geçici dizinlerini kurar ve sonunda siler. Çalışma klasöründe kaynak dosyanız dışında yeni bir dosya oluşmamalıdır. Görev 3 için JUnit 5’i hazırlayın. Gerekli proje ayarı için Ek B'yi kullanın.
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
+
+**Temel düzey · 15 dk.**
 
 Her örnekten önce beklediğiniz satırları kâğıda yazın. Bir satırın yanında onu üreten ifade veya metodu belirtin. Çıktı gelmeyeceğini düşündüğünüz çağrıları ayrıca işaretleyin. Sonra örnekleri sırayla çalıştırıp ilk farkı bulun. Çözümlerdeki çıktılar değiştirilmemiş programlara aittir. Alt görevlerdeki ek denemeleri ayrı kopyada yaparak özgün dosyayı karşılaştırma için saklayın.
 
@@ -171,6 +173,8 @@ public class DenetimTahmini {
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 15 dk.**
+
 Bir katalog üç veri kaydı içeriyor. Program aynı listeyi iki kez kaydediyor. Son kontrolde iki başlık ve altı veri kaydı görülüyor. Hedef, her kaydetmede katalog listesinin o anki hâlini saklamaktır. Verileri değiştirmeyin ve yükleme sırasında aynı kodları silerek sorunu gizlemeyin. İlk iş olarak `KALDI` iletisinde görülen beklenen sayı ile gerçek sayıyı karşılaştırın.
 
 <!-- CODE_META
@@ -232,6 +236,8 @@ Düzeltmeden sonra başlık sayısı 1 ve veri kaydı sayısı 3 olmalıdır. D�
 Daha sonra ilk kaydetmede dört satır, ikinci kaydetmede iki satır üreten iki ayrı liste düşünün. Kalıcı dosyanın ikinci çağrıdan sonra hangi satırları içermesi gerektiğini önce kâğıtta yazın. Daha kısa ikinci liste dosyanın sonunda eski satır bırakmamalıdır. Bir kaydetmenin amacı geçmişi saklamak olsaydı ekleme seçeneği farklı bir sözleşmeye hizmet ederdi. Burada denetlenen sözleşme güncel listenin tamamıdır.
 
 ## Görev 3: Mini uygulama — Ders kataloğunu kaydetmek ve sınamak
+
+**İleri düzey · 50 dk.**
 
 Kataloğun her satırında kod, ad, kredi ve boş kontenjan değeri bulunacak. Her adım küçük bir değişikliktir. Bir adımın çıktısını doğrulamadan bir sonrakine geçmeyin. Başlangıç programını saklayın ve sonunda oluşacak uygulama için `KatalogUygulamasi.java` adlı yeni bir kopya açın. Dosya adıyla public sınıf adını birlikte değiştirin. Adımlar sonunda yalnız geçerli derslerin bulunduğu listeyi, bozuk satır numarasını ve açık kontenjanlı ders kodlarını elde edeceksiniz.
 
@@ -344,9 +350,9 @@ Yüklenen katalog üzerinden Bölüm 11'deki gibi bir akış kurun. Önce `bosYe
 
 Yalnız filtrelemenin çalıştığını görmek için ayrı kopyada `NYP104` dersinin boş yerini geçici olarak sıfıra indirin. Yüklenen kayıt sayısı üç, katalog eşitliği doğru kalmalı. Yalnız uygun kodlar listesi bir öğeye düşmelidir. Değişiklik yazmadan önce başlangıç listesinde yapıldığı için, tekrar yüklenen değerlerin de güncellenmesi beklenir. Filtre sonucunu üretmek için listeyi silen veya dersleri yeniden sıralayan bir metot kullandıysanız katalog eşitliği kontrolüyle yeniden karşılaştırın.
 
-### Adım 6 — İsterseniz aynı denetimleri JUnit 5 ile yazın
+### Adım 6 — İki JUnit 5 testi yazın
 
-Sondaki isteğe bağlı `KatalogDeposuTest` gösterimini inceleyin. İlk denetim bir dersi yazılı satıra dönüştürüp okur. İki diğer metot, eksik alanı ve sayı olmayan krediyi ayrı ayrı sınar. Test sınıfı, üretim sınıflarıyla aynı pakette bulunur. Kurulum yapmadıysanız, her test için önceki elle yazılmış karşılığını işaretlemek bu adımı tamamlamak için yeterlidir.
+Çözümü açmadan `KatalogDeposuTest` sınıfında iki ayrı `@Test` metodu yazın. İlkinde bir dersi satıra çevirip yeniden okuyun ve `assertEquals` ile özgün dersle karşılaştırın. İkincisinde `"NYP101;Yazılım;4"` girdisinin `IllegalArgumentException` ürettiğini `assertThrows` ile doğrulayın. Testleri üretim sınıflarıyla aynı pakette çalıştırın. İlk testin beklenen değerini değiştirip başarısızlığı gözleyin, sonra geri alın. Sayı olmayan kredi için üçüncü test isteğe bağlıdır.
 
 **Kendini denetle**
 
@@ -356,7 +362,19 @@ Sondaki isteğe bağlı `KatalogDeposuTest` gösterimini inceleyin. İlk denetim
 
 Kapanış denemesi için programı üç dersle tekrar çalıştırın ve ekrana çıkan ilk ret ile son rapor satırını kontrol edin. Daha sonra çalışma klasörünü inceleyin. Burada `katalog.csv` görüyorsanız uygulama, kendi oluşturduğu geçici yolun yerine sabit göreli ad kullanıyor olabilir. Temizlik mesajını eklemekten önce gerçekten hangi `Path` nesnesinin yazma ve silme çağrılarına gönderildiğine bakın.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Satırın son alanı boşsa ne olur?
+2. Önce sütun sayısını, sonra içerikleri ve sayıları doğrulayın.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `satir.split(";", -1)`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 14 — Dosyada saklama ve test.** Kod deposunda `donem/Hafta14.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. Başarılı kayıttan sonra `Files.lines` ile ilk iki satırı okuyun. Akışı kaynakla try içinde açın.
    **İpucu:** Akış tembel çalışır ve altında açık bir dosya kaynağı tutabilir.
@@ -582,7 +600,7 @@ Katalog eşitliği: true
 Boş yeri olan: NYP103, NYP104
 ```
 
-İsteğe bağlı JUnit testi, `KatalogUygulamasi.java` içindeki `KatalogDeposu` ve `Ders` ile aynı pakette yer alır. Geçerli değer üretmeyen iki testin girdileri aynı değildir. Birinde sütun eksiktir, ötekinde doğru sayıda sütun bulunmasına rağmen tamsayı ayrıştırması başarısızdır.
+JUnit testi, `KatalogUygulamasi.java` içindeki `KatalogDeposu` ve `Ders` ile aynı pakette yer alır. Geçerli değer üretmeyen iki testin girdileri aynı değildir. Birinde sütun eksiktir, ötekinde doğru sayıda sütun bulunmasına rağmen tamsayı ayrıştırması başarısızdır.
 
 <!-- CODE_META
 code_id: ch14_dosya_test_lab_code_009

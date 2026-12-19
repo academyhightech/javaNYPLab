@@ -39,6 +39,8 @@ Terminalde `java -version` komutunu çalıştırın ve ana sürümün 25 olduğu
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 15 dk.**
+
 Aşağıdaki dört programı önce yalnızca okuyun. Her program için çıktının tamamını satır satır kâğıda yazın. Kurucu içeren örneklerde her satırın yanına onu yazdıran kurucunun sınıfını ekleyin. Tahmininizi bitirdikten sonra programı çalıştırın ve beklemediğiniz ilk satırı işaretleyin. Çıktılar burada verilmez. Aynı `code_id` ile föyün sonundaki **Çözümler** bölümünde bulunur.
 
 ### A. Başarısız öğrenci kaydı ve sayaç
@@ -249,6 +251,8 @@ Dört program bittiğinde notlarınızı üç sütunlu bir tabloya aktarın: ilk
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 Danışman ekranı, öğrenciyi tanıtırken sınıf düzeyini de göstermek ister. Eski çağrı `tanitim()` biçimindedir ve birçok raporda kullanılır. Geliştirici alt sınıfa ekran adını parametre olarak alan bir metot yazmış ve bu metot üst kimlik satırına sınıf düzeyini eklemiştir. Yeni parametreli çağrı doğru görünür. Fakat mevcut ekranın parametresiz çağrısı hâlâ sınıfı göstermez. Program derlenir ve hata vermeden çalışır. Aşağıdaki program iki çağrıyı aynı öğrenci nesnesinde yan yana çalıştırır.
 
 <!-- CODE_META
@@ -310,6 +314,8 @@ Düzeltmeyi yaptıktan sonra programı aynı veriyle yeniden çalıştırın. Ba
 Bir ek deneme olarak düzeltilmiş sınıfın parametresiz metodundaki `@Override` satırını silin ve yeniden çalıştırın. Çıktı değişmez, çünkü imza doğru olduğu sürece ezme ek açıklama olmadan da gerçekleşir. Sonra ek açıklamayı geri koyun. Ek açıklamanın asıl değeri, ileride biri imzayı yanlışlıkla değiştirdiğinde hatayı derleme sırasında göstermesidir.
 
 ## Görev 3: Mini uygulama — Ders türlerinin haftalık saati
+
+**İleri düzey · 40 dk.**
 
 Bölüm kurulu açılacak derslerin haftalık çalışma saatini ve örnek kredi değerini hesaplamak istiyor. Kuramsal bir dersin yalnızca kuram saati vardır. Laboratuvarlı ders kuram saatini korur ve laboratuvar saati ekler. Projeli laboratuvar dersi aynı hesabın üzerine proje saati ekler. Örnek kredi kuralı her başlayan üç saat için bir kredidir. Bu kural örnek amaçlıdır ve üniversite mevzuatı iddiası taşımaz. Hedef, ders türü genişletildiğinde aynı saat hesabının nasıl güncellendiğini görmek ve tek bir doğrulama sözleşmesini bütün türlerde sabit tutmaktır. Bölüm 6, Şekil 6.4'teki `super.haftalikSaat()` zinciri bu görevin özetidir. Bu kez her türün kurucusu ayrıca saat değerini doğrular.
 
@@ -427,7 +433,19 @@ Ders kurulamadı: Kuram saati 1 ile 12 arasında olmalı
 
 Denemelerinizin sonunda konsoldaki satırları kurucu düzeylerine göre gruplayın. Bir ret iletisinden önce hangi “hazır” satırlarının göründüğü, hatanın zincirin hangi düzeyinde oluştuğunu doğrudan gösterir. Kurucuların verdiği ilerleme ile bütün kurulumun başarısı farklı şeylerdir: bir üst kurucunun satırını görmek, nesnenin kullanılabilir olduğu anlamına gelmez.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Laboratuvar saati hangi türe ait?
+2. Temel dersin saatini üst sınıftan alıp yalnız ek süreyi katın.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `int toplam = temelSaat + labSaati;`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 6 — Ders türleri.** Kod deposunda `donem/Hafta06.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. **Ortak sözleşmeyi çıkarın.** Öğrenci, öğretim üyesi ve ders için ad, e-posta, kişi kodu, unvan, kredi ve kayıt listesinden hangilerinin ortak olduğunu yazın. Üç sınıfı bir UML kesitinde gösterin ve benzer adlı alanların aynı sorumluluğu taşıyıp taşımadığını gerekçelendirin.
 

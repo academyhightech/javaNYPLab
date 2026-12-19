@@ -39,6 +39,8 @@ Bölüm 7'yi okuduktan sonra bu isteğe bağlı föyü kendi başınıza 60–90
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 15 dk.**
+
 ### A. Aynı nesneye giden iki başvuru
 
 İlk çalıştırmadan önce sekiz çıktı satırı için çağrının yapıldığı ifadeyi ve tanımın hangi sınıfta bulunduğunu yazın. İlk satırda `kisi` ile `hatice` aynı öğrenci nesnesine gider. Son satıra gelmeden önce bu eşitliğin bozulduğu yeri işaretleyin. `rol` okunurken `tanitim` çağrısına benzeyen veya ondan ayrılan hangi seçim yapılır? Aşırı yükleme satırlarında ise iki argümanın çalışma anındaki sınıfından önce, çağrı noktasında görülen türü kaydedin.
@@ -276,6 +278,8 @@ final class StajDersi extends Ders {
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 ### Belirti
 
 Öğrenci işleri BLM101'i iki kez ekler. İlk ders örneği ile ikinci ders örneği aynı koda sahiptir. Programın doğrudan karşılaştırması eşitlik bildirir, ancak liste ikinci örneğin dışarıda olduğunu söyleyip onu da ekler. Böylece tek ders beklenen yerde iki kayıt görünür. Önce çıktıyı aynen üretin. Kayıt sayısının arttığı satır ile eşitliğin sınandığı yerin farklı kod parçaları olduğunu işaretleyin.
@@ -339,6 +343,8 @@ Son olarak bir nesne çiftini iki yönde karşılaştırın ve sonuç işaretler
 
 ## Görev 3: Mini uygulama — Dönem sonu not planı
 
+**İleri düzey · 40 dk.**
+
 Dönem sonunda yazılı sınav, proje ve laboratuvar raporu aynı metotla işlenecek. Daha sonra sunum içeren bir plan eklenecek. Her kayıt kendi katkısını hesaplar. Plan, değerlendirme kodunun tekrar etmediğini ve ağırlıkların yüzde 100'e ulaştığını denetler. Her adım için değerleri elle hesaplayın. İki farklı kuralı aynı denemede bozarsanız ilk ret öbür sorunu gizleyebilir.
 
 ### Adım 1 — Sınavın katkısını çalıştırın
@@ -365,7 +371,8 @@ class Degerlendirme {
     private final int agirlik;
 
     Degerlendirme(String kod, int puan, int agirlik) {
-        if (kod == null || kod.isBlank() || puan < 0 || puan > 100 || agirlik < 1 || agirlik > 100) {
+        if (kod == null || kod.isBlank() || puan < 0 || puan > 100
+                || agirlik < 1 || agirlik > 100) {
             throw new IllegalArgumentException("Geçersiz değerlendirme");
         }
         this.kod = kod;
@@ -472,7 +479,19 @@ Bir sınır denemesi için zamanında teslim edilmiş bir projenin puanını 98 
 
 Son denemede `planYaz` metodundan önce iki ayrı plan için yalnızca dizileri hazırladığınız satırları işaretleyin. Ağırlık ve tekrar denetiminin hangi metotta çalıştığını ayrı bir işaretle belirtin. Kısa sınav türünü oluşturduğunuz hâlde ortak döngüde bir `instanceof` dalı yazmanız gerekiyorsa, yeni türün `agirlikliPuan()` uygulamasını ve planın üst tip parametresini yeniden okuyun.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Katkıyı plan mı, değerlendirme mi biliyor?
+2. Her nesneden kendi katkısını isteyin.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `toplam += kayit.agirlikliPuan();`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 7 — Dinamik kredi hesabı.** Kod deposunda `donem/Hafta07.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. **Yeni bir ders türüyle toplamı sınayın.** Bölüm 7'deki stajı sekiz kredilik bir bitirme projesiyle değiştirin. İki dizinin toplamını ve ortak metodun hangi satırına dokunulmadığını yazın.
    İpucu: Türü oluşturduğunuz yer ile krediyi topladığınız yeri ayırın.
@@ -657,7 +676,8 @@ class Degerlendirme {
     private final int agirlik;
 
     Degerlendirme(String kod, int puan, int agirlik) {
-        if (kod == null || kod.isBlank() || puan < 0 || puan > 100 || agirlik < 1 || agirlik > 100) {
+        if (kod == null || kod.isBlank() || puan < 0 || puan > 100
+                || agirlik < 1 || agirlik > 100) {
             throw new IllegalArgumentException("Geçersiz değerlendirme");
         }
         this.kod = kod;

@@ -21,6 +21,25 @@ qr_policy: none
 
 Bu kitap, **Java ile Nesneye Yönelik Programlama** ders kitabının uygulama yarısıdır. Kendi başına bir Java kitabı olarak değil, ana kitapla yan yana açık tutulmak üzere yazılmıştır. Bu bölüm, iki kitabın nasıl birlikte kullanılacağını, bir föyün hangi sırayla ve hangi tutumla çalışılacağını, çalışma ortamının nasıl hazırlanacağını ve föylerin ana kitaptaki bölümlerle nasıl eşleştiğini açıklar. Burada bir kez yapılan açıklamalar, föylerde tekrarlanmaz.
 
+**Çalışma süresi.** Görev başlarındaki süreler örnek bir çalışma planıdır. İlk kurulum ve ek görevler bu sürelere dahil değildir.
+
+
+**İsteğe bağlı proje yolu.** [javaNYPKodlar](https://github.com/bmdersleri/javaNYPKodlar) deposunun `donem` klasöründe her hafta için çalıştırılabilir bir aşama bulacaksınız. Klasörün içinde `java Hafta01.java` ile başlayın. Önce çıktıyı tahmin edin, sonra bir kuralı değiştirip tekrar çalıştırın. Son hafta tasarımınızı ana kitabın Ek A bölümündeki tam uygulamayla karşılaştırın. Föyleri bağımsız çalışmaya devam edebilirsiniz.
+
+## Hata ayıklama günlüğü
+
+Her föyün ikinci görevinde bu tabloyu defterinize kopyalayın. İlk iki satırı doldurmadan kodu değiştirmeyin.
+
+| Kayıt | Denemeniz |
+|---|---|
+| Beklediğim sonuç | … |
+| Gözlediğim sonuç | … |
+| İlk açıklamam | … |
+| İlk farklılığın görüldüğü satır | … |
+| Temel neden | … |
+| Yaptığım tek değişiklik | … |
+| Tekrarı önleyen sınama ve sonucu | … |
+
 ## İki Kitap, Tek Ders: Bölüm N ve Föy N
 
 İki kitap birbirini bütünler ve birlikte kullanılmak üzere tasarlanmıştır. Ana kitaptaki her **Bölüm N** için bu kitapta bir **Föy N** vardır ve föy, bölümle aynı başlığı taşır. Bölüm kavramı kurar ve gerekçelendirir: konuyu somut bir sorunla açar, kavramları kod çerçevesi şekilleriyle anlatır ve hepsini tek bir Çalışan Örnek programında bir araya getirir. Föy ise aynı kavramı elle denemenin, yanılmanın ve düzeltmenin yerini sağlar. Okur bir programın çıktısını önce tahmin eder, sonra çalıştırıp karşılaştırır. Ardından hatalı bir programın kaynağını adım adım daraltır, küçük bir uygulamayı parça parça kurar ve sonunda kendi sonucunu tam çözümle sınar.
@@ -118,7 +137,7 @@ java KayitOzeti Hatice
 - **Dosya adı `// File:` yorumundan alınır.** Kod bloklarının ilk satırındaki yorum, dosyanın hangi adla kaydedileceğini gösterir. Dosyada `public` bir sınıf varsa dosya adı o sınıfın adıyla aynı olmalıdır.
 - **Kaynaklar UTF-8 olarak kaydedilir.** Örneklerdeki metinler ve çıktılar Türkçe karakter içerir. Windows konsolunda bu karakterler bozuk görünürse `chcp 65001` komutu denenebilir.
 
-Föy 14'teki JUnit 5 gösterimi isteğe bağlıdır; gerekli proje ayarı yine ana kitabın Ek B kısmında anlatılır.
+Föy 14’ün üçüncü görevinde iki JUnit 5 testi yazacaksınız. Gerekli proje ayarı yine ana kitabın Ek B kısmında anlatılır.
 
 **Kitap Kod Deposu:** Föylerdeki programlar ve çözümleri, föy föy ayrı klasörlerde, GitHub üzerindeki kod deposunda sunulmuştur: [javaNYPKodlar](https://github.com/bmdersleri/javaNYPKodlar). Her föyün başındaki bağlantı ve kare kod, doğrudan o föyün klasörünü açar; çözüm programları klasörün `cozumler/` alt klasöründedir. Kendi çözümünüzü yazmadan bu klasöre bakmamanız önerilir.
 

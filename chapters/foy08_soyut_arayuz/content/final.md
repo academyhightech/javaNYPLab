@@ -39,6 +39,8 @@ Terminalde `java -version` çalıştırıp ana sürümün 25 olduğunu doğrulay
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 15 dk.**
+
 ### A. Puanı ve harf metnini ayrı ayrı izleyin
 
 Her dizi elemanı için önce ham sayıyı bulun. Ödevin iki bileşenini ayrı yazın ve toplayın. Ekip satırı için harf kuralının hangi gövdede çalıştığını saptayın. Ekip metninin hangi bölümü ortak, hangi bölümü sınıfa özgüdür? Son iki satır için aralığın üst sınırına eşit olan sayı ile sınırı bir aşan sayıyı karşılaştırın.
@@ -383,6 +385,8 @@ Her gözlem için değişimin kaynağı olan bir metot veya alan bulun. Yalnızc
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 ### Belirti
 
 Laboratuvarlı dersin malzeme bedeli 200 TL'dir. Kayıt oluşturulurken yazılan ilk değer ile nesne kurulduktan sonra yazılan değer birbirinden farklıdır. Program sonuna kadar çalışır. İlk satırı toplam hesaplayan bir ekrana göndermiş olsaydınız o ekran eksik ücret gösterecekti. Önce programı olduğu gibi çalıştırın, iki yazdırma noktasını bulun ve her çağrının alıcısını bir kenara yazın.
@@ -451,6 +455,8 @@ Düzeltme bittikten sonra iki sürümü yan yana açın. Birinci sorunuz, yazdı
 Fazladan bir doğrulama için geçerli bedel olan sıfırla da deneyin. Sıfırla hatalı ve düzeltilmiş sürümlerin ilk ücretleri aynı görünebilir. Bu, gözlemin yanlış çağrı sırasını yakalayabilmesi için sıfırdan farklı bir deneme değerinin gerekli olduğunu gösterir. Küçük bir deneme tablosunda 0, 200 ve 350 değerlerini geçerli girdiler olarak, −1 değerini ayrı bir kuruluş reddi olarak izleyin. Yalnızca fark gördüğünüz satırları değil, hangi satırın hiç üretilmediğini de kaydedin.
 
 ## Görev 3: Mini uygulama — Kampüs tahsilatı
+
+**İleri düzey · 40 dk.**
 
 Kayıt, konaklama ve kütüphane gecikmesi farklı işlemlerdir. Bir ödeme dökümü her biri için bir açıklama ve tutar gösterir. Sonradan laboratuvar kartı eklenir. Uygulamanın iki dökümü toplamlarıyla birlikte yazması gerekir. İlk dökümden sonra var olan üç kalemin tutarları değişmemelidir. Tüm denemeleri sabit program girdileriyle yapın.
 
@@ -566,7 +572,19 @@ Kart bedelini sıfıra alarak iki dökümün toplamları eşitlense de ikinci d�
 
 Son olarak kaynak dosyanızda `new LaboratuvarKarti(80)` satırını ve rapor döngüsünü işaretleyin. İlkini çıkardığınızda ilk üç kalemin değişmediğini sınayın. Dökümün genişleyebilmesi yeni nesnenin raporun aradığı iki işlemi uygulamasına bağlıdır. Dizinin hangi nesneleri içerdiğini hazırlayan kod ise iki rapor arasında farklı seçim yapar. Bu sınırı kendi cümlelerinizle yazıp daha sonra eklenecek beşinci tür için hangi sınıfın değiştirilmesi gerektiğine karar verin.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Yeni ücret türü döngüyü değiştirmeli mi?
+2. Ortak sözleşmeyi kullanıp sınırı gecikme sınıfında tutun.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `Math.min(tutar, ustSinir)`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 8 — Kayıt sözleşmesi.** Kod deposunda `donem/Hafta08.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. **İki derleme güvencesini ayırın.** Bölüm 8'deki `SoyutDersKurulumu.java` ve `EksikUcretKurali.java` dosyalarını ayrı ayrı derleyin. İkinci dosyaya 150 TL'lik gövdeyi ekleyip iki denemenin sonucunu karşılaştırın.
    İpucu: Üst türün soyutluğu ile somut türdeki gövde eksikliğini ayrı tanı satırlarında arayın.

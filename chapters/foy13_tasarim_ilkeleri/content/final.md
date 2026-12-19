@@ -39,6 +39,8 @@ Bu isteğe bağlı föy, Bölüm 13'ü okumuş öğrenciler için hazırlanmış
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 20 dk.**
+
 Programları çalıştırmadan önce beklediğiniz çıktıyı satır satır yazın. Her satırın yanında sonucun hangi ifadeden geldiğini belirtin. Bir satır hiç yazılmayacaksa hangi noktada akışın durduğunu veya başka kola geçtiğini işaretleyin. İlk turda kaynak dosyaları değiştirmeyin. Çözümlerdeki satırlar başlangıç sürümlerine aittir. Sonra her alt görevdeki ek denemeyi ayrı bir kopyada yapın.
 
 Notlarınızda her örnek için “değişen girdi”, “değişen davranış” ve “aynı kalan çağrı” başlıklı üç sütun kullanabilirsiniz. Bir örnekte hiç girdi değişmemişse o sütunu boş bırakın. Yanlış tahmin yaptığınız satırı silmek yerine yanına nedenini yazın. Örneğin yöntemi doğru bulup satır sırasını karıştırdıysanız, sonucu düzelten bilgi formülde değil `main` içindeki çağrı sırasında bulunur. İlk görevin sonunda bu ayrımı kontrol etmek, ikinci görevde yanlış davranışın nerede başladığını daha hızlı bulmanızı sağlar.
@@ -227,6 +229,8 @@ public class KesilenDongu {
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 Kayıt masası, dört kredili Yazılım başvurusunu kabul ediyor. Beş kredili Veri Yapıları başvurusu, altı kredilik sınırı aşacağı için reddediliyor. Yine de ekrandaki mesajlar ikinci dersin önce kabul edildiğini, sonra reddedildiğini söylüyor. Dinleyici sayacı 9 kredi raporlarken kayıt nesnesi 4 kredi tutuyor. Başvuruları ve kredi sınırını olduğu gibi bırakın. Amaç yeni bir kayıt kuralı koymak yerine, dinleyicinin ne zaman çağrıldığını düzeltmektir.
 
 <!-- CODE_META
@@ -310,6 +314,8 @@ Düzeltmeden sonra `Kabul: NYP101` ve `Ret: NYP103` satırları birer kez görü
 Konsol çıktısı düzeldiği hâlde sayaç hâlâ dokuz gösteriyorsa iki dinleyiciye ayrı yollarla bildirim gönderilip gönderilmediğini bulun. `bildir` metoduna gelen çağrı sayısını başvuru sayısıyla değil, kabul sayısıyla karşılaştırın. Bir kabulün iki dinleyiciye ulaşması iki kabul anlamına gelmez. Beklenen, ilk başvuru için bir yayın ve bu yayının içinde ayrı iki çağrıdır.
 
 ## Görev 3: Mini uygulama — Not raporunu adım adım ayırmak
+
+**İleri düzey · 45 dk.**
 
 Tek dosyada iki dersin vize ve final puanlarını raporlayan programı hazırlayın. Ardından hesabı, sonuç bildirimini ve yöntem seçimini farklı adımlarda ayırın. Her adımın önceki çıktısını kaydedin. Yalnızca ilgili adım yeni bir satır istiyorsa çıktı karşılaştırmasında o satırı fark olarak kabul edin. Sınıfları ilk adımda topluca eklemeyin. Birlikte yapılan değişiklikler, beklenmedik bir çıktı farkının kaynağını belirsizleştirir.
 
@@ -400,7 +406,19 @@ Yeni bir yöntemi denemek isterseniz ağırlıklı ve final seçeneklerinin yan�
 
 Son kontrolde fabrikayı çağıran iki konumu işaretleyin ve rapor sınıfına dönüp bu iki seçim adını orada arayın. Bir etiketi yazım hatasıyla değiştirince hata oluşuyorsa, bu hatanın rapor yayımlandıktan sonra değil, rapor nesnesi kurulmadan önce göründüğünü doğrulayın. Son olarak iki yöntemden birinin ağırlıkları değişseydi hangi dosya bölümüne bakacağınızı yazın. Sadece başlatma etiketinin değişmesi ile formülün değişmesi aynı işe karşılık gelmez.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Puan kuralı rapor biçimini etkilemeli mi?
+2. Hesabı stratejiye, sunumu ayrı metoda verin.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `double sonuc = strateji.hesapla(notlar);`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 13 — Bağımlılıkların ayrılması.** Kod deposunda `donem/Hafta13.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. Gözlemci örneğine, her kabulde ders kodunu yazan ikinci bir lambda ekleyin. Kabul ve ret satırlarını önce kâğıtta sıralayıp ardından çıktıyı karşılaştırın.
    **İpucu:** Yeni çağrının yeri, dinleyicinin listedeki yerine bağlıdır.

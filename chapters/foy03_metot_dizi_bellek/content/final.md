@@ -39,6 +39,8 @@ Bölüm 3'ü okuduktan sonra bu isteğe bağlı föyü kendi başınıza 60–90
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 15 dk.**
+
 Aşağıdaki dört programın çıktıları burada verilmez. Her program için önce beklediğiniz satırları yazın, sonra çalıştırın ve `## Çözümler` bölümündeki aynı adlı çıktıyla karşılaştırın.
 
 ### A. Hangi `sinirTuru` çalışır?
@@ -185,6 +187,8 @@ Programı çalıştırdıktan sonra `birinci` değişkenini `girdi.nextLine().st
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 ### Belirti
 
 Danışman üç öğrencinin toplam kredisini tek ekranda görmek ister. Test verisinde öğrencilerin ders kredilerini elle topladığınızda satır toplamları 3, 10 ve 12 olur. Bu nedenle beklenen rapor toplamı 25'tir. Aşağıdaki program derlenir ve çalışır, fakat iki farklı veri düzeninde iki farklı belirti gösterir. Birinci testte sessizce yanlış bir sayı üretir. Aynı satırların sırası değiştirilen ikinci testte ise hesaplama yarıda kalır. Önce çıktıyı aynen üretin ve iki belirtinin aynı kusurdan doğup doğmadığını düşünün.
@@ -238,6 +242,8 @@ Tanı sırasını da kayıt altına alın. Önce yanlış davranışı çalışt
 Düzeltilmiş çözümünüzde satırların `null` olmadığı kabul edilir. Henüz yüklenmemiş kayıtlar da kabul edilecekse, bunların raporda nasıl gösterileceği ayrı bir iş kuralıdır. Görev 3 bu kuralı ele alır.
 
 ## Görev 3: Mini uygulama — Danışman kredi raporu
+
+**İleri düzey · 40 dk.**
 
 Danışman, girdi olarak verilen ders kodlarının katalogda bulunup bulunmadığını ve varsa o dersin kaç kredi olduğunu görmek ister. Öğrenci kredi özetleri de aynı oturumda hazırlanır. Ders kodları ve katalog kredileri iki paralel diziyle, öğrenci kredileri ise satır uzunlukları farklı bir `int[][]` ile temsil edilir. Katalogdaki her kod benzersizdir ve aynı indisteki katalog kredisiyle eşleşir. Dış öğrenci dizisindeki boş satır, kaydı alınmış ama dersi bulunmayan öğrenciyi; `null` satır ise henüz yüklenmemiş kaydı gösterir. Uygulama kayıt düzeltmek için kullanılmaz; kopya ile takma ad farkını göstermek için değişiklik yalnızca ayrı bir önizleme dizisinde yapılır.
 
@@ -345,7 +351,19 @@ Deneylerinizi küçük bir tabloya yazın. Her satırda değiştirdiğiniz girdi
 
 Boş bir konsol satırı, uzunluğu sıfır olan bir dizi ve `null` bir referans üç ayrı durumdur. Görev 1'in D bölümünde boş satırı, bu görevde ise boş diziyi ve `null` satırı ayrı ayrı gördünüz. Bir satırın sınırını `ogrenciKredileri[0].length` gibi başka bir satırdan almak, Görev 2'deki hatayı yeniden üretir. Tamamen boş bir dış dizinin `[0]` elemanı da bulunmaz. Her satırı kendi uzunluğuyla dolaşın ve `null` denetimini satırı kullanmadan önce yapın.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Boş satırla yüklenmemiş satır aynı mı?
+2. Satıra erişmeden önce null denetimi yapın.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `if (krediler == null)`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 3 — Diziden kredi toplamı.** Kod deposunda `donem/Hafta03.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. **Döngüyü izleyin.** `{{4, 6}, {}, {3}}` dizisi üzerinde Bölüm 3'teki iki `toplamKredi` aşırı yüklemesinin çağrı sırasını ve her çağrının döndürdüğü değeri yazın. Ardından sıfır uzunluklu dış dizi için sonucu hesaplayın.
    İpucu: Bölüm 3, Şekil 3.4'teki panelleri kendi kâğıdınızda yeniden çizin.

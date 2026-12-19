@@ -43,6 +43,8 @@ Föy için bir çalışma klasörü açın ve her programı kendi alt klasörün
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 15 dk.**
+
 Aşağıdaki dört programı ayrı ayrı inceleyin. Her program için önce ekrana yazılacak satırları sırasıyla kâğıda yazın, sonra programı çalıştırın. Çıktılar burada verilmez, föyün sonundaki `## Çözümler` bölümündedir. Tahmininizde ilk yanlış satırı işaretleyin ve o satırı üreten kodu bulun. Amaç yalnızca doğru çıktıyı bulmak değil, hangi satırın neden önce çalıştığını açıklayabilmektir.
 
 ### Görev 1.1 — Önce nesne mi, önce main mi?
@@ -171,6 +173,8 @@ Dört programı bitirdiğinizde tahminlerinizi iki sütunda toplayın: doğru ta
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 Bir danışman, tek bir dersin bilgisini ve öğrencinin dört derslik dönem yükünün ortalama kredisini yazan bir program istedi. Dört dersin toplam kredisi 15'tir, beklenen ortalama 3,75'tir. Aşağıdaki program derlenir ve hatasız çalışır. Yine de son satır beklenen değeri vermez.
 
 <!-- CODE_META
@@ -237,6 +241,8 @@ Her satır için iki şey yazın: doğru biçimi ve hatanın hangi aşamada orta
 Gözlemlerinizi üç sütunlu bir çizelgeye yazın: eklediğiniz satır, gördüğünüz iletinin ilk satırı ve iletinin geldiği komut. İletinin ilk satırında dosya adı ile satır numarası iki nokta işaretiyle ayrılır. Bu numara, düzeltmeye nereden başlayacağınızı söyler. Giriş noktası hatasında ise `javac` hiçbir şey söylemez. İleti ancak `java DersKayit` komutunu çalıştırdığınızda gelir ve kaynaktaki bir satırı değil, aranan metodu tarif eder. Çizelgenin üçüncü sütunu bu farkı görünür kılar. Aynı denemeyi büyük harfli `Main` ile de yapın ve Bölüm 1'deki C# tuzak kutusundaki iletiyle karşılaştırın. İki hatanın ortak yanı, derleyicinin geçerli bir metot gördüğü hâlde başlatıcının giriş noktası bulamamasıdır.
 
 ## Görev 3: Mini uygulama — Kayıt özeti
+
+**İleri düzey · 40 dk.**
 
 Bu görevde Bölüm 1'deki `BolumUygulamasi` programının küçük bir kardeşini adım adım kuracaksınız. Program bir öğrencinin bu dönem aldığı üç dersi, kredilerini, toplam krediyi ve ortalama krediyi yazacak. Öğrencinin adı komut satırından gelecek, verilmezse varsayılan bir ad kullanılacak. Ders adları ve kredileri, bölümdeki gibi paralel dizilerde tutulacak. Her adımın sonunda programı çalıştırın ve "Kendini denetle" listesine bakın.
 
@@ -321,7 +327,19 @@ Programı önce `javac KayitOzeti.java` ile derleyin ve klasörde `KayitOzeti.cl
 - `java KayitOzeti.class` yazdıysanız `Could not find or load main class` iletisini görürsünüz. `java` komutuna sınıf adı verilir.
 - `javap -c` çıktısındaki `toplamKredi` gövdesinde toplama için `iadd`, döngü koşulu için `if_icmpge` ya da benzeri bir karşılaştırma komutu bulunmalıdır.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Argüman verilmezse hangi ad görünmeli?
+2. Önce varsayılan adı kurun, sonra gerekirse değiştirin.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `if (args.length > 0)`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 1 — Konsol çıktısı.** Kod deposunda `donem/Hafta01.java` dosyasını çalıştırın. İlk çıktıyı kaydedin.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. **Karşılama dosyası.** `Karsilama.java` adlı sadeleştirilmiş bir kaynak dosyası yazın. `ogrenciAdi` ve `dersAdi` adlı iki `String` değişkeni tanımlayın ve `IO.println` ile `Hos geldiniz, Hatice Kirbas` ve `Kayit olunan ders: Nesneye Yonelik Programlama` satırlarını yazdırın.
 

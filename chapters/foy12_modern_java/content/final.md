@@ -39,6 +39,8 @@ Terminalde `java -version` komutuyla sürümün 25 olduğunu doğrulayın. Uygun
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 20 dk.**
+
 Her programda önce beklediğiniz çıktıyı satır satır kâğıda yazın. Bir satırın hangi ifadeden geldiğini yanına not edin. Sonra dosyayı çalıştırın ve ilk farkın hangi satırda olduğunu bulun. Yalnızca sonuçları okumak yerine, farkın yanlış sıra tahmininden, yanlış karşılaştırmadan ya da metin birleştirme sırasından gelip gelmediğini belirtin. İlk turda programlarda değişiklik yapmayın. Çözümler bölümündeki çıktılar özgün programlar içindir.
 
 Tahmin kâğıdınızda istisna beklediğiniz bir yer varsa, bunun hangi satırda ve hangi koşulda ortaya çıkacağını da yazın. Çalışan örneklerde beklenmedik bir derleyici iletisi çıkarsa önce kopyalanan dosyanın adını ve eşleşen public sınıfı kontrol edin. Ardından parantezleri ve tırnakları karşılaştırın. Kod bir kez çalıştıktan sonra yaptığınız deney değişikliklerini ayrı bir kopyada tutarsanız, özgün çıktı ile deney çıktısını çözümlerde karıştırmazsınız.
@@ -165,6 +167,8 @@ public class DesenleAyir {
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 15 dk.**
+
 Bir raporda Veri Yapıları dersi beş kredi ve `BB`, Tasarım dersi dört kredi ve `CB` olarak yer alıyor. Raporun kullandığı sözleşmeye göre bu iki katsayı sırasıyla 3,00 ve 2,50. Program daha sonra `CC` sabitini de tanıyacak biçimde genişletilmiş. Bu iki satırın notları ve kredileri değişmediği hâlde raporda hesaplanan ortalama düşmüş. Önce programı olduğu gibi kaydedip çalıştırın. Üç çıktı satırından hangisinin yanlış başladığını, hangisinin bu hatadan türediğini ayırın.
 
 <!-- CODE_META
@@ -213,6 +217,8 @@ Düzeltme sırasında kredileri ve ortalama hesabını olduğu gibi bırakın. `
 Düzeltilmiş örnekte `BB` satırı `3.00`, `CB` satırı `2.50` ve ortalama `2.78` olmalıdır. Özgün dosyada `BB` zaten doğru olduğundan, onarım sonucunda aynı satırı görmeniz de bir kontroldür. Ortalama için `5 × 3,00 + 4 × 2,50` hesabını yapın ve sonucu dokuza bölün. En sonda yuvarlayın. Gezinme sırasını ayrıca incelemek isterseniz yalnızca yeni bir deneme satırı ekleyin ve teslim edilmesi gerekmeyen çalışma kopyasında tutun.
 
 ## Görev 3: Mini uygulama — Dönem not dökümü
+
+**İleri düzey · 40 dk.**
 
 Dört dersin dönemlere ayrıldığı, tür etiketlerinin yazıldığı ve her dönem için ağırlıklı ortalamanın hesaplandığı tek dosyalık bir program kurun. Bir adımın kontrolü tamamlanınca sonraki adıma geçin. Ara denemelerde kullanılan geçersiz kayıtları ve tanı amaçlı yazdırmaları temizleyin. Çözümlerdeki program son çalışan hâli gösterir. Adımlardaki denemeler çalışma kopyasında yapılır.
 
@@ -318,7 +324,19 @@ Deneme kopyasında `case StajDersi s -> "Staj";` kolunu ekleyin ve yeniden derle
 
 Son bir veri denemesinde bahardaki `NYP105` notunu geçici olarak `CB` yapın ve programı çalıştırmadan önce bahar ortalamasının payını yeniden hesaplayın. İki kredilik ders bu kez beş ağırlıklı puan ekler. Payda altı olarak kalır, geçilen kredi altıya çıkar ve kalınan kredi sıfıra iner. Güz özetinde bir fark beklenmez. Bu denemede hangi üç değerin değiştiğini belirledikten sonra `FF` notunu geri yükleyin. Çözümlerdeki rapor, bu özgün girdi için verilmiştir.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Ders türüyle dönem bilgisi aynı şey mi?
+2. Döneme göre gruplayın, etiketi türe göre üretin.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `switch (ders)`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 12 — Kapalı türler ve kayıtlar.** Kod deposunda `donem/Hafta12.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 Görevleri bağımsız kopyalarda deneyin. Bir görevdeki geçici veri, sonraki görevin deneme listesini değiştirmesin. Aynı dört satırı başlangıç olarak kullanırsanız sayaçla ilgili çıktılar aşağıdaki çözümle karşılaştırılabilir.
 

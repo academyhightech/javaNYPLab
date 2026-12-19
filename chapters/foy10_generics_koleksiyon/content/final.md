@@ -39,6 +39,8 @@ Terminalde `java -version` ile JDK 25'i doğrulayın. Kurulum için Bölüm 1'e 
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 20 dk.**
+
 Her örnekte önce çıktı satırının hangi nesneden ve hangi çağrıdan geldiğini yazın. Bir öğe için yanlış sırayı öngördüyseniz değişkenin liste, küme ya da eşlem olarak mı bildirildiğini kontrol edin. Bir değer görünmüyorsa bu durumun baştan saklanmamış olması ile sonradan silinmesi veya aynı anahtara başka değer yazılması arasında ayrım yapın. Bu dört programın özgün çıktıları çözümlerdedir. Ek denemeleri kaynakların ayrı kopyalarında yapın.
 
 Tahmin kâğıdında her programın yanına bir de “saklanan bilgi” sütunu açın. Örneğin bir kutudan elde edilen nesne, kendisini okuyan kodun beklediği tipte olabilir. Bir eşlemden elde edilen sayı ise dört başvurunun hangi sırayla geldiğini açıklamayabilir. Bu iki doğruluğu ayrı düşünün. Sınıfın doğru derlenmesi, seçtiğiniz koleksiyonun kayıt geçmişini saklama isteğini karşıladığını göstermez.
@@ -242,6 +244,8 @@ final class Ders {
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 Bekleme listesindeki dolu dersler kaldırılmalıdır. `NYP101`, `NYP102` ve `NYP104` dolu olduğundan başlangıçtaki dört koddan yalnız `NYP103` kalmalıdır. Hatalı program istisna vermeden biter, ancak `NYP102` çıktıda kalır. Dolu kümesini veya bekleme listesini değiştirerek belirtiyi gizlemeyin. Amacınız, doğru küme üyeliği denetiminin niçin bazı öğelere hiç uygulanmadığını bulmaktır.
 
 <!-- CODE_META
@@ -286,6 +290,8 @@ Düzeltmeyi ana girdiyle denediğinizde yalnız `[NYP103]` kalmalı. Ayrıca ü�
 Bir istisna almamanızın iş kuralının doğru olduğu anlamına gelmediğini bu örnekle gözleyebilirsiniz. İndeksli sürüm, kalan listeyi makul bir çıktı olarak oluşturur. Ancak kümede dolu olduğu bilinen bir ders hiç kontrol edilmediği için sonuç yanlıştır. Geliştirilmiş `for` içinde listeyi doğrudan değiştirmek başka bir belirtidir. Orada yineleyicinin yapısal değişiklik kontrolü devreye girebilir. İki belirtiyi aynı sebeple oluşmuş tek bir hata gibi adlandırmadan, hangi dolaşım yolunun kullanıldığını önce belirleyin.
 
 ## Görev 3: Mini uygulama — Seçmeli ders yerleştirme
+
+**İleri düzey · 45 dk.**
 
 Bir dönem için aynı anda gelen beş adayın tercihlerini işleyin. Her aday en çok bir derse yerleşebilir. Öncelik yüksek ortalama, eşitlik hâlinde artan öğrenci numarasıdır. Bir öğrenciye sıra geldiğinde tercih listesi yazıldığı sırayla denenir. Uygun yer bulunursa o dersin kalan sayısı bir azalır ve adayın sıradaki tercihine geçilmez. Raporda ders kodlarının ve yerleşemeyen öğrenci numaralarının sırası farklı sözleşmelerle belirlenir.
 
@@ -404,7 +410,19 @@ Yerleşenler raporunu `entrySet()` üzerinden kod sırasıyla yazdırın. Yerle�
 
 Son kontrol için bir öğrenci numarası seçin ve raporun her iki bölümünde bu numarayı arayın. Yerleştiyse yalnızca bir ders listesinde görünmeli, yerleşemediyse hiçbir ders listesine girmemelidir. Aynı kontrolü beş aday için yapın. Derslere giden toplam üç öğrenci ve yerleşemeyen iki öğrenci, başlangıçtaki beş girişe karşılık gelmelidir. Bu sayılar doğru olsa bile tercihin doğru işlendiğini görmek için `20270003`'ün ilk seçiminin dolu olduğunda ikinci seçimine geçtiğini ayrıca izleyin. Sıralama, sınır ve tercih kararları ancak birlikte denetlendiğinde raporun neden o biçimde oluştuğu açıklanabilir.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Aynı ortalamada kim önce gelir?
+2. İlk ölçütü azalan, ikinciyi artan sırada uygulayın.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `if (kalan > 0)`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 10 — Ders kataloğu.** Kod deposunda `donem/Hafta10.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. `DersleriSirala` raporunda önce azalan kredi, eşit kredide artan kod kullanın. Önce `NYP104` gelen iki eşit kredili dersin yalnız kredi ölçütünde hangi sırada kalacağını ayrıca gösterin.
    **İpucu:** İkinci ölçüt sıfır sonucu alınca devreye girer. Liste sıralamasının kararlılığını not edin.

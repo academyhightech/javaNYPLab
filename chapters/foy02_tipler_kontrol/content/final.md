@@ -39,6 +39,8 @@ Bölüm 2'yi okuduktan sonra bu isteğe bağlı föyü kendi başınıza 60–90
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 15 dk.**
+
 Bu görevdeki dört programın çıktıları burada verilmez. Her program için önce satır satır tahmininizi yazın, sonra programı çalıştırın. Çıktılar `## Çözümler` bölümünde aynı kod numarasıyla yer alır. Tahmin yaparken her satırın yanına dayandığınız kuralı kısaca yazın: "tamsayı bölmesi", "kısa devre", "önbellek" ya da "değişmezlik" gibi. Yanlış çıkan tahminlerde bu notlar, aynı kuralı birden fazla satırda gözden kaçırıp kaçırmadığınızı gösterir. Bir satırı tahmin edemiyorsanız boş bırakmayın, en olası iki sonucu yazıp gerekçelerini karşılaştırın.
 
 ### A. Dört sık hata yan yana
@@ -231,6 +233,8 @@ Aşağıdaki ifadelerin her biri yanlıştır. Hatayı bulun ve doğrusunu bir c
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 ### Belirti
 
 Öğrenci işleri bir öğrencinin üç sınav notunu 60, 59 ve 60 olarak girer. Kurala göre ortalama tam sayıya yuvarlanır ve 60 ile üzeri geçer. Ortalama 59,67 olduğuna göre öğrenci 60 ile geçmelidir. Program ise derlenip hatasız çalıştığı hâlde öğrencinin kaldığını yazar. Önce programı çalıştırıp aşağıdaki yanlış çıktıyı aynen üretin. Derleyici bu programda hiçbir uyarı vermez. Hata yalnızca çıktıyı elle hesapladığınız değerle karşılaştırdığınızda görünür. Bu nedenle ipuçlarına geçmeden önce üç notun toplamını, ortalamasını ve yuvarlanmış değerini kâğıt üzerinde hesaplayın.
@@ -290,6 +294,8 @@ Bu programın ilk sürümünde derleyicinin yakaladığı hatalar da vardı. Dü
 Her değişiklik için hatanın sözdizimi, tip ya da mantık hatası olduğunu yazın. Derleyici ilk dördünü program çalışmadan reddeder. Beşincisi ise derlenir ve dizinin sınırı aşıldığında `ArrayIndexOutOfBoundsException` ile durur. Dizi dolaşırken bu hatayı imkânsız kılan döngü biçimini de bir cümleyle belirtin.
 
 ## Görev 3: Mini uygulama — Transkript özeti
+
+**İleri düzey · 40 dk.**
 
 Bu görevde bir öğrencinin dönem transkriptini özetleyen programı beş adımda kurarsınız. Program Bölüm 2'deki `KontrolYapilari` örneğine benzer, ancak kayıt yerine notları işler ve sonucu tek bir rapor metninde toplar. Program dört dersin kodunu, kredisini ve başarı puanını paralel dizilerde tutar. Her ders için harf notu ve katsayı üretir, kredi toplamını taşmaya karşı korur, en yüksek notu ve kalan dersleri bulur, sonucu bir metin bloğuyla raporlar. Harf notu eşikleri ve katsayılar örnek amaçlıdır ve üniversite mevzuatı iddiası taşımaz. Her adımın sonunda "Kendini denetle" listesine bakın ve bir sonraki adıma ancak beklenen satırları gördüğünüzde geçin.
 
@@ -384,7 +390,19 @@ Raporu bir metin bloğu şablonuyla kurun ve `formatted` ile doldurun. Beş sat�
 
 Beş adımı bitirdiğinizde programınızın çıktısını çözümdeki beş satırla karakter karakter karşılaştırın. Boşluk sayısı ya da yüzde işareti farklıysa önce metin bloğunu, sayılar farklıysa önce katsayı ve kredi satırlarını inceleyin. Tamamlanmış program `## Çözümler` bölümündedir. İsterseniz programı iki yönde genişletin. Birincisinde puanları dizi yerine `Scanner` ile okuyun ve geçersiz bir puan girildiğinde `do-while` döngüsüyle yeniden isteyin. Bu sürüm giriş beklediği için otomatik olarak doğrulanamaz, elle denenir. İkincisinde birden fazla öğrenci için dışta bir `for-each` döngüsü kurun ve her öğrencinin raporunu art arda yazdırın.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Her dersin katkısı aynı mı?
+2. Kredi toplamıyla ağırlıklı puanı ayrı biriktirin.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `toplamKredi += krediler[i];`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 2 — Girdi denetimi.** Kod deposunda `donem/Hafta02.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. **`OrtalamaHesapla.java`.** Üç `int` vize notundan (70, 85, 92) ortalamayı `double` olarak hesaplayın ve iki basamağa yuvarlayarak `Ortalama: 82.33` satırını üretin.
    İpucu: Toplamı 3 yerine `3.0` ile bölün ya da toplamı önce `double`'a çevirin.

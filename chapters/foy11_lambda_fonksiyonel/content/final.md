@@ -41,6 +41,8 @@ Tahminlerinizi bir metin dosyasında veya kâğıtta, her örneğin dosya adıyl
 
 ## Görev 1: Kodu oku, çıktıyı tahmin et
 
+**Temel düzey · 15 dk.**
+
 Aşağıdaki dört programı ayrı ayrı inceleyin. Her program için giriş değerini, yürütülen işlemi ve çıktı satırını defterinize yazın. Listenin ekranda görülecek sırasını virgüllerle belirtin. Üçüncü örnekte karşılaştırıcıyı, dördüncüde ise hattın hangi satırda çalıştırıldığını işaretleyin. Tahmini bitirmeden kodu çalıştırırsanız, aynı yapıya iki farklı giriş değeri verip bu kez sonucu önce kağıt üzerinde izleyin.
 
 ### Görev 1.1 — Aynı gövde, iki sözleşme
@@ -155,6 +157,8 @@ Kendi çıktınızda özellikle son satırın hangi değerleri taşıdığını 
 
 ## Görev 2: Hata ayıklama
 
+**Orta düzey · 20 dk.**
+
 Bir danışman, krediye göre azalan ve eşit kredilerde koda göre artan bir öneri listesi istiyor. Aşağıdaki programda beş kredili `NYP102` doğru yerde görünür. Dört kredili `NYP101` ile `NYP104` ise beklenenin tersi sıradadır. Doğru çıktı `[NYP102, NYP101, NYP104]` olmalıdır. Veri listesini değiştirmeden hatanın hangi işlemin kapsamında olduğunu bulun.
 
 <!-- CODE_META
@@ -203,6 +207,8 @@ Kodu düzenlediğinizde önceki dosyayı saklayın ve düzeltilen sürümü fark
 Düzelttiğiniz sürümü aynı veriyle çalıştırın. Sonra giriş sırasını değiştirip tekrar deneyin. Kodlar farklı olduğu ve ikinci ölçüt kodu karşılaştırdığı sürece eşit kredililerin rapordaki sırası aynı kalmalıdır. Bütün derslerin kredisi eşit olsa ne olacağını da önceden yazın. Bu ek deneme, ilk ölçütün doğru görünmesi nedeniyle eşitlik durumunun denetlenmeden geçmesini engeller.
 
 ## Görev 3: Mini uygulama — Seçmeli ders öneri listesi
+
+**İleri düzey · 40 dk.**
 
 Katalog, öğrencinin tamamladığı ders kodlarından bağımsız olarak bütün seçmeli dersleri içerir. Hedef, öğrencinin önkoşullarını karşıladığı ve daha önce almadığı derslerin kodlarını bir satırda göstermektir. Kredisi yüksek ders önce önerilir. Eşit kredide kod sırası kullanılır. Uygulama kendiliğinden yeni bir ders kaydı yapmaz. Bir öneri raporu üretirken girdi kümeleri ve liste aynı içeriği korur.
 
@@ -292,7 +298,19 @@ Sınırları görmek için iki yeni katalog hazırlayın. İlkinde yalnızca dah
 
 Bütün sınamalardan sonra çalışma notlarına hangi durumu hangi girdiyle sınadığınızı ekleyin. Bir satırı değiştirip aynı çıktıyı almak her zaman hata olduğu anlamına gelmez. Örneğin bir önkoşul kodunu eklediğiniz hâlde o kodu isteyen ders zaten alınmışsa sonuç aynı kalır. Önce iki koşulun ayrı ayrı sonuçlarını not edin, ardından birleşimin doğru çalışıp çalışmadığına karar verin. Beklenen örnek çıktılardan sapma olduğunda ilk olarak koşul, sonra sıra, ardından biriktirme adımlarından hangisinin değiştiğini işaretleyin.
 
+**Takılırsanız üç ipucunu sırayla açın.** Her ipucundan sonra yeniden deneyin.
+
+1. Önce sıralamak mı yoksa elemek mi daha ucuz olabilir?
+2. Alınan dersleri sıralamadan önce dışarıda bırakın.
+3. Şu parçayı kendi değişken adlarınıza uyarlayın — `filter(d -> !alinan.contains(d.kod()))`
+
+**Çıktı kontrolü.** Kod deposunun tamamını indirdiyseniz föy klasöründe `testler/README.md` yönergelerini izleyin. Denetim seçilmiş çıktı satırlarını karşılaştırır.
+
+**İsteğe bağlı dönem projesi · Hafta 11 — Akışla raporlama.** Kod deposunda `donem/Hafta11.java` dosyasını çalıştırın. Önceki haftaya göre eklenen kuralı ve bunu sınayan bir girdiyi yazın.
+
 ## Ek görevler
+
+**İsteğe bağlı · İleri düzey · görev başına 15–25 dk.** Bu süre ana çalışmaya dahil değildir.
 
 1. Önerileri iki farklı raporda gösterin. İlk rapor bütün uygun kodları, ikincisi en az beş kredili uygun kodları yazsın. İkinci raporun başlangıç verisinde kaç ders göstermesi gerektiğini hesaplayın.
 
