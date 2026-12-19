@@ -383,7 +383,7 @@ chapters:
   alias: onsoz_lab_nasil_kullanmali
   status: published
   approved_at: '2026-12-14T02:55:56.809142+00:00'
-  reviewed_content_sha256: 5b392a33c4455679f72c994592c6004aa90cba3c447b68e742eebb16d8e2f705
+  reviewed_content_sha256: 0e04ff41bf8f8585ad4e87f816505c9464ab7061fe0691e2c9d56429e5514655
   chapter_id: onsoz_lab_nasil_kullanmali
   title: Bu Laboratuvar Kitabını Nasıl Kullanmalı?
   numbered: false
@@ -403,7 +403,7 @@ chapters:
   alias: foy01_java_giris
   status: published
   approved_at: '2026-12-14T02:55:48.050704+00:00'
-  reviewed_content_sha256: 2f38727c4ccdd4e6e10c3b7665f5eff8f84f1440ef0e575dc566663ba358fa0d
+  reviewed_content_sha256: f2313b7f9b8c65657c4efc9ccbeb1ae5bc2cd09b64ce135171ae4f6be8b2b57f
   chapter_id: foy01_java_giris
   title: "Föy 1: Java'ya Giriş: JDK, JVM ve İlk Program"
   description: Bölüm 1 (ch01_java_giris) için isteğe bağlı, çözümlü, kendi
@@ -450,7 +450,7 @@ chapters:
   alias: foy02_tipler_kontrol
   status: published
   approved_at: '2026-12-14T05:01:29.272569+00:00'
-  reviewed_content_sha256: acdda1d4d10c33fd590ce60817dafc8f481b9679b5d261c0e116e1ba32df78ef
+  reviewed_content_sha256: 57d53b88a415ec4328138f500dbdc8c4bd9d52a8a2e7288bedd2e43cf52d6991
   chapter_id: foy02_tipler_kontrol
   title: "Föy 2: Tipler, Operatörler ve Kontrol Yapıları"
   description: Bölüm 2 (ch02_tipler_kontrol) için isteğe bağlı, çözümlü, kendi
@@ -475,7 +475,7 @@ chapters:
   alias: foy03_metot_dizi_bellek
   status: published
   approved_at: '2026-12-14T02:55:53.904635+00:00'
-  reviewed_content_sha256: de2e8ef9d1e08c48df21c2a401a92e3989f6f7b82cc750416dbef0f76a7d2aec
+  reviewed_content_sha256: 1511e4405ed51605438e0d4ef6dc43826abe9a5119b6041d06a8e6932952c1a1
   chapter_id: foy03_metot_dizi_bellek
   title: "Föy 3: Metotlar, Diziler ve Bellek Modeli"
   description: Bölüm 3 (ch03_metot_dizi_bellek) için isteğe bağlı, çözümlü,
@@ -497,7 +497,7 @@ chapters:
   alias: foy04_sinif_nesne
   status: published
   approved_at: '2026-12-14T05:01:30.732401+00:00'
-  reviewed_content_sha256: ab8e2f120b5c2df95ac1488418e0fa62b777b60d2c4a1231f14fa94d13e145e7
+  reviewed_content_sha256: 0d401a7a6d69dcc5c686debf11d5508cc42c530b4077c0c98a31e2fe8f7bdf25
   chapter_id: foy04_sinif_nesne
   title: "Föy 4: Sınıf ve Nesne"
   description: Bölüm 4 (ch04_sinif_nesne) için isteğe bağlı, çözümlü, kendi
@@ -521,7 +521,7 @@ chapters:
   alias: foy05_kapsulleme
   status: published
   approved_at: '2026-12-14T02:52:43.601542+00:00'
-  reviewed_content_sha256: 3ef02380e644378bb9c9d8c1ee06d5428b0106a5f05c26a5d02e89855e694d98
+  reviewed_content_sha256: 77405c553b2e2f930103dc407a242a5f24f45cd23ac3bb72564b84b3b6e9f67d
   chapter_id: foy05_kapsulleme
   title: "Föy 5: Kapsülleme, Erişim Belirleyiciler ve Paketler"
   description: Bölüm 5 (ch05_kapsulleme) için isteğe bağlı, çözümlü, kendi
@@ -544,7 +544,7 @@ chapters:
   alias: foy06_kalitim
   status: published
   approved_at: '2026-12-14T02:52:45.164360+00:00'
-  reviewed_content_sha256: f4b984fc139e70d8abf6f4e77a287e444cba85be23a39ac10ab7664a064c739a
+  reviewed_content_sha256: e9a2d7d04fe6739b707fb88910c3234a6ce63dde9142ef3d47428faf40f68bce
   chapter_id: foy06_kalitim
   title: "Föy 6: Kalıtım"
   description: Bölüm 6 (ch06_kalitim) için isteğe bağlı, çözümlü, kendi başına
@@ -567,7 +567,7 @@ chapters:
   alias: foy07_cok_bicimlilik
   status: published
   approved_at: '2026-12-14T02:52:46.703732+00:00'
-  reviewed_content_sha256: 95d4b771bc763f7458ba8cb59415126ae460f190f14eac6035217a8b6f5ec68d
+  reviewed_content_sha256: ab294a25b6fb1d547352f366346fbc082b8265e07bb7b731416376a13b92066e
   chapter_id: foy07_cok_bicimlilik
   title: "Föy 7: Çok Biçimlilik ve Object Sınıfı"
   description: Bölüm 7 (ch07_cok_bicimlilik) için isteğe bağlı, çözümlü, kendi
@@ -591,7 +591,7 @@ chapters:
   alias: foy08_soyut_arayuz
   status: published
   approved_at: '2026-12-14T02:52:48.234961+00:00'
-  reviewed_content_sha256: e03b8b4c40e6274de00a542c0a57079705c792ad7f59a0a2a3676a58e33fe689
+  reviewed_content_sha256: b363e17e0fc6fa4605c3f882f1196d1e3ab67f087231c2f1cf60f5b61241b115
   chapter_id: foy08_soyut_arayuz
   title: "Föy 8: Soyut Sınıflar ve Arayüzler"
   description: Bölüm 8 (ch08_soyut_arayuz) için isteğe bağlı, çözümlü, kendi
@@ -616,7 +616,7 @@ chapters:
   alias: foy09_istisna
   status: published
   approved_at: '2026-12-14T02:52:49.777323+00:00'
-  reviewed_content_sha256: 61ebc3f9ed1e6f80cfa932bc5105dcff4d2f9cbbad58585fa835ac05597b2760
+  reviewed_content_sha256: 80fd556397ce92f7adea9d3815d694e721f2d760635aab81f2684ea769291b34
   chapter_id: foy09_istisna
   title: "Föy 9: İstisna Yönetimi"
   description: Bölüm 9 (ch09_istisna) için isteğe bağlı, çözümlü, kendi başına
@@ -638,7 +638,7 @@ chapters:
   alias: foy10_generics_koleksiyon
   status: published
   approved_at: '2026-12-14T02:52:51.321773+00:00'
-  reviewed_content_sha256: 63a836d92dca0104d2fefffbe439d48123b9c99593e44fb8f37302d9d0a0a035
+  reviewed_content_sha256: 99cdd6a425292399a1c66b8ffa35afb99d52f57b5b2eba09102c78f8a1ada364
   chapter_id: foy10_generics_koleksiyon
   title: "Föy 10: Generics ve Koleksiyonlar"
   description: Bölüm 10 (ch10_generics_koleksiyon) için isteğe bağlı, çözümlü,
@@ -659,7 +659,7 @@ chapters:
   alias: foy11_lambda_fonksiyonel
   status: published
   approved_at: '2026-12-14T02:52:52.870617+00:00'
-  reviewed_content_sha256: 24f777b4177d28bbb26c6fb2c4452400dfaaa211821c4542af7930f12d463b2e
+  reviewed_content_sha256: a49e46ea18384a910e7275101d9f94ce6b13e4de3091331bb1de2e488667be7f
   chapter_id: foy11_lambda_fonksiyonel
   title: "Föy 11: Lambda İfadeleri ve Fonksiyonel Arayüzler"
   description: Bölüm 11 (ch11_lambda_fonksiyonel) için isteğe bağlı, çözümlü,
@@ -682,7 +682,7 @@ chapters:
   alias: foy12_modern_java
   status: published
   approved_at: '2026-12-14T02:52:54.432252+00:00'
-  reviewed_content_sha256: 21c3db8d194f1be53009d34fdd6f5077d33d1e06c4ec9a3888615e47261f5283
+  reviewed_content_sha256: 371e636c0196cfcfa858970b5d7617b726d5855943d0f21b082d5f5c47e2eaa1
   chapter_id: foy12_modern_java
   title: "Föy 12: Modern Java Yapıları: enum, record, sealed ve Pattern Matching"
   description: Bölüm 12 (ch12_modern_java) için isteğe bağlı, çözümlü, kendi
@@ -704,7 +704,7 @@ chapters:
   alias: foy13_tasarim_ilkeleri
   status: published
   approved_at: '2026-12-14T02:52:55.951863+00:00'
-  reviewed_content_sha256: 28b2593e52c861d1027039de304ffc6ebb4bde9ccfb02f34eca13b26cd80f055
+  reviewed_content_sha256: 94c98a9b4d6ea6697e0c457145f05b9ce955bad56b97972a97ee8a50a97a91e4
   chapter_id: foy13_tasarim_ilkeleri
   title: "Föy 13: Tasarım İlkeleri ve Tasarım Kalıplarına Giriş"
   description: Bölüm 13 (ch13_tasarim_ilkeleri) için isteğe bağlı, çözümlü,
@@ -726,7 +726,7 @@ chapters:
   alias: foy14_dosya_test
   status: published
   approved_at: '2026-12-14T02:52:57.485309+00:00'
-  reviewed_content_sha256: ff4f4b38677512aa8cb1d4433dcef648f5f32a4cfe1d4511dee8d6044aac9ee9
+  reviewed_content_sha256: 080735230d12cb0a4f1be0ef05332ad3726ef3630f20a34b9687dec64e69697e
   chapter_id: foy14_dosya_test
   title: "Föy 14: Dosya İşlemleri, Birim Testi ve Bütünleştirme"
   description: Bölüm 14 (ch14_dosya_test) için isteğe bağlı, çözümlü, kendi
