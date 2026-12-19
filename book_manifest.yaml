@@ -37,6 +37,7 @@ production:
     enabled: false
 
 style:
+  code_box: banner
   target_audience: Bilgisayar mühendisliği 2. sınıf bahar dönemi (4. yarıyıl)
     öğrencileri. Okur, algoritma ve programlamayı C# ile prosedürel olarak
     öğrenmiş, Python'u da görmüştür; nesneye yönelik programlamayla ise ilk kez
